@@ -1,0 +1,2521 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section xml:id="sec-factors">
+
+  <title>Factors</title>
+
+  <introduction>
+    <p>
+      In everyday life, we often arrange objects into
+      equal groups, share items equally, and organise
+      activities that repeat at regular intervals.
+      Understanding factors and multiples helps us
+      solve such problems efficiently.
+    </p>
+
+    <p>
+      In this sub-strand, you will explore factors,
+      multiples, prime numbers, divisibility tests,
+      prime factorisation, Highest Common Factor (HCF),
+      and Lowest Common Multiple (LCM).
+    </p>
+  </introduction>
+
+  <subsection xml:id="factors-learning-outcomes">
+
+    <title>Specific Learning Outcomes</title>
+
+    <p>
+      By the end of this sub-strand, the learner should
+      be able to:
+    </p>
+
+    <p>
+      <ol>
+        <li>
+          <p>Identify factors and multiples of natural numbers.</p>
+        </li>
+
+        <li>
+          <p>Distinguish between prime and composite numbers.</p>
+        </li>
+
+        <li>
+          <p>Apply divisibility tests to identify factors of numbers.</p>
+        </li>
+
+        <li>
+          <p>Express natural numbers as products of prime factors.</p>
+        </li>
+
+        <li>
+          <p>Determine the Highest Common Factor (HCF)
+          of two or more numbers.</p>
+        </li>
+
+        <li>
+          <p>Determine the Lowest Common Multiple (LCM)
+          of two or more numbers.</p>
+        </li>
+
+        <li>
+          <p>Apply factors, HCF, and LCM to solve
+          real-life problems.</p>
+        </li>
+      </ol>
+    </p>
+
+  </subsection>
+
+  <subsection xml:id="factors-key-inquiry">
+
+    <title>Key Inquiry Questions</title>
+
+    <p>
+      <ol>
+        <li>
+          <p>How can objects be arranged into equal groups?</p>
+        </li>
+
+        <li>
+          <p>How can we determine whether one number
+          divides another exactly?</p>
+        </li>
+
+        <li>
+          <p>How are prime numbers useful in mathematics?</p>
+        </li>
+
+        <li>
+          <p>How can HCF and LCM help us solve
+          everyday problems?</p>
+        </li>
+      </ol>
+    </p>
+
+  </subsection>
+  <!-- TOPIC 1: MEANING OF FACTORS AND MULTIPLES -->
+
+  <subsection xml:id="factors-meaning">
+
+    <title>Meaning of Factors and Multiples</title>
+
+    <introduction>
+      <p>
+        Factors and multiples are important in
+        organising objects into equal groups,
+        sharing quantities, and solving
+        everyday mathematical problems.
+      </p>
+    </introduction>
+
+    <subsubsection xml:id="factors-discovery">
+
+      <title>Discovering Factors</title>
+
+      <activity xml:id="act-discover-factors">
+        <title>Activity: Arranging Bottle Tops</title>
+
+        <p>
+          Work in groups of three or four learners.
+          Collect 12 bottle tops, beans, or small stones.
+        </p>
+
+        <p>
+          Arrange the 12 objects into equal rows
+          without leaving any object unused.
+        </p>
+
+        <p>
+          Investigate the following arrangements:
+        </p>
+
+        <p><ol>
+          <li>
+            <p>One row containing 12 objects.</p>
+          </li>
+          <li>
+            <p>Two rows containing 6 objects each.</p>
+          </li>
+          <li>
+            <p>Three rows containing 4 objects each.</p>
+          </li>
+          <li>
+            <p>Four rows containing 3 objects each.</p>
+          </li>
+        </ol>
+
+        </p><p>
+          Discuss the following questions:
+        </p>
+
+        <p><ol>
+          <li>
+            <p>Which numbers divide 12 exactly?</p>
+          </li>
+          <li>
+            <p>Can you arrange the objects into
+            5 equal rows without leaving any?</p>
+          </li>
+          <li>
+            <p>What do you notice about the
+            numbers that divide 12 exactly?</p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+      <p>
+        A <term>factor</term> of a number is a
+        whole number that divides the given
+        number exactly without leaving a remainder.
+      </p>
+
+      <example xml:id="ex-factors-12">
+        <title>Finding Factors of 12</title>
+
+        <p>
+          The multiplication pairs of 12 are:
+        </p>
+
+        <p><md>
+          <mrow>1 \times 12 = 12</mrow>
+          <mrow>2 \times 6 = 12</mrow>
+          <mrow>3 \times 4 = 12</mrow>
+        </md>
+
+        </p><p>
+          Therefore, the factors of 12 are
+          <m>1, 2, 3, 4, 6, 12</m>.
+        </p>
+
+      </example>
+
+    </subsubsection>
+
+    <subsubsection xml:id="factors-multiples">
+
+      <title>Understanding Multiples</title>
+
+      <p>
+        A multiple of a number is obtained
+        by multiplying that number by a
+        whole number.
+      </p>
+
+      <example xml:id="ex-multiples-4">
+        <title>Finding Multiples of 4</title>
+
+        <p>
+          Consider the multiplication facts:
+        </p>
+
+        <p><md>
+          <mrow>4 \times 1 = 4</mrow>
+          <mrow>4 \times 2 = 8</mrow>
+          <mrow>4 \times 3 = 12</mrow>
+          <mrow>4 \times 4 = 16</mrow>
+          <mrow>4 \times 5 = 20</mrow>
+        </md>
+
+        </p><p>
+          The first five positive multiples of 4
+          are <m>4, 8, 12, 16, 20</m>.
+        </p>
+
+      </example>
+
+      <p>
+        Every natural number has a finite
+        number of factors but infinitely
+        many multiples.
+      </p>
+
+    </subsubsection>
+
+    <subsubsection xml:id="factors-practice">
+
+      <title>Practice Exercise</title>
+
+      <exercise xml:id="ex-factors-practice-1">
+        <p>
+          List all the factors of 18.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-factors-practice-2">
+        <p>
+          Write the first six positive multiples of 7.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-factors-practice-3">
+        <p>
+          A farmer has 24 seedlings.
+          Explain three different ways the
+          seedlings can be arranged into
+          equal rows without any remaining.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+  </subsection>
+  <!-- TOPIC 2: PRIME AND COMPOSITE NUMBERS -->
+
+  <subsection xml:id="factors-prime-composite">
+
+    <title>Prime and Composite Numbers</title>
+
+    <introduction>
+      <p>
+        Natural numbers can be classified according
+        to the number of factors they have.
+        In this topic, you will investigate
+        prime and composite numbers.
+      </p>
+    </introduction>
+
+    <subsubsection xml:id="discover-prime-numbers">
+
+      <title>Discovering Prime Numbers</title>
+
+      <activity xml:id="act-prime-discovery">
+        <title>Activity: Investigating Factors</title>
+
+        <p>
+          Work in pairs. Use bottle tops, beans,
+          or small stones to investigate the
+          factors of natural numbers from 1 to 20.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Write the numbers from 1 to 20
+              in your exercise book.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Identify all the factors of each number.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Circle the numbers that have
+              exactly two factors.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Underline the numbers that have
+              more than two factors.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Discuss why the number 1 does not
+              belong to either group.
+            </p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+      <p>
+        A <term>prime number</term> is a natural
+        number greater than 1 that has exactly
+        two distinct positive factors:
+        1 and itself.
+      </p>
+
+      <p>
+        Examples of prime numbers are
+        <m>2, 3, 5, 7, 11, 13, 17, 19</m>.
+      </p>
+
+      <p>
+        The number 2 is the only even prime number.
+        All other even numbers greater than 2
+        are divisible by 2 and are therefore
+        composite.
+      </p>
+
+    </subsubsection>
+
+    <subsubsection xml:id="discover-composite-numbers">
+
+      <title>Understanding Composite Numbers</title>
+
+      <p>
+        A <term>composite number</term> is a
+        natural number greater than 1 that
+        has more than two distinct positive factors.
+      </p>
+
+      <example xml:id="ex-composite-12">
+        <title>Identifying a Composite Number</title>
+
+        <p>
+          Consider the number 12.
+        </p>
+
+        <p>
+          Its factors are
+          <m>1, 2, 3, 4, 6, 12</m>.
+        </p>
+
+        <p>
+          Since 12 has more than two factors,
+          it is a composite number.
+        </p>
+
+      </example>
+
+      <p>
+        Examples of composite numbers include
+        <m>4, 6, 8, 9, 10, 12, 14, 15</m>.
+      </p>
+
+      <p>
+        The number 1 is neither prime nor
+        composite because it has only one
+        positive factor.
+      </p>
+
+    </subsubsection>
+
+    <subsubsection xml:id="prime-number-investigation">
+
+      <title>Investigating Prime Numbers Using a Number Chart</title>
+
+      <activity xml:id="act-sieve-eratosthenes">
+        <title>Activity: The Sieve of Eratosthenes</title>
+
+        <p>
+          Work in groups. Draw a number chart
+          containing the natural numbers from
+          1 to 100.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Cross out the number 1.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Circle 2 and cross out all
+              its multiples greater than 2.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Circle 3 and cross out all
+              its multiples greater than 3.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Repeat the process for 5 and 7,
+              crossing out their multiples
+              greater than themselves.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Identify all the numbers
+              that remain uncrossed.
+            </p>
+          </li>
+        </ol>
+
+        </p><p>
+          Discuss why the remaining numbers
+          are prime.
+        </p>
+
+      </activity>
+
+    </subsubsection>
+
+    <subsubsection xml:id="prime-composite-practice">
+
+      <title>Practice Exercise</title>
+
+      <exercise xml:id="ex-prime-practice-1">
+        <p>
+          Identify all the prime numbers
+          between 20 and 50.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-prime-practice-2">
+        <p>
+          Explain why 21 is a composite number.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-prime-practice-3">
+        <p>
+          Is 1 a prime number, a composite
+          number, or neither? Explain.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-prime-practice-4">
+        <p>
+          A learner claims that every odd
+          number is prime.
+          Use two examples to explain
+          why this statement is incorrect.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+  </subsection>
+  <!-- TOPIC 3: DIVISIBILITY TESTS -->
+
+  <subsection xml:id="factors-divisibility">
+
+    <title>Divisibility Tests</title>
+
+    <introduction>
+      <p>
+        Divisibility tests are mathematical rules
+        used to determine whether one number divides
+        another exactly without leaving a remainder.
+      </p>
+
+      <p>
+        These rules help us identify factors,
+        simplify fractions, find prime factors,
+        and solve everyday mathematical problems.
+      </p>
+
+      <p>
+        In this topic, you will investigate
+        divisibility tests for the numbers
+        2, 3, 4, 5, 6, 7, 8, 9, 10, and 11.
+      </p>
+    </introduction>
+
+
+    <!-- DISCOVERING DIVISIBILITY -->
+
+    <subsubsection xml:id="divisibility-investigation">
+
+      <title>Discovering Divisibility Rules</title>
+
+      <activity xml:id="act-divisibility-investigation">
+
+        <title>Activity: Investigating Number Patterns</title>
+
+        <p>
+          Work in groups of three or four learners.
+          Draw a number chart containing the
+          natural numbers from 1 to 100.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Circle all numbers divisible by 2.
+              Observe their last digits.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Underline all numbers divisible by 5.
+              What do you notice?
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Identify numbers divisible by 10.
+              What do they have in common?
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Select five multiples of 3.
+              Find the sum of the digits
+              of each number.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Select five multiples of 9.
+              Find the sum of their digits.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Discuss the patterns you observe
+              and present your findings to the class.
+            </p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+    </subsubsection>
+
+
+    <!-- RULES OF DIVISIBILITY -->
+
+    <subsubsection xml:id="divisibility-rules">
+
+      <title>Rules of Divisibility from 2 to 11</title>
+
+      <p>
+        The following rules help us determine
+        whether a natural number is divisible
+        by another number without carrying
+        out long division.
+      </p>
+
+      <p><ol>
+
+        <li>
+          <p>
+            <term>Divisibility by 2:</term>
+            A number is divisible by 2 if
+            its last digit is 0, 2, 4, 6, or 8.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 3:</term>
+            A number is divisible by 3 if
+            the sum of its digits is divisible by 3.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 4:</term>
+            A number is divisible by 4 if
+            the number formed by its last two
+            digits is divisible by 4.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 5:</term>
+            A number is divisible by 5 if
+            its last digit is 0 or 5.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 6:</term>
+            A number is divisible by 6 if
+            it is divisible by both 2 and 3.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 7:</term>
+            Double the last digit and subtract
+            the result from the number formed
+            by the remaining digits.
+            If the result is divisible by 7,
+            the original number is divisible by 7.
+            Repeat the process if necessary.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 8:</term>
+            A number is divisible by 8 if
+            the number formed by its last
+            three digits is divisible by 8.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 9:</term>
+            A number is divisible by 9 if
+            the sum of its digits is divisible by 9.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 10:</term>
+            A number is divisible by 10 if
+            its last digit is 0.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <term>Divisibility by 11:</term>
+            Find the sums of digits in alternating
+            positions and calculate their difference.
+            If the difference is zero or a multiple
+            of 11, the number is divisible by 11.
+          </p>
+        </li>
+
+      </ol>
+
+    </p></subsubsection>
+
+
+    <!-- WORKED EXAMPLES -->
+
+    <subsubsection xml:id="divisibility-examples">
+
+      <title>Worked Examples</title>
+
+      <example xml:id="ex-divisibility-2">
+        <title>Testing Divisibility by 2</title>
+
+        <p>
+          Determine whether 4,568 is divisible by 2.
+        </p>
+
+        <p>
+          The last digit is 8.
+          Since 8 is even, 4,568 is divisible by 2.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-3">
+        <title>Testing Divisibility by 3</title>
+
+        <p>
+          Determine whether 4,572 is divisible by 3.
+        </p>
+
+        <p>
+          Sum of digits:
+          <m>4+5+7+2=18</m>.
+        </p>
+
+        <p>
+          Since 18 is divisible by 3,
+          4,572 is divisible by 3.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-4">
+        <title>Testing Divisibility by 4</title>
+
+        <p>
+          Determine whether 3,216 is divisible by 4.
+        </p>
+
+        <p>
+          The last two digits form 16.
+          Since 16 is divisible by 4,
+          3,216 is divisible by 4.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-5">
+        <title>Testing Divisibility by 5</title>
+
+        <p>
+          Determine whether 7,435 is divisible by 5.
+        </p>
+
+        <p>
+          The last digit is 5.
+          Therefore, 7,435 is divisible by 5.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-6">
+        <title>Testing Divisibility by 6</title>
+
+        <p>
+          Determine whether 2,538 is divisible by 6.
+        </p>
+
+        <p>
+          The last digit is 8,
+          so the number is divisible by 2.
+        </p>
+
+        <p>
+          The sum of the digits is
+          <m>2+5+3+8=18</m>.
+        </p>
+
+        <p>
+          Since 18 is divisible by 3,
+          the original number is divisible
+          by both 2 and 3.
+        </p>
+
+        <p>
+          Therefore, 2,538 is divisible by 6.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-7">
+        <title>Testing Divisibility by 7</title>
+
+        <p>
+          Determine whether 203 is divisible by 7.
+        </p>
+
+        <p>
+          Double the last digit:
+          <m>3 \times 2 = 6</m>.
+        </p>
+
+        <p>
+          Subtract the result from
+          the remaining number:
+          <m>20-6=14</m>.
+        </p>
+
+        <p>
+          Since 14 is divisible by 7,
+          203 is divisible by 7.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-8">
+        <title>Testing Divisibility by 8</title>
+
+        <p>
+          Determine whether 5,216 is divisible by 8.
+        </p>
+
+        <p>
+          The last three digits form 216.
+        </p>
+
+        <p>
+          Since <m>216 \div 8 = 27</m>,
+          5,216 is divisible by 8.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-9">
+        <title>Testing Divisibility by 9</title>
+
+        <p>
+          Determine whether 7,452 is divisible by 9.
+        </p>
+
+        <p>
+          Sum of digits:
+          <m>7+4+5+2=18</m>.
+        </p>
+
+        <p>
+          Since 18 is divisible by 9,
+          7,452 is divisible by 9.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-10">
+        <title>Testing Divisibility by 10</title>
+
+        <p>
+          Determine whether 8,430 is divisible by 10.
+        </p>
+
+        <p>
+          The last digit is 0.
+          Therefore, 8,430 is divisible by 10.
+        </p>
+      </example>
+
+
+      <example xml:id="ex-divisibility-11">
+        <title>Testing Divisibility by 11</title>
+
+        <p>
+          Determine whether 2,695 is divisible by 11.
+        </p>
+
+        <p>
+          Add the digits in alternating positions:
+          <m>2+9=11</m>.
+        </p>
+
+        <p>
+          Add the remaining digits:
+          <m>6+5=11</m>.
+        </p>
+
+        <p>
+          Find the difference:
+          <m>11-11=0</m>.
+        </p>
+
+        <p>
+          Since the difference is zero,
+          2,695 is divisible by 11.
+        </p>
+      </example>
+
+    </subsubsection>
+
+
+    <!-- PRACTICAL APPLICATION -->
+
+    <subsubsection xml:id="divisibility-applications">
+
+      <title>Applying Divisibility Tests</title>
+
+      <activity xml:id="act-divisibility-school">
+
+        <title>Activity: Sharing School Resources</title>
+
+        <p>
+          A school receives 1,386 exercise books
+          for distribution among learners.
+        </p>
+
+        <p>
+          Work in groups and investigate
+          the following questions.
+        </p>
+
+        <p><ol>
+
+          <li>
+            <p>
+              Can the books be shared equally
+              among 2 classes?
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Can they be shared equally
+              among 3 classes?
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Can they be shared equally
+              among 6 classes?
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Can they be shared equally
+              among 9 classes?
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Explain which divisibility rules
+              helped you answer the questions.
+            </p>
+          </li>
+
+        </ol>
+
+      </p></activity>
+
+    </subsubsection>
+
+
+    <!-- PRACTICE EXERCISES -->
+
+    <subsubsection xml:id="divisibility-practice">
+
+      <title>Practice Exercise</title>
+
+      <exercise xml:id="ex-divisibility-practice-1">
+        <p>
+          Determine whether 6,435 is divisible
+          by 3, 5, and 9.
+          Explain your answers.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-divisibility-practice-2">
+        <p>
+          Which of the numbers 2, 3, 4, 6, and 8
+          divide 1,248 exactly?
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-divisibility-practice-3">
+        <p>
+          Determine whether 2,541 is divisible
+          by 7 and 11.
+          Show your working.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-divisibility-practice-4">
+        <p>
+          Find the smallest digit that can replace
+          the missing digit in <m>42\Box 6</m>
+          to make the number divisible by 9.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-divisibility-practice-5">
+        <p>
+          A farmer harvested 1,848 oranges.
+          Determine whether the oranges can be
+          packed equally into boxes containing
+          7, 8, or 11 oranges without any remaining.
+          Explain your answers.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-divisibility-practice-6">
+        <p>
+          A learner claims that every number
+          divisible by 6 must also be divisible by 9.
+          Use a counterexample to explain
+          why the statement is incorrect.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+  </subsection>
+  <!-- TOPIC 4: PRIME FACTORISATION -->
+
+  <subsection xml:id="factors-prime-factorisation">
+
+    <title>Prime Factorisation</title>
+
+    <introduction>
+      <p>
+        Every composite number can be expressed as
+        a product of prime numbers. This process
+        is called prime factorisation.
+      </p>
+
+      <p>
+        Prime factorisation helps us find the
+        Highest Common Factor (HCF), Lowest Common
+        Multiple (LCM), and simplify fractions.
+      </p>
+    </introduction>
+
+    <!-- DISCOVERY ACTIVITY -->
+
+    <subsubsection xml:id="prime-factorisation-discovery">
+
+      <title>Discovering Prime Factors</title>
+
+      <activity xml:id="act-prime-factorisation">
+
+        <title>Activity: Breaking Numbers into Prime Factors</title>
+
+        <p>
+          Work in groups of three or four learners.
+          Use multiplication facts to investigate
+          how composite numbers can be expressed
+          as products of prime numbers.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Write 24 as a product of two factors.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Identify any composite factors
+              and express them as products
+              of smaller factors.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Continue until every factor is prime.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Repeat the investigation using
+              the numbers 36 and 48.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Compare your results with another group.
+              What do you notice?
+            </p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+      <p>
+        A <term>prime factor</term> is a factor
+        of a number that is also a prime number.
+      </p>
+
+      <p>
+        <term>Prime factorisation</term> is the
+        process of expressing a composite number
+        as a product of prime factors.
+      </p>
+
+    </subsubsection>
+
+    <!-- FACTOR TREE METHOD -->
+
+    <subsubsection xml:id="prime-factorisation-tree">
+
+      <title>Prime Factorisation Using Factor Trees</title>
+
+      <p>
+        A factor tree breaks a composite number
+        into smaller factors until all the
+        remaining factors are prime.
+      </p>
+
+      <example xml:id="ex-prime-tree-24">
+
+        <title>Prime Factorisation of 24</title>
+
+        <p>
+          Express 24 as a product of prime factors.
+        </p>
+
+        <p>
+          First, write:
+          <m>24 = 6 \times 4</m>.
+        </p>
+
+        <p>
+          Then factorise 6 and 4:
+        </p>
+
+        <p><md>
+          <mrow>6 = 2 \times 3</mrow>
+          <mrow>4 = 2 \times 2</mrow>
+        </md>
+
+        </p><p>
+          Therefore:
+        </p>
+
+        <p><md>
+          <mrow>24 = 2 \times 3 \times 2 \times 2</mrow>
+          <mrow>24 = 2^3 \times 3</mrow>
+        </md>
+
+      </p></example>
+
+      <p>
+        Different factor trees may begin with
+        different factor pairs, but they
+        produce the same prime factors.
+      </p>
+
+    </subsubsection>
+
+    <!-- REPEATED DIVISION METHOD -->
+
+    <subsubsection xml:id="prime-factorisation-division">
+
+      <title>Prime Factorisation Using Repeated Division</title>
+
+      <p>
+        In repeated division, we divide a
+        composite number successively by
+        prime numbers until the quotient is 1.
+      </p>
+
+      <example xml:id="ex-prime-division-60">
+
+        <title>Prime Factorisation of 60</title>
+
+        <p>
+          Express 60 as a product of prime factors.
+        </p>
+
+        <p><md>
+          <mrow>60 \div 2 = 30</mrow>
+          <mrow>30 \div 2 = 15</mrow>
+          <mrow>15 \div 3 = 5</mrow>
+          <mrow>5 \div 5 = 1</mrow>
+        </md>
+
+        </p><p>
+          Therefore:
+        </p>
+
+        <p><md>
+          <mrow>60 = 2 \times 2 \times 3 \times 5</mrow>
+          <mrow>60 = 2^2 \times 3 \times 5</mrow>
+        </md>
+
+      </p></example>
+
+    </subsubsection>
+
+    <!-- INVESTIGATION -->
+
+    <subsubsection xml:id="prime-factorisation-investigation">
+
+      <title>Investigating Prime Factorisation</title>
+
+      <activity xml:id="act-prime-factorisation-methods">
+
+        <title>Activity: Comparing Factorisation Methods</title>
+
+        <p>
+          Work in pairs.
+          Express 72 as a product of prime factors
+          using both the factor tree method
+          and repeated division.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Compare the prime factors obtained
+              using the two methods.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Explain why both methods give
+              the same result.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Discuss which method you find
+              easier and explain why.
+            </p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+    </subsubsection>
+
+    <!-- PRACTICE -->
+
+    <subsubsection xml:id="prime-factorisation-practice">
+
+      <title>Practice Exercise</title>
+
+      <exercise xml:id="ex-prime-factorisation-1">
+        <p>
+          Express 36 as a product of prime factors
+          using a factor tree.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-prime-factorisation-2">
+        <p>
+          Express 84 as a product of prime factors
+          using repeated division.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-prime-factorisation-3">
+        <p>
+          Express 120 as a product of prime factors
+          using index notation.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-prime-factorisation-4">
+        <p>
+          A learner expresses 48 as
+          <m>2^3 \times 6</m>.
+          Explain why this is not a complete
+          prime factorisation and write
+          the correct answer.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-prime-factorisation-5">
+        <p>
+          Find the smallest natural number
+          that has exactly three distinct
+          prime factors.
+          Explain your reasoning.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+  </subsection>
+  <!-- TOPIC 5: HIGHEST COMMON FACTOR -->
+
+  <subsection xml:id="factors-hcf">
+
+    <title>Highest Common Factor (HCF)</title>
+
+    <introduction>
+      <p>
+        Sometimes we need to divide different quantities
+        into equal groups without leaving any remainder.
+        The Highest Common Factor helps us determine
+        the greatest possible size of such groups.
+      </p>
+
+      <p>
+        The Highest Common Factor (HCF) of two or more
+        natural numbers is the greatest natural number
+        that divides each of them exactly.
+      </p>
+    </introduction>
+
+    <!-- DISCOVERY ACTIVITY -->
+
+    <subsubsection xml:id="hcf-discovery">
+
+      <title>Discovering the Highest Common Factor</title>
+
+      <activity xml:id="act-hcf-discovery">
+
+        <title>Activity: Grouping Bottle Tops</title>
+
+        <p>
+          Work in groups of three or four learners.
+          Collect 12 red bottle tops and
+          18 blue bottle tops.
+        </p>
+
+        <p>
+          Investigate how the bottle tops can be
+          arranged into the greatest possible number
+          of identical groups without mixing colours
+          or leaving any bottle tops unused.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Find all the factors of 12.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Find all the factors of 18.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Identify the common factors.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Determine the greatest common factor.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Explain what your answer means
+              in terms of the bottle tops.
+            </p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+    </subsubsection>
+
+    <!-- LISTING FACTORS -->
+
+    <subsubsection xml:id="hcf-listing">
+
+      <title>Finding HCF by Listing Factors</title>
+
+      <example xml:id="ex-hcf-listing">
+
+        <title>Finding the HCF of 24 and 36</title>
+
+        <p>
+          Find the HCF of 24 and 36.
+        </p>
+
+        <p>
+          Factors of 24:
+          <m>1,2,3,4,6,8,12,24</m>.
+        </p>
+
+        <p>
+          Factors of 36:
+          <m>1,2,3,4,6,9,12,18,36</m>.
+        </p>
+
+        <p>
+          Common factors:
+          <m>1,2,3,4,6,12</m>.
+        </p>
+
+        <p>
+          Therefore:
+          <m>\operatorname{HCF}(24,36)=12</m>.
+        </p>
+
+      </example>
+
+    </subsubsection>
+
+    <!-- PRIME FACTORISATION METHOD -->
+
+    <subsubsection xml:id="hcf-prime-factorisation">
+
+      <title>Finding HCF Using Prime Factorisation</title>
+
+      <p>
+        To find the HCF using prime factorisation,
+        express each number as a product of prime
+        factors and multiply the common prime factors
+        raised to their smallest powers.
+      </p>
+
+      <example xml:id="ex-hcf-prime">
+
+        <title>Finding the HCF of 48 and 72</title>
+
+        <p>
+          Express each number as a product
+          of prime factors.
+        </p>
+
+        <p><md>
+          <mrow>48=2^4 \times 3</mrow>
+          <mrow>72=2^3 \times 3^2</mrow>
+        </md>
+
+        </p><p>
+          Select the common prime factors
+          with the smallest powers.
+        </p>
+
+        <p><md>
+          <mrow>\operatorname{HCF}=2^3 \times 3</mrow>
+          <mrow>\operatorname{HCF}=24</mrow>
+        </md>
+
+      </p></example>
+
+    </subsubsection>
+
+    <!-- REPEATED DIVISION -->
+
+    <subsubsection xml:id="hcf-division">
+
+      <title>Finding HCF Using Repeated Division</title>
+
+      <p>
+        The repeated division method, also called
+        the Euclidean algorithm, involves dividing
+        the larger number by the smaller number
+        and continuing with the remainders until
+        the remainder becomes zero.
+      </p>
+
+      <example xml:id="ex-hcf-euclidean">
+
+        <title>Finding the HCF of 84 and 60</title>
+
+        <p><md>
+          <mrow>84=60 \times 1+24</mrow>
+          <mrow>60=24 \times 2+12</mrow>
+          <mrow>24=12 \times 2+0</mrow>
+        </md>
+
+        </p><p>
+          The last non-zero remainder is 12.
+          Therefore:
+          <m>\operatorname{HCF}(84,60)=12</m>.
+        </p>
+
+      </example>
+
+    </subsubsection>
+
+    <!-- REAL-LIFE APPLICATION -->
+
+    <subsubsection xml:id="hcf-applications">
+
+      <title>Applying HCF in Everyday Life</title>
+
+      <example xml:id="ex-hcf-school">
+
+        <title>Sharing School Resources</title>
+
+        <p>
+          A school has 48 Mathematics textbooks
+          and 72 Science textbooks.
+          The books are to be arranged into
+          the greatest possible number of identical
+          sets, with each set containing the same
+          number of Mathematics books and the same
+          number of Science books.
+        </p>
+
+        <p>
+          Find the greatest number of sets.
+        </p>
+
+        <p>
+          The HCF of 48 and 72 is 24.
+        </p>
+
+        <p>
+          Therefore, 24 identical sets can be formed.
+        </p>
+
+        <p>
+          Each set contains:
+        </p>
+
+        <p><md>
+          <mrow>48 \div 24=2</mrow>
+          <mrow>72 \div 24=3</mrow>
+        </md>
+
+        </p><p>
+          Each set contains 2 Mathematics textbooks
+          and 3 Science textbooks.
+        </p>
+
+      </example>
+
+    </subsubsection>
+
+    <!-- PRACTICE -->
+
+    <subsubsection xml:id="hcf-practice">
+
+      <title>Practice Exercise</title>
+
+      <exercise xml:id="ex-hcf-practice-1">
+        <p>
+          Find the HCF of 18 and 30
+          by listing factors.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-hcf-practice-2">
+        <p>
+          Find the HCF of 54 and 90
+          using prime factorisation.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-hcf-practice-3">
+        <p>
+          Find the HCF of 96 and 144
+          using repeated division.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-hcf-practice-4">
+        <p>
+          A farmer has 60 mangoes and 84 oranges.
+          The fruits are to be packed into the
+          greatest possible number of identical
+          baskets without any remaining.
+          Determine the number of baskets and
+          the number of each type of fruit per basket.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-hcf-practice-5">
+        <p>
+          Three ropes measure 36 m, 48 m,
+          and 60 m.
+          Find the greatest possible length
+          into which all three ropes can be cut
+          without leaving any remainder.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+  </subsection>
+  <!-- TOPIC 6: LOWEST COMMON MULTIPLE -->
+
+  <subsection xml:id="factors-lcm">
+
+    <title>Lowest Common Multiple (LCM)</title>
+
+    <introduction>
+      <p>
+        Many activities in everyday life occur at
+        regular intervals. For example, school bells,
+        transport schedules, and farming activities
+        may follow repeating patterns.
+      </p>
+
+      <p>
+        The Lowest Common Multiple (LCM) of two or
+        more natural numbers is the smallest positive
+        number that is a multiple of each number.
+      </p>
+    </introduction>
+
+    <!-- DISCOVERY ACTIVITY -->
+
+    <subsubsection xml:id="lcm-discovery">
+
+      <title>Discovering the Lowest Common Multiple</title>
+
+      <activity xml:id="act-lcm-discovery">
+
+        <title>Activity: Investigating Repeating Patterns</title>
+
+        <p>
+          Work in pairs. Imagine two school bells
+          that ring at regular intervals.
+          The first bell rings every 4 minutes,
+          while the second rings every 6 minutes.
+          Both bells ring together at 9:00 a.m.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              List the times when the first bell
+              rings during the next 30 minutes.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              List the times when the second bell
+              rings during the same period.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Identify the times when both bells
+              ring together.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Determine how many minutes pass
+              before both bells ring together
+              for the first time after 9:00 a.m.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Explain how the idea of multiples
+              helps you solve the problem.
+            </p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+      <p>
+        The multiples of 4 include
+        <m>4,8,12,16,20,24</m>.
+      </p>
+
+      <p>
+        The multiples of 6 include
+        <m>6,12,18,24,30</m>.
+      </p>
+
+      <p>
+        The smallest positive common multiple
+        is 12.
+        Therefore, the LCM of 4 and 6 is 12.
+      </p>
+
+    </subsubsection>
+
+    <!-- LISTING MULTIPLES -->
+
+    <subsubsection xml:id="lcm-listing">
+
+      <title>Finding LCM by Listing Multiples</title>
+
+      <example xml:id="ex-lcm-listing">
+
+        <title>Finding the LCM of 6 and 8</title>
+
+        <p>
+          Find the LCM of 6 and 8.
+        </p>
+
+        <p>
+          Multiples of 6:
+          <m>6,12,18,24,30,36,42,48</m>.
+        </p>
+
+        <p>
+          Multiples of 8:
+          <m>8,16,24,32,40,48</m>.
+        </p>
+
+        <p>
+          The smallest positive common multiple
+          is 24.
+        </p>
+
+        <p>
+          Therefore:
+          <m>\operatorname{LCM}(6,8)=24</m>.
+        </p>
+
+      </example>
+
+    </subsubsection>
+
+    <!-- PRIME FACTORISATION -->
+
+    <subsubsection xml:id="lcm-prime-factorisation">
+
+      <title>Finding LCM Using Prime Factorisation</title>
+
+      <p>
+        To find the LCM using prime factorisation,
+        express each number as a product of prime
+        factors. Select every prime factor appearing
+        in the numbers, using its highest power.
+      </p>
+
+      <example xml:id="ex-lcm-prime">
+
+        <title>Finding the LCM of 18 and 24</title>
+
+        <p>
+          Express each number as a product
+          of prime factors.
+        </p>
+
+        <p><md>
+          <mrow>18=2 \times 3^2</mrow>
+          <mrow>24=2^3 \times 3</mrow>
+        </md>
+
+        </p><p>
+          Select the highest power of each
+          prime factor.
+        </p>
+
+        <p><md>
+          <mrow>\operatorname{LCM}=2^3 \times 3^2</mrow>
+          <mrow>\operatorname{LCM}=8 \times 9</mrow>
+          <mrow>\operatorname{LCM}=72</mrow>
+        </md>
+
+      </p></example>
+
+    </subsubsection>
+
+    <!-- REPEATED DIVISION -->
+
+    <subsubsection xml:id="lcm-repeated-division">
+
+      <title>Finding LCM Using Repeated Division</title>
+
+      <p>
+        In the repeated division method, we divide
+        the given numbers by prime numbers.
+        A prime divisor must divide at least one
+        of the numbers exactly.
+        Numbers that are not divisible by the
+        selected prime are carried down unchanged.
+      </p>
+
+      <p>
+        Continue until all the resulting numbers
+        become 1. The LCM is the product of
+        all the prime divisors used.
+      </p>
+
+      <example xml:id="ex-lcm-division">
+
+        <title>Finding the LCM of 12 and 18</title>
+
+        <p>
+          Divide the numbers successively
+          using prime divisors.
+        </p>
+
+        <p><md>
+          <mrow>12 \div 2=6,\quad 18 \div 2=9</mrow>
+          <mrow>6 \div 2=3,\quad 9 \text{ remains unchanged}</mrow>
+          <mrow>3 \div 3=1,\quad 9 \div 3=3</mrow>
+          <mrow>3 \div 3=1</mrow>
+        </md>
+
+        </p><p>
+          Multiply the prime divisors:
+        </p>
+
+        <p><md>
+          <mrow>\operatorname{LCM}=2 \times 2 \times 3 \times 3</mrow>
+          <mrow>\operatorname{LCM}=36</mrow>
+        </md>
+
+      </p></example>
+
+    </subsubsection>
+
+    <!-- PRACTICAL APPLICATION -->
+
+    <subsubsection xml:id="lcm-applications">
+
+      <title>Applying LCM in Everyday Life</title>
+
+      <example xml:id="ex-lcm-transport">
+
+        <title>Public Transport Schedules</title>
+
+        <p>
+          Two matatus leave a bus stage at
+          8:00 a.m. The first departs every
+          15 minutes, while the second departs
+          every 20 minutes.
+        </p>
+
+        <p>
+          Determine when both matatus will
+          next depart together.
+        </p>
+
+        <p>
+          Prime factorisation gives:
+        </p>
+
+        <p><md>
+          <mrow>15=3 \times 5</mrow>
+          <mrow>20=2^2 \times 5</mrow>
+        </md>
+
+        </p><p>
+          Therefore:
+        </p>
+
+        <p><md>
+          <mrow>\operatorname{LCM}=2^2 \times 3 \times 5</mrow>
+          <mrow>\operatorname{LCM}=60</mrow>
+        </md>
+
+        </p><p>
+          Both matatus will next depart together
+          after 60 minutes, at 9:00 a.m.
+        </p>
+
+      </example>
+
+      <activity xml:id="act-lcm-school">
+
+        <title>Activity: Planning School Activities</title>
+
+        <p>
+          A school organises Mathematics revision
+          every 4 days and Science revision
+          every 6 days.
+          Both activities take place today.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Determine after how many days
+              both activities will occur
+              on the same day again.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Explain how you obtained your answer.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Discuss how LCM can help
+              in planning school activities.
+            </p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+    </subsubsection>
+
+    <!-- PRACTICE EXERCISES -->
+
+    <subsubsection xml:id="lcm-practice">
+
+      <title>Practice Exercise</title>
+
+      <exercise xml:id="ex-lcm-practice-1">
+        <p>
+          Find the LCM of 8 and 12
+          by listing multiples.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-lcm-practice-2">
+        <p>
+          Find the LCM of 24 and 36
+          using prime factorisation.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-lcm-practice-3">
+        <p>
+          Find the LCM of 15, 20, and 30
+          using repeated division.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-lcm-practice-4">
+        <p>
+          Three school bells ring every
+          6, 8, and 12 minutes respectively.
+          If they ring together at 10:00 a.m.,
+          determine when they will next
+          ring together.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-lcm-practice-5">
+        <p>
+          Two farmers spray their crops
+          every 9 days and 12 days respectively.
+          If both spray their crops today,
+          after how many days will they
+          spray on the same day again?
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-lcm-practice-6">
+        <p>
+          Explain why the LCM of two
+          different prime numbers is
+          equal to their product.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+  </subsection>
+  <!-- TOPIC 7: APPLICATIONS OF HCF AND LCM -->
+
+  <subsection xml:id="factors-hcf-lcm-applications">
+
+    <title>Applications of HCF and LCM</title>
+
+    <introduction>
+      <p>
+        Highest Common Factor and Lowest Common Multiple
+        are useful in solving everyday problems involving
+        grouping, sharing, measurement, and repeated events.
+      </p>
+
+      <p>
+        The challenge is to decide which concept
+        is appropriate for a particular situation.
+      </p>
+    </introduction>
+
+    <subsubsection xml:id="choosing-hcf-lcm">
+
+      <title>When Should We Use HCF or LCM?</title>
+
+      <p>
+        We commonly use HCF when dividing quantities
+        into the greatest possible number of identical
+        groups without leaving any remainder.
+      </p>
+
+      <p>
+        We commonly use LCM when finding the smallest
+        quantity divisible by several numbers or
+        determining when repeating events will
+        occur together again.
+      </p>
+
+      <activity xml:id="act-choose-hcf-lcm">
+
+        <title>Activity: Choosing the Correct Method</title>
+
+        <p>
+          Work in pairs. Read each situation
+          and decide whether HCF or LCM
+          would be more appropriate.
+          Give reasons for your choices.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              A farmer wants to divide 36 mangoes
+              and 48 oranges into the greatest
+              possible number of identical packages.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Two school bells ring every
+              8 minutes and 12 minutes.
+              Determine when they will
+              next ring together.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Three ropes measuring 24 m,
+              36 m, and 60 m are to be cut
+              into equal pieces of the
+              greatest possible length.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Two matatus leave a bus stage
+              every 15 minutes and 20 minutes.
+              Determine when they will
+              next leave together.
+            </p>
+          </li>
+        </ol>
+
+        </p><p>
+          Present your decisions to another pair
+          and discuss any differences.
+        </p>
+
+      </activity>
+
+    </subsubsection>
+
+    <subsubsection xml:id="hcf-lcm-worked-applications">
+
+      <title>Worked Examples</title>
+
+      <example xml:id="ex-hcf-fruit-packages">
+
+        <title>Packaging Fruits</title>
+
+        <p>
+          A trader has 72 mangoes and 96 oranges.
+          The fruits are to be packed into
+          the greatest possible number of identical
+          packages without any fruit remaining.
+          Each package must contain the same number
+          of mangoes and the same number of oranges.
+        </p>
+
+        <p>
+          Find the number of packages and
+          the number of each fruit per package.
+        </p>
+
+        <p>
+          We use HCF because we need the greatest
+          possible number of identical packages.
+        </p>
+
+        <p><md>
+          <mrow>72=2^3 \times 3^2</mrow>
+          <mrow>96=2^5 \times 3</mrow>
+          <mrow>\operatorname{HCF}=2^3 \times 3=24</mrow>
+        </md>
+
+        </p><p>
+          Therefore, 24 packages can be prepared.
+        </p>
+
+        <p><md>
+          <mrow>72 \div 24=3</mrow>
+          <mrow>96 \div 24=4</mrow>
+        </md>
+
+        </p><p>
+          Each package contains 3 mangoes
+          and 4 oranges.
+        </p>
+
+      </example>
+
+      <example xml:id="ex-lcm-school-events">
+
+        <title>Planning School Activities</title>
+
+        <p>
+          A school conducts a Mathematics assessment
+          every 6 days and a Science assessment
+          every 8 days.
+          Both assessments take place today.
+        </p>
+
+        <p>
+          After how many days will both
+          assessments occur on the same day again?
+        </p>
+
+        <p>
+          We use LCM because the activities
+          repeat at regular intervals.
+        </p>
+
+        <p><md>
+          <mrow>6=2 \times 3</mrow>
+          <mrow>8=2^3</mrow>
+          <mrow>\operatorname{LCM}=2^3 \times 3=24</mrow>
+        </md>
+
+        </p><p>
+          Both assessments will occur together
+          again after 24 days.
+        </p>
+
+      </example>
+
+    </subsubsection>
+
+    <subsubsection xml:id="hcf-lcm-investigation">
+
+      <title>Investigating Real-Life Problems</title>
+
+      <activity xml:id="act-hcf-lcm-investigation">
+
+        <title>Activity: Mathematics in Our Community</title>
+
+        <p>
+          Work in groups of four learners.
+          Identify two situations in your
+          school or community where HCF
+          or LCM could be applied.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Describe each situation clearly.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Identify the quantities involved.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Decide whether HCF or LCM
+              is appropriate.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Solve the problem and explain
+              your mathematical reasoning.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Present your findings to the class.
+            </p>
+          </li>
+        </ol>
+
+      </p></activity>
+
+    </subsubsection>
+
+    <subsubsection xml:id="hcf-lcm-application-practice">
+
+      <title>Practice Exercise</title>
+
+      <exercise xml:id="ex-hcf-lcm-app-1">
+        <p>
+          A school has 84 pencils and 126 pens.
+          Find the greatest number of identical
+          stationery sets that can be prepared
+          without any items remaining.
+          State the contents of each set.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-hcf-lcm-app-2">
+        <p>
+          Two buses leave a terminal every
+          18 minutes and 24 minutes.
+          If they leave together at 7:30 a.m.,
+          determine when they will next
+          leave together.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-hcf-lcm-app-3">
+        <p>
+          Three ropes measure 45 m, 60 m,
+          and 75 m.
+          Find the greatest possible length
+          into which they can be cut
+          without any remainder.
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-hcf-lcm-app-4">
+        <p>
+          Three learners visit the school library
+          every 4 days, 6 days, and 9 days.
+          If they visit together today,
+          after how many days will they
+          next visit together?
+        </p>
+      </exercise>
+
+      <exercise xml:id="ex-hcf-lcm-app-5">
+        <p>
+          A learner claims that HCF is always
+          smaller than LCM.
+          Investigate the claim using
+          at least three pairs of natural numbers.
+          Explain your conclusion.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+  </subsection>
+  <!-- END-OF-SUB-STRAND ASSESSMENT -->
+
+  <subsection xml:id="factors-assessment">
+
+    <title>End-of-Sub-strand Assessment: Factors</title>
+
+    <introduction>
+      <p>
+        This assessment brings together the concepts
+        and skills developed throughout the Factors
+        sub-strand.
+      </p>
+
+      <p>
+        Work independently unless instructed otherwise.
+        Show your working, explain your reasoning,
+        and apply appropriate mathematical methods.
+      </p>
+    </introduction>
+
+    <subsubsection xml:id="factors-assessment-basic">
+
+      <title>Section A: Knowledge and Understanding</title>
+
+      <exercise xml:id="factors-assess-1">
+        <p>
+          List all the factors of 48.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-2">
+        <p>
+          Write the first eight positive multiples of 9.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-3">
+        <p>
+          Identify the prime numbers among
+          <m>21, 23, 29, 33, 37, 39</m>.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-4">
+        <p>
+          Explain why 1 is neither prime nor composite.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-5">
+        <p>
+          Determine whether 7,128 is divisible
+          by 3, 4, 6, 8, 9, and 11.
+          Justify each answer using divisibility rules.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+    <subsubsection xml:id="factors-assessment-skills">
+
+      <title>Section B: Mathematical Skills</title>
+
+      <exercise xml:id="factors-assess-6">
+        <p>
+          Express 180 as a product of prime factors
+          using index notation.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-7">
+        <p>
+          Find the HCF of 72, 108, and 144
+          using prime factorisation.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-8">
+        <p>
+          Find the LCM of 18, 24, and 30
+          using repeated division.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-9">
+        <p>
+          Find the HCF of 252 and 198
+          using the Euclidean algorithm.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-10">
+        <p>
+          Find the smallest digit that can replace
+          the missing digit in <m>53\Box 4</m>
+          to make the number divisible by 9.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+    <subsubsection xml:id="factors-assessment-application">
+
+      <title>Section C: Real-Life Applications</title>
+
+      <exercise xml:id="factors-assess-11">
+        <p>
+          A school has 96 Mathematics textbooks,
+          144 Science textbooks, and 120 English
+          textbooks.
+        </p>
+
+        <p>
+          The books are to be arranged into the
+          greatest possible number of identical sets
+          without any books remaining.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Determine the greatest number of sets.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Find the number of books of each
+              subject in one set.
+            </p>
+          </li>
+        </ol>
+      </p></exercise>
+
+      <exercise xml:id="factors-assess-12">
+        <p>
+          Three matatus leave a bus stage every
+          12 minutes, 18 minutes, and 30 minutes.
+          If they depart together at 7:00 a.m.,
+          determine when they will next
+          depart together.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-13">
+        <p>
+          A farmer has three ropes measuring
+          84 m, 126 m, and 210 m.
+          The ropes are to be cut into equal
+          pieces of the greatest possible length.
+        </p>
+
+        <p><ol>
+          <li>
+            <p>
+              Find the length of each piece.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Determine the total number
+              of pieces obtained.
+            </p>
+          </li>
+        </ol>
+      </p></exercise>
+
+      <exercise xml:id="factors-assess-14">
+        <p>
+          Two school clubs meet every 8 days
+          and 12 days respectively.
+          Both clubs meet today.
+        </p>
+
+        <p>
+          Determine how many times they will
+          meet on the same day again
+          during the next 96 days.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+    <subsubsection xml:id="factors-assessment-challenge">
+
+      <title>Section D: Reasoning and Challenge</title>
+
+      <exercise xml:id="factors-assess-15">
+        <p>
+          Two natural numbers have an HCF of 6
+          and an LCM of 180.
+          One of the numbers is 30.
+          Find the other number and explain
+          your reasoning.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-16">
+        <p>
+          Find the smallest positive number
+          that is divisible by 6, 8, 9, and 11.
+          Explain your method.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-17">
+        <p>
+          A learner claims that the HCF of
+          any two different natural numbers
+          must be smaller than both numbers.
+        </p>
+
+        <p>
+          Investigate the claim using examples
+          and explain whether it is correct.
+        </p>
+      </exercise>
+
+      <exercise xml:id="factors-assess-18">
+        <p>
+          Find two different pairs of natural
+          numbers whose HCF is 4 and LCM is 120.
+          Explain how you obtained the pairs.
+        </p>
+      </exercise>
+
+    </subsubsection>
+
+    <subsubsection xml:id="factors-assessment-reflection">
+
+      <title>Self-Assessment and Reflection</title>
+
+      <p>
+        Reflect on your learning by considering
+        the following questions.
+      </p>
+
+      <p><ol>
+        <li>
+          <p>
+            Which method of finding HCF
+            do you understand best?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            Which method of finding LCM
+            do you prefer, and why?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            How can you distinguish between
+            problems requiring HCF and LCM?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            Which concepts do you need
+            to practise further?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            Describe one situation in your
+            community where you could
+            apply factors or multiples.
+          </p>
+        </li>
+      </ol>
+
+    </p></subsubsection>
+
+  </subsection>
+</section>

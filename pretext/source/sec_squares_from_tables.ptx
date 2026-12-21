@@ -1,0 +1,1129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-squares-from-tables">
+
+  <title>Squares from Tables</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Explain the purpose of mathematical square tables.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Identify rows and columns in square tables.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Find squares of numbers using mathematical tables.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Use mean differences to estimate squares
+          of numbers between tabulated values.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply square tables to solve mathematical problems.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="square-tables-introduction">
+
+    <title>Introduction to Mathematical Square Tables</title>
+
+    <p>
+      Mathematical tables are organised lists
+      of numerical values used to perform
+      mathematical calculations.
+    </p>
+
+    <p>
+      Square tables contain the squares
+      of different numbers.
+    </p>
+
+    <p>
+      Instead of multiplying a number by itself,
+      we can locate the number in a square table
+      and read its square.
+    </p>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Find the square of 12.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Locate 12 in a square table.
+        </p>
+
+        <p>
+          Its corresponding square is 144.
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>12^2=144</m>
+        </p>
+
+      </solution>
+    </example>
+
+    <remark>
+      <title>Important Note</title>
+
+      <p>
+        Square tables help us obtain numerical
+        results without performing lengthy
+        multiplication calculations.
+      </p>
+
+      <p>
+        However, learners should understand
+        the mathematical meaning of squaring
+        before using tables.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- READING TABLES -->
+
+  <subsection xml:id="reading-square-tables">
+
+    <title>Reading Rows and Columns in Square Tables</title>
+
+    <p>
+      A mathematical square table is arranged
+      in rows and columns.
+    </p>
+
+    <p>
+      In the teaching table below, the row
+      identifies the first two digits after
+      the decimal point has been positioned,
+      while the column identifies the next digit.
+    </p>
+
+    <p>
+      For example, row 1.2 and column 3
+      represent the number 1.23.
+    </p>
+
+    <p>
+      The table gives squares to four
+      decimal places where necessary.
+    </p>
+
+    <table xml:id="teaching-square-table">
+
+      <title>Illustrative Mathematical Square Table</title>
+
+      <tabular>
+
+        <row>
+          <cell>Number</cell>
+          <cell>0</cell>
+          <cell>1</cell>
+          <cell>2</cell>
+          <cell>3</cell>
+          <cell>4</cell>
+          <cell>5</cell>
+          <cell>6</cell>
+          <cell>7</cell>
+          <cell>8</cell>
+          <cell>9</cell>
+        </row>
+
+        <row>
+          <cell>1.2</cell>
+          <cell>1.4400</cell>
+          <cell>1.4641</cell>
+          <cell>1.4884</cell>
+          <cell>1.5129</cell>
+          <cell>1.5376</cell>
+          <cell>1.5625</cell>
+          <cell>1.5876</cell>
+          <cell>1.6129</cell>
+          <cell>1.6384</cell>
+          <cell>1.6641</cell>
+        </row>
+
+        <row>
+          <cell>1.3</cell>
+          <cell>1.6900</cell>
+          <cell>1.7161</cell>
+          <cell>1.7424</cell>
+          <cell>1.7689</cell>
+          <cell>1.7956</cell>
+          <cell>1.8225</cell>
+          <cell>1.8496</cell>
+          <cell>1.8769</cell>
+          <cell>1.9044</cell>
+          <cell>1.9321</cell>
+        </row>
+
+      </tabular>
+
+    </table>
+
+    <p>
+      The table is provided for learning
+      and demonstration purposes.
+      Other mathematical tables may use
+      different arrangements or precision.
+    </p>
+
+  </subsection>
+
+
+  <!-- DIRECT READING -->
+
+  <subsection xml:id="finding-squares-directly-tables">
+
+    <title>Finding Squares Directly from Tables</title>
+
+    <example>
+      <title>Worked Example 2: Square of 1.23</title>
+
+      <statement>
+        <p>
+          Use the table to find
+          <m>1.23^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Locate row 1.2.
+        </p>
+
+        <p>
+          Step 2: Move across to column 3.
+        </p>
+
+        <p>
+          Step 3: Read the value at
+          the intersection.
+        </p>
+
+        <p>
+          The value is 1.5129.
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>1.23^2=1.5129</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 3: Square of 1.37</title>
+
+      <statement>
+        <p>
+          Use the table to find
+          <m>1.37^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Locate row 1.3.
+        </p>
+
+        <p>
+          Step 2: Move across to column 7.
+        </p>
+
+        <p>
+          Step 3: Read the corresponding value.
+        </p>
+
+        <p>
+          The value is 1.8769.
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>1.37^2=1.8769</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="square-tables-checkpoint-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+
+        <p>
+          Use the table to find:
+        </p>
+
+        <ol marker="(a)">
+          <li>
+            <p><m>1.25^2</m></p>
+          </li>
+
+          <li>
+            <p><m>1.32^2</m></p>
+          </li>
+
+          <li>
+            <p><m>1.39^2</m></p>
+          </li>
+        </ol>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          (a) <m>1.5625</m>
+        </p>
+
+        <p>
+          (b) <m>1.7424</m>
+        </p>
+
+        <p>
+          (c) <m>1.9321</m>
+        </p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- DECIMAL POSITION -->
+
+  <subsection xml:id="decimal-position-square-tables">
+
+    <title>Positioning Decimal Points</title>
+
+    <p>
+      Sometimes, the number whose square
+      is required is larger or smaller
+      than the numbers listed in the table.
+    </p>
+
+    <p>
+      We can use place value and powers
+      of ten to obtain the required square.
+    </p>
+
+    <example>
+      <title>Worked Example 4: Square of 12.5</title>
+
+      <statement>
+        <p>
+          Use the table to calculate
+          <m>12.5^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Express 12.5 in terms
+          of a tabulated number.
+        </p>
+
+        <p>
+          <m>12.5=1.25\times10</m>
+        </p>
+
+        <p>
+          Step 2: Square both factors.
+        </p>
+
+        <p>
+          <m>
+            12.5^2=1.25^2\times10^2
+          </m>
+        </p>
+
+        <p>
+          Step 3: From the table:
+        </p>
+
+        <p>
+          <m>1.25^2=1.5625</m>
+        </p>
+
+        <p>
+          Step 4: Multiply by 100.
+        </p>
+
+        <p>
+          <m>
+            1.5625\times100=156.25
+          </m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>12.5^2=156.25</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 5: Square of 0.125</title>
+
+      <statement>
+        <p>
+          Use the table to calculate
+          <m>0.125^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>0.125=1.25\times10^{-1}</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            0.125^2=1.25^2\times10^{-2}
+          </m>
+        </p>
+
+        <p>
+          From the table:
+        </p>
+
+        <p>
+          <m>1.25^2=1.5625</m>
+        </p>
+
+        <p>
+          Hence:
+        </p>
+
+        <p>
+          <m>
+            0.125^2=1.5625\times0.01
+          </m>
+        </p>
+
+        <p>
+          <m>0.125^2=0.015625</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <remark>
+      <title>Key Rule</title>
+
+      <p>
+        When a number is multiplied by 10,
+        its square is multiplied by 100.
+      </p>
+
+      <p>
+        When a number is divided by 10,
+        its square is divided by 100.
+      </p>
+
+      <p>
+        In general:
+      </p>
+
+      <p>
+        <m>
+          (a\times10^n)^2=a^2\times10^{2n}
+        </m>
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- MEAN DIFFERENCES -->
+
+  <subsection xml:id="mean-differences-square-tables">
+
+    <title>Using Mean Differences</title>
+
+    <p>
+      Some mathematical tables provide
+      mean differences to help estimate
+      values between tabulated numbers.
+    </p>
+
+    <p>
+      Mean differences are used
+      to make small adjustments
+      to a value read from the table.
+    </p>
+
+    <p>
+      The following example demonstrates
+      the principle using linear interpolation.
+    </p>
+
+    <example>
+      <title>Worked Example 6: Estimating the Square of 1.234</title>
+
+      <statement>
+        <p>
+          Estimate <m>1.234^2</m>
+          using the values for
+          <m>1.23^2</m> and <m>1.24^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Read the two values
+          from the table.
+        </p>
+
+        <p>
+          <m>1.23^2=1.5129</m>
+        </p>
+
+        <p>
+          <m>1.24^2=1.5376</m>
+        </p>
+
+        <p>
+          Step 2: Find the difference.
+        </p>
+
+        <p>
+          <m>1.5376-1.5129=0.0247</m>
+        </p>
+
+        <p>
+          Step 3: Determine the position
+          of 1.234 between 1.23 and 1.24.
+        </p>
+
+        <p>
+          <m>
+            \frac{1.234-1.23}{1.24-1.23}
+            =0.4
+          </m>
+        </p>
+
+        <p>
+          Step 4: Calculate the adjustment.
+        </p>
+
+        <p>
+          <m>0.4\times0.0247=0.00988</m>
+        </p>
+
+        <p>
+          Step 5: Add the adjustment
+          to the lower tabulated value.
+        </p>
+
+        <p>
+          <m>1.5129+0.00988=1.52278</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>1.234^2\approx1.5228</m>
+        </p>
+
+        <p>
+          The result is an approximation
+          because linear interpolation
+          has been used.
+        </p>
+
+      </solution>
+    </example>
+
+    <remark>
+      <title>Remember</title>
+
+      <p>
+        Different mathematical tables
+        may provide different levels
+        of precision.
+      </p>
+
+      <p>
+        Always follow the instructions
+        accompanying the table being used.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- PRACTICAL APPLICATION -->
+
+  <subsection xml:id="applications-square-tables">
+
+    <title>Applications of Square Tables</title>
+
+    <example>
+      <title>Worked Example 7: Area of a Square Garden</title>
+
+      <statement>
+
+        <p>
+          A square vegetable garden
+          measures 13.2 metres on each side.
+        </p>
+
+        <p>
+          Use the square table
+          to calculate its area.
+        </p>
+
+      </statement>
+
+      <solution>
+
+        <p>
+          Area of a square:
+        </p>
+
+        <p>
+          <m>A=s^2</m>
+        </p>
+
+        <p>
+          <m>A=13.2^2</m>
+        </p>
+
+        <p>
+          Express 13.2 as:
+        </p>
+
+        <p>
+          <m>13.2=1.32\times10</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            13.2^2=1.32^2\times100
+          </m>
+        </p>
+
+        <p>
+          From the table:
+        </p>
+
+        <p>
+          <m>1.32^2=1.7424</m>
+        </p>
+
+        <p>
+          Hence:
+        </p>
+
+        <p>
+          <m>A=1.7424\times100</m>
+        </p>
+
+        <p>
+          <m>A=174.24</m>
+        </p>
+
+        <p>
+          The area is 174.24 square metres.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <activity xml:id="activity-square-tables">
+
+      <title>Practical Activity: Comparing Square Gardens</title>
+
+      <introduction>
+
+        <p>
+          Two groups of learners plan
+          to establish square vegetable gardens.
+        </p>
+
+        <p>
+          Group A proposes a garden
+          measuring 12.5 metres on each side.
+        </p>
+
+        <p>
+          Group B proposes a garden
+          measuring 13.5 metres on each side.
+        </p>
+
+        <p>
+          Use the square table to answer
+          the following questions.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the area of
+            Group A's garden.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>12.5^2=156.25</m>
+          </p>
+
+          <p>
+            Area = 156.25 square metres.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the area of
+            Group B's garden.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>13.5^2=182.25</m>
+          </p>
+
+          <p>
+            Area = 182.25 square metres.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the difference
+            between the two areas.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>182.25-156.25=26</m>
+          </p>
+
+          <p>
+            Group B's garden is larger
+            by 26 square metres.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-square-tables">
+
+    <title>Interactive Practice</title>
+
+    <p>
+      Use the mathematical square table
+      provided earlier in this section.
+    </p>
+
+    <p>
+      Enter your answers and check your work.
+    </p>
+
+
+    <exercise xml:id="square-tables-interactive-1">
+
+      <title>Question 1</title>
+
+      <statement>
+
+        <p>
+          Use the table to find
+          <m>1.26^2</m>.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="10"
+                  answer="1.5876"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! The square
+                of 1.26 is 1.5876.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Locate row 1.2 and column 6.
+              </p>
+
+              <p>
+                The corresponding value
+                is 1.5876.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="square-tables-interactive-2">
+
+      <title>Question 2</title>
+
+      <statement>
+
+        <p>
+          Use the table to find
+          <m>1.34^2</m>.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="10"
+                  answer="1.7956"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent!
+                <m>1.34^2=1.7956</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Locate row 1.3 and column 4.
+              </p>
+
+              <p>
+                The corresponding value
+                is 1.7956.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="square-tables-interactive-3">
+
+      <title>Question 3: Decimal Position</title>
+
+      <statement>
+
+        <p>
+          Use the table to calculate
+          <m>12.8^2</m>.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="10"
+                  answer="163.84"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done!
+                <m>12.8^2=163.84</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                From the table:
+              </p>
+
+              <p>
+                <m>1.28^2=1.6384</m>
+              </p>
+
+              <p>
+                Therefore:
+              </p>
+
+              <p>
+                <m>
+                  12.8^2=1.6384\times100
+                </m>
+              </p>
+
+              <p>
+                <m>12.8^2=163.84</m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- CHALLENGE QUESTIONS -->
+
+  <subsection xml:id="square-tables-challenge">
+
+    <title>Challenge Questions</title>
+
+    <exercise xml:id="square-tables-challenge-1">
+
+      <statement>
+
+        <p>
+          Use the square table to evaluate:
+        </p>
+
+        <p>
+          <m>12.5^2+13.5^2</m>
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          <m>12.5^2=156.25</m>
+        </p>
+
+        <p>
+          <m>13.5^2=182.25</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>156.25+182.25=338.5</m>
+        </p>
+
+      </answer>
+    </exercise>
+
+
+    <exercise xml:id="square-tables-challenge-2">
+
+      <statement>
+
+        <p>
+          Use the square table to calculate:
+        </p>
+
+        <p>
+          <m>13.7^2-12.3^2</m>
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          <m>13.7^2=187.69</m>
+        </p>
+
+        <p>
+          <m>12.3^2=151.29</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>187.69-151.29=36.4</m>
+        </p>
+
+      </answer>
+    </exercise>
+
+
+    <exercise xml:id="square-tables-challenge-3">
+
+      <statement>
+
+        <p>
+          A learner uses a square table
+          and obtains 1.5625 for
+          the square of 12.5.
+        </p>
+
+        <p>
+          Explain the learner's mistake
+          and give the correct answer.
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          The learner has not adjusted
+          the decimal position correctly.
+        </p>
+
+        <p>
+          From the table:
+        </p>
+
+        <p>
+          <m>1.25^2=1.5625</m>
+        </p>
+
+        <p>
+          However:
+        </p>
+
+        <p>
+          <m>12.5=1.25\times10</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            12.5^2=1.5625\times100
+          </m>
+        </p>
+
+        <p>
+          <m>12.5^2=156.25</m>
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+</section>

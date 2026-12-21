@@ -1,0 +1,1033 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-combined-operations-decimals">
+
+  <title>Combined Operations of Decimals</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Apply the correct order of operations
+          when evaluating decimal expressions.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Perform calculations involving
+          addition, subtraction, multiplication
+          and division of decimals.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Evaluate decimal expressions
+          involving brackets and the word "of".
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Solve real-life problems involving
+          combined operations of decimals.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Explain and verify solutions
+          to mathematical problems.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="combined-decimals-introduction">
+
+    <title>Understanding Combined Operations</title>
+
+    <p>
+      Some mathematical expressions contain
+      more than one operation.
+    </p>
+
+    <p>
+      When evaluating such expressions,
+      operations must be performed
+      in the correct order.
+    </p>
+
+    <p>
+      The order of operations is commonly
+      remembered using BODMAS.
+    </p>
+
+    <remark>
+      <title>Key Point: BODMAS</title>
+
+      <p>
+        B represents Brackets.
+      </p>
+
+      <p>
+        O represents Orders or powers.
+        The word "of" also indicates
+        multiplication in many expressions.
+      </p>
+
+      <p>
+        D represents Division.
+      </p>
+
+      <p>
+        M represents Multiplication.
+      </p>
+
+      <p>
+        A represents Addition.
+      </p>
+
+      <p>
+        S represents Subtraction.
+      </p>
+
+      <p>
+        Multiplication and division
+        have equal priority and are
+        performed from left to right.
+      </p>
+
+      <p>
+        Addition and subtraction
+        also have equal priority and
+        are performed from left to right.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- ADDITION AND SUBTRACTION -->
+
+  <subsection xml:id="combined-decimals-addition-subtraction">
+
+    <title>Combined Addition and Subtraction</title>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>12.75+8.6-4.85</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Add the first two numbers.
+        </p>
+
+        <p>
+          <m>
+            12.75+8.6=21.35
+          </m>
+        </p>
+
+        <p>
+          Step 2: Subtract 4.85.
+        </p>
+
+        <p>
+          <m>
+            21.35-4.85=16.50
+          </m>
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>16.5</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-combined-decimals-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>25.8-7.45+3.65</m>.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Perform the operations from left to right.
+        </p>
+
+        <p>
+          <m>
+            25.8-7.45=18.35
+          </m>
+        </p>
+
+        <p>
+          <m>
+            18.35+3.65=22
+          </m>
+        </p>
+
+        <p>
+          The answer is <m>22</m>.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- MULTIPLICATION AND DIVISION -->
+
+  <subsection xml:id="combined-decimals-multiplication-division">
+
+    <title>Combined Multiplication and Division</title>
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>6.4\div0.8\times1.25</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Perform division.
+        </p>
+
+        <p>
+          <m>
+            6.4\div0.8=8
+          </m>
+        </p>
+
+        <p>
+          Step 2: Multiply.
+        </p>
+
+        <p>
+          <m>
+            8\times1.25=10
+          </m>
+        </p>
+
+        <p>
+          Therefore, the answer is <m>10</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-combined-decimals-2">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>9.6\div1.2\times0.75</m>.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Step 1: Divide.
+        </p>
+
+        <p>
+          <m>9.6\div1.2=8</m>
+        </p>
+
+        <p>
+          Step 2: Multiply.
+        </p>
+
+        <p>
+          <m>8\times0.75=6</m>
+        </p>
+
+        <p>
+          The answer is <m>6</m>.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- BRACKETS -->
+
+  <subsection xml:id="combined-decimals-brackets">
+
+    <title>Combined Operations Involving Brackets</title>
+
+    <p>
+      Expressions inside brackets
+      must be evaluated before
+      operations outside the brackets.
+    </p>
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            (3.6+1.4)\times2.5-4.8\div1.2
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Simplify the brackets.
+        </p>
+
+        <p>
+          <m>
+            3.6+1.4=5
+          </m>
+        </p>
+
+        <p>
+          Step 2: Perform multiplication.
+        </p>
+
+        <p>
+          <m>
+            5\times2.5=12.5
+          </m>
+        </p>
+
+        <p>
+          Step 3: Perform division.
+        </p>
+
+        <p>
+          <m>
+            4.8\div1.2=4
+          </m>
+        </p>
+
+        <p>
+          Step 4: Subtract.
+        </p>
+
+        <p>
+          <m>
+            12.5-4=8.5
+          </m>
+        </p>
+
+        <p>
+          Therefore, the answer is <m>8.5</m>.
+        </p>
+
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <!-- CHALLENGING COMBINED OPERATIONS -->
+
+  <subsection xml:id="challenging-combined-decimals">
+
+    <title>Challenging Combined Operations</title>
+
+    <p>
+      More complex decimal expressions
+      may contain brackets, "of",
+      multiplication, division,
+      addition and subtraction.
+    </p>
+
+    <p>
+      Work systematically and show
+      each calculation clearly.
+    </p>
+
+    <example>
+      <title>Worked Example 4: All Operations</title>
+
+      <statement>
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            0.5\text{ of }(8.4-2.4)
+            +6.3\div0.9\times1.2-1.1
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Simplify the brackets.
+        </p>
+
+        <p>
+          <m>
+            8.4-2.4=6
+          </m>
+        </p>
+
+        <p>
+          Step 2: Evaluate "of".
+        </p>
+
+        <p>
+          <m>
+            0.5\times6=3
+          </m>
+        </p>
+
+        <p>
+          Step 3: Perform division.
+        </p>
+
+        <p>
+          <m>
+            6.3\div0.9=7
+          </m>
+        </p>
+
+        <p>
+          Step 4: Perform multiplication.
+        </p>
+
+        <p>
+          <m>
+            7\times1.2=8.4
+          </m>
+        </p>
+
+        <p>
+          Step 5: Perform addition and subtraction.
+        </p>
+
+        <p>
+          <m>
+            3+8.4-1.1=10.3
+          </m>
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>10.3</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-combined-decimals-3">
+
+      <title>Checkpoint 3: Challenge</title>
+
+      <statement>
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            (4.8+1.2)\times0.75
+            +3.6\div0.9-2.5
+          </m>
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Step 1: Simplify the brackets.
+        </p>
+
+        <p>
+          <m>
+            4.8+1.2=6
+          </m>
+        </p>
+
+        <p>
+          Step 2: Multiply.
+        </p>
+
+        <p>
+          <m>
+            6\times0.75=4.5
+          </m>
+        </p>
+
+        <p>
+          Step 3: Divide.
+        </p>
+
+        <p>
+          <m>
+            3.6\div0.9=4
+          </m>
+        </p>
+
+        <p>
+          Step 4: Add and subtract.
+        </p>
+
+        <p>
+          <m>
+            4.5+4-2.5=6
+          </m>
+        </p>
+
+        <p>
+          The answer is <m>6</m>.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- REAL-LIFE APPLICATION -->
+
+  <subsection xml:id="combined-decimals-real-life">
+
+    <title>Real-Life Application: School Shopping</title>
+
+    <activity xml:id="activity-decimal-shopping-budget">
+
+      <title>Activity: Managing a Shopping Budget</title>
+
+      <introduction>
+
+        <p>
+          A school purchases 4 exercise books
+          at KSh 85.50 each and 3 pens
+          at KSh 25.75 each.
+        </p>
+
+        <p>
+          The school pays KSh 500.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the total cost
+            of the exercise books.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              4\times85.50=342
+            </m>
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the total cost
+            of the pens.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              3\times25.75=77.25
+            </m>
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the total amount spent.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              342+77.25=419.25
+            </m>
+          </p>
+
+          <p>
+            The total cost is KSh 419.25.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the change received.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              500-419.25=80.75
+            </m>
+          </p>
+
+          <p>
+            The change is KSh 80.75.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-combined-decimals">
+
+    <title>Interactive Practice: Combined Operations of Decimals</title>
+
+    <p>
+      Evaluate each expression using
+      the correct order of operations.
+    </p>
+
+    <p>
+      Enter your answer and select Check.
+      If incorrect, study the worked solution.
+    </p>
+
+
+    <!-- QUESTION 1 -->
+
+    <exercise xml:id="combined-decimals-interactive-1">
+
+      <title>Question 1: Addition and Multiplication</title>
+
+      <statement>
+
+        <p>
+          Evaluate:
+          <m>2.5+1.2\times3</m>.
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="6.1"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The answer is 6.1.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Multiply first.
+              </p>
+
+              <p>
+                <m>
+                  1.2\times3=3.6
+                </m>
+              </p>
+
+              <p>
+                Step 2: Add.
+              </p>
+
+              <p>
+                <m>
+                  2.5+3.6=6.1
+                </m>
+              </p>
+
+              <p>
+                The correct answer is 6.1.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 2 -->
+
+    <exercise xml:id="combined-decimals-interactive-2">
+
+      <title>Question 2: Brackets and Division</title>
+
+      <statement>
+
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            (7.5-2.5)\div0.5+1.2
+          </m>
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="11.2"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! The answer is 11.2.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Simplify the brackets.
+              </p>
+
+              <p>
+                <m>
+                  7.5-2.5=5
+                </m>
+              </p>
+
+              <p>
+                Step 2: Divide.
+              </p>
+
+              <p>
+                <m>
+                  5\div0.5=10
+                </m>
+              </p>
+
+              <p>
+                Step 3: Add.
+              </p>
+
+              <p>
+                <m>
+                  10+1.2=11.2
+                </m>
+              </p>
+
+              <p>
+                The correct answer is 11.2.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 3 -->
+
+    <exercise xml:id="combined-decimals-interactive-3">
+
+      <title>Question 3: All Operations Challenge</title>
+
+      <statement>
+
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            (6.4-2.4)\times1.5
+            +0.5\text{ of }8
+            -3.6\div0.9
+          </m>
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="6"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent!
+                You have correctly applied
+                the order of operations.
+              </p>
+
+              <p>
+                The answer is 6.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Simplify the brackets.
+              </p>
+
+              <p>
+                <m>
+                  6.4-2.4=4
+                </m>
+              </p>
+
+              <p>
+                Step 2: Multiply.
+              </p>
+
+              <p>
+                <m>
+                  4\times1.5=6
+                </m>
+              </p>
+
+              <p>
+                Step 3: Evaluate "of".
+              </p>
+
+              <p>
+                <m>
+                  0.5\times8=4
+                </m>
+              </p>
+
+              <p>
+                Step 4: Divide.
+              </p>
+
+              <p>
+                <m>
+                  3.6\div0.9=4
+                </m>
+              </p>
+
+              <p>
+                Step 5: Add and subtract.
+              </p>
+
+              <p>
+                <m>
+                  6+4-4=6
+                </m>
+              </p>
+
+              <p>
+                The correct answer is 6.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 4 -->
+
+    <exercise xml:id="combined-decimals-interactive-4">
+
+      <title>Question 4: Real-Life Application</title>
+
+      <statement>
+
+        <p>
+          A school buys 4 exercise books
+          at KSh 85.50 each and 3 pens
+          at KSh 25.75 each.
+        </p>
+
+        <p>
+          If the school pays KSh 500,
+          calculate the change received.
+        </p>
+
+        <p>
+          Enter your answer in shillings:
+          <fillin mode="number"
+                  width="10"
+                  answer="80.75"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The change
+                is KSh 80.75.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Calculate the cost
+                of exercise books.
+              </p>
+
+              <p>
+                <m>
+                  4\times85.50=342
+                </m>
+              </p>
+
+              <p>
+                Step 2: Calculate the cost of pens.
+              </p>
+
+              <p>
+                <m>
+                  3\times25.75=77.25
+                </m>
+              </p>
+
+              <p>
+                Step 3: Find the total cost.
+              </p>
+
+              <p>
+                <m>
+                  342+77.25=419.25
+                </m>
+              </p>
+
+              <p>
+                Step 4: Calculate the change.
+              </p>
+
+              <p>
+                <m>
+                  500-419.25=80.75
+                </m>
+              </p>
+
+              <p>
+                The correct answer is KSh 80.75.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>

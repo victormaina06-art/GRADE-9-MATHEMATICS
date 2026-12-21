@@ -1,47 +1,308 @@
-<?xml version='1.0' encoding='utf-8'?>
-<!-- This is the main file of the pretext template book provided -->
-<!-- by the <c>pretext new book</c> command.  The main.ptx here always-->
-<!-- starts with <pretext> tags.  In this example, the main file -->
-<!-- just imports other .ptx files which contain content. Open   -->
-<!-- those files to see more pretext features                    -->
+<?xml version="1.0" encoding="UTF-8"?>
 
-<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+<pretext xml:lang="en-US"
+         xmlns:xi="http://www.w3.org/2001/XInclude">
 
-  <!-- we first include a file which contains the docinfo element: -->
-  <xi:include href="./meta_docinfo.ptx" />
+  <xi:include href="./meta_docinfo.ptx"/>
 
-  <!-- The <book> tags wrap all the content.  Change the @xml:id   -->
-  <!-- to some short (non-spaced) description of your book         -->
-  <book xml:id="book-id-here">
-    <!-- The book needs a title and can have a subtitle  -->
-    <title>Title</title>
-    <subtitle>Subtitle</subtitle>
+  <book xml:id="interactive-mathematics">
 
-    <!-- Now we include files containing each main devision.       -->
+    <title>Interactive Mathematics Textbook for Junior School</title>
 
-    <!-- First a frontmatter for prefaces and such. Maybe comment  -->
-    <!-- out for now and write this when the book is more complete -->
-    <xi:include href="./meta_frontmatter.ptx" />
+    <subtitle>
+      A Competency-Based Approach to Learning Mathematics
+    </subtitle>
 
-    <!-- Introduction chapter -->
-    <xi:include href="./ch1_intro.ptx" />
+    <!-- FRONT MATTER -->
 
-    <!-- Additional chapters will be added here as the book develops -->
+    <xi:include href="./meta_frontmatter.ptx"/>
 
-    <!-- This chapter contains a wide variety of elements to  -->
-    <!-- illustrate what pretext can do, plus links to more help.  -->
-    <!-- We recommend keeping this handy, and commenting it out    -->
-    <!-- when you show off your own work.                          -->
-    <!-- <xi:include href="./ch_features.ptx" /> -->
+
+    <!-- ========================================= -->
+    <!-- PART I: NUMBERS -->
+    <!-- ========================================= -->
+
+    <part xml:id="part-numbers">
+
+  <title>Numbers</title>
+
+  <!-- SUB STRAND 1: WHOLE NUMBERS -->
+
+      <chapter xml:id="ch-whole-numbers">
+
+        <title>Whole Numbers</title>
+
+        <xi:include href="./sec_whole_numbers.ptx"/>
+
+      </chapter>
+
+
+      <!-- SUB STRAND 2: FACTORS -->
+
+      <chapter xml:id="ch-factors">
+
+        <title>Factors</title>
+
+        <xi:include href="./sec_factors.ptx"/>
+
+      </chapter>
+
+
+<!-- SUB STRAND 3: FRACTIONS -->
+
+<chapter xml:id="ch-fractions">
+
+  <title>Fractions</title>
+
+  <xi:include href="./sec_comparing_fractions.ptx"/>
+
+  <xi:include href="sec_addition_subtraction_fractions.ptx"/>
+
+  <xi:include href="sec_multiplication_division_fractions.ptx"/>
+
+  <xi:include href="sec_combined_operations_fractions.ptx"/>
+
+  <xi:include href="sec_applications_fractions.ptx"/>
+
+  <xi:include href="sec_fractions_chapter_review.ptx"/>
+
+</chapter>
+      <!-- SUB STRAND 4: DECIMALS -->
+
+      <chapter xml:id="ch-decimals">
+
+        <title>Decimals</title>
+
+<xi:include href="sec_place_value_decimals.ptx"/>
+
+<xi:include href="sec_total_value_decimals.ptx"/>
+
+<xi:include href="sec_multiplication_decimals.ptx"/>
+
+  <xi:include href="sec_division_decimals.ptx"/>
+
+  <xi:include href="sec_fractions_to_decimals.ptx"/>
+
+  <xi:include href="sec_recurring_decimals.ptx"/>
+
+  <xi:include href="sec_recurring_decimals_to_fractions.ptx"/>
+
+  <xi:include href="sec_decimal_places.ptx"/>
+
+  <xi:include href="sec_significant_figures.ptx"/>
+
+  <xi:include href="sec_standard_form.ptx"/>
+
+  <xi:include href="sec_combined_operations_decimals.ptx"/>
+
+  <xi:include href="sec_applications_decimals.ptx"/>
+
+  <xi:include href="sec_decimals_chapter_review.ptx"/>
+
+
+
+      </chapter>
+    
+
+
+      <!-- SUB STRAND 5: SQUARES AND SQUARE ROOTS -->
+
   
-    <!-- This chapter includes several features that require pregeneration   -->
-    <!-- of assets with <c>pretext generate</c> or similar. Some features require -->
-    <!-- internet access; others require local installs not automatically    -->
-    <!-- provided by the CLI. Uncomment to view this chapter, and comment    -->
-    <!-- features you don't wish to generate.                                -->
-    <!-- <xi:include href="./ch_generate.ptx" /> -->
+      <chapter xml:id="ch-squares-roots">
+        <title>Squares and Square Roots</title>
 
-    <!-- Finaly we place the backmatter in its own file and inlcude-->
-    <xi:include href="./meta_backmatter.ptx" />
+ <xi:include href="sec_squares_whole_numbers.ptx"/>
+
+ <xi:include href="sec_squares_fractions.ptx"/>
+
+ <xi:include href="sec_squares_decimals.ptx"/>
+
+ <xi:include href="sec_squares_from_tables.ptx"/>
+
+
+      </chapter>
+      -->
+
+
+      <!-- CHAPTER 6: INTEGERS -->
+
+      <!--
+      <chapter xml:id="ch-integers">
+        <title>Integers</title>
+        <xi:include href="./sec_integers.ptx"/>
+      </chapter>
+      -->
+
+
+      <!-- CHAPTER 7: RATES, RATIOS AND PERCENTAGES -->
+
+      <!--
+      <chapter xml:id="ch-rates-ratios">
+        <title>
+          Rates, Ratios, Proportions and Percentages
+        </title>
+        <xi:include href="./sec_rates_ratios.ptx"/>
+      </chapter>
+      -->
+
+
+      <!-- CHAPTER 8: CUBES AND CUBE ROOTS -->
+
+      <!--
+      <chapter xml:id="ch-cubes-roots">
+        <title>Cubes and Cube Roots</title>
+        <xi:include href="./sec_cubes_roots.ptx"/>
+      </chapter>
+      -->
+
+
+      <!-- CHAPTER 9: INDICES AND LOGARITHMS -->
+
+      <!--
+      <chapter xml:id="ch-indices-logs">
+        <title>Indices and Logarithms</title>
+        <xi:include href="./sec_indices_logs.ptx"/>
+      </chapter>
+      -->
+
+
+      <!-- CHAPTER 10: COMPOUND PROPORTIONS -->
+
+      <!--
+      <chapter xml:id="ch-compound-proportions">
+        <title>
+          Compound Proportions and Rates of Work
+        </title>
+        <xi:include href="./sec_compound_proportions.ptx"/>
+      </chapter>
+      -->
+
+    </part>
+
+
+    <!-- ========================================= -->
+    <!-- PART II: ALGEBRA -->
+    <!-- ========================================= -->
+
+    <part xml:id="part-algebra">
+
+      <title>Algebra</title>
+
+      <chapter xml:id="ch-algebra">
+
+        <title>Introduction to Algebra</title>
+
+        <section xml:id="sec-algebra-intro">
+
+          <title>Understanding Algebra</title>
+
+          <p>
+            Algebra involves using letters and
+            mathematical symbols to represent
+            quantities and relationships.
+          </p>
+
+        </section>
+
+      </chapter>
+
+    </part>
+
+
+    <!-- ========================================= -->
+    <!-- PART III: MEASUREMENTS -->
+    <!-- ========================================= -->
+
+    <part xml:id="part-measurements">
+
+      <title>Measurements</title>
+
+      <chapter xml:id="ch-measurements">
+
+        <title>Introduction to Measurements</title>
+
+        <section xml:id="sec-measurements-intro">
+
+          <title>Understanding Measurements</title>
+
+          <p>
+            Measurement involves determining
+            quantities such as length, mass,
+            area, volume and time.
+          </p>
+
+        </section>
+
+      </chapter>
+
+    </part>
+
+
+    <!-- ========================================= -->
+    <!-- PART IV: GEOMETRY -->
+    <!-- ========================================= -->
+
+    <part xml:id="part-geometry">
+
+      <title>Geometry</title>
+
+      <chapter xml:id="ch-geometry">
+
+        <title>Introduction to Geometry</title>
+
+        <section xml:id="sec-geometry-intro">
+
+          <title>Understanding Geometry</title>
+
+          <p>
+            Geometry involves studying shapes,
+            sizes, positions and properties
+            of objects in space.
+          </p>
+
+        </section>
+
+      </chapter>
+
+    </part>
+
+
+    <!-- ========================================= -->
+    <!-- PART V: DATA HANDLING AND PROBABILITY -->
+    <!-- ========================================= -->
+
+    <part xml:id="part-data-probability">
+
+      <title>Data Handling and Probability</title>
+
+      <chapter xml:id="ch-data-probability">
+
+        <title>Introduction to Data Handling</title>
+
+        <section xml:id="sec-data-intro">
+
+          <title>Understanding Data</title>
+
+          <p>
+            Data handling involves collecting,
+            organising, representing and
+            interpreting information.
+
+            Probability helps us understand
+            the likelihood of events occurring.
+          </p>
+
+        </section>
+
+      </chapter>
+
+    </part>
+
+
+    <!-- BACK MATTER -->
+
+    <xi:include href="./meta_backmatter.ptx"/>
+
   </book>
+
 </pretext>

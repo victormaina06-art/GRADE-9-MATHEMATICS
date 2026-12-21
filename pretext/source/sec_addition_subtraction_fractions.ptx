@@ -1,0 +1,1010 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-addition-subtraction-fractions"
+         xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <title>Addition and Subtraction of Fractions</title>
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+
+    <ul>
+      <li>
+        <p>Add fractions with like and unlike denominators.</p>
+      </li>
+
+      <li>
+        <p>Subtract fractions with like and unlike denominators.</p>
+      </li>
+
+      <li>
+        <p>Solve real-life problems involving addition and subtraction of fractions.</p>
+      </li>
+
+      <li>
+        <p>Apply fraction operations accurately in everyday situations.</p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- SUBSECTION 1 -->
+
+  <subsection xml:id="adding-like-fractions">
+
+    <title>Adding Fractions with Like Denominators</title>
+
+    <paragraphs>
+        <remark>
+  <title>Key Point: Adding Like Fractions</title>
+
+  <p>
+    When adding fractions with the same denominator,
+    add the numerators and keep the denominator unchanged.
+  </p>
+
+  <p>
+    <m>
+      \frac{a}{c}+\frac{b}{c}
+      =\frac{a+b}{c}
+    </m>
+  </p>
+
+  <p>
+    For example:
+    <m>
+      \frac{2}{9}+\frac{4}{9}
+      =\frac{6}{9}
+      =\frac{2}{3}
+    </m>
+  </p>
+</remark>
+      <title>Understanding the Concept</title>
+
+      <p>
+        Fractions with the same denominator are called
+        <term>like fractions</term>.
+      </p>
+
+      <p>
+        To add like fractions, add their numerators
+        and retain the common denominator.
+      </p>
+    </paragraphs>
+
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Evaluate <m>\frac{2}{7}+\frac{3}{7}</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Since the denominators are equal,
+          add the numerators.
+        </p>
+
+        <p>
+          <m>
+            \frac{2}{7}+\frac{3}{7}
+            =\frac{2+3}{7}
+            =\frac{5}{7}
+          </m>
+        </p>
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-adding-like-fractions">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Evaluate <m>\frac{3}{8}+\frac{2}{8}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            \frac{3}{8}+\frac{2}{8}
+            =\frac{5}{8}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- SUBSECTION 2 -->
+
+  <subsection xml:id="adding-unlike-fractions">
+
+    <title>Adding Fractions with Unlike Denominators</title>
+
+    <p>
+      Fractions with different denominators are called
+      <term>unlike fractions</term>.
+    </p>
+
+    <p>
+      To add unlike fractions, first express them
+      using a common denominator.
+    </p>
+    <remark>
+  <title>Key Point: Adding Unlike Fractions</title>
+
+  <p>
+    To add fractions with different denominators:
+  </p>
+
+  <p>
+    Step 1: Find the lowest common multiple (LCM)
+    of the denominators.
+  </p>
+
+  <p>
+    Step 2: Convert the fractions into equivalent
+    fractions with the same denominator.
+  </p>
+
+  <p>
+    Step 3: Add the numerators while retaining
+    the common denominator.
+  </p>
+
+  <p>
+    Step 4: Simplify the answer where possible.
+  </p>
+
+  <p>
+    Example:
+    <m>
+      \frac{1}{2}+\frac{1}{3}
+      =\frac{3}{6}+\frac{2}{6}
+      =\frac{5}{6}
+    </m>
+  </p>
+</remark>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Evaluate <m>\frac{1}{3}+\frac{1}{4}</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          The lowest common denominator of
+          <m>3</m> and <m>4</m> is <m>12</m>.
+        </p>
+
+        <p>
+          <m>\frac{1}{3}=\frac{4}{12}</m>
+        </p>
+
+        <p>
+          <m>\frac{1}{4}=\frac{3}{12}</m>
+        </p>
+
+        <p>
+          Therefore,
+          <m>
+            \frac{1}{3}+\frac{1}{4}
+            =\frac{4}{12}+\frac{3}{12}
+            =\frac{7}{12}
+          </m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-adding-unlike-fractions">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Evaluate <m>\frac{2}{5}+\frac{1}{3}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The lowest common denominator is <m>15</m>.
+        </p>
+
+        <p>
+          <m>
+            \frac{2}{5}+\frac{1}{3}
+            =\frac{6}{15}+\frac{5}{15}
+            =\frac{11}{15}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- SUBSECTION 3 -->
+
+  <subsection xml:id="subtracting-fractions">
+
+    <title>Subtraction of Fractions</title>
+
+    <p>
+      To subtract fractions, express them using
+      a common denominator before subtracting
+      the numerators.
+    </p>
+    <remark>
+  <title>Key Point: Subtracting Fractions</title>
+
+  <p>
+    To subtract fractions with different denominators,
+    follow these steps:
+  </p>
+
+  <p>
+    Step 1: Find the lowest common multiple (LCM)
+    of the denominators.
+  </p>
+
+  <p>
+    Step 2: Express the fractions as equivalent
+    fractions with the same denominator.
+  </p>
+
+  <p>
+    Step 3: Subtract the numerators while retaining
+    the common denominator.
+  </p>
+
+  <p>
+    Step 4: Simplify the answer where possible.
+  </p>
+
+  <p>
+    For example:
+    <m>
+      \frac{3}{4}-\frac{1}{6}
+      =\frac{9}{12}-\frac{2}{12}
+      =\frac{7}{12}
+    </m>
+  </p>
+</remark>
+
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Evaluate <m>\frac{5}{6}-\frac{1}{4}</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The lowest common denominator is <m>12</m>.
+        </p>
+
+        <p>
+          <m>
+            \frac{5}{6}-\frac{1}{4}
+            =\frac{10}{12}-\frac{3}{12}
+            =\frac{7}{12}
+          </m>
+        </p>
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-subtracting-fractions">
+
+      <title>Checkpoint 3</title>
+
+      <statement>
+        <p>
+          Evaluate <m>\frac{3}{4}-\frac{2}{5}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            \frac{3}{4}-\frac{2}{5}
+            =\frac{15}{20}-\frac{8}{20}
+            =\frac{7}{20}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+<subsection xml:id="fractions-real-life-addition">
+
+  <title>Real-Life Application: Preparing Chapatis</title>
+
+  <p>
+    Fractions are useful in everyday activities such as
+    cooking, measuring ingredients, shopping and sharing food.
+  </p>
+
+  <activity xml:id="activity-chapati-flour">
+
+    <title>Activity: Measuring Flour</title>
+
+    <introduction>
+      <p>
+        A family is preparing chapatis.
+        They use <m>\frac{2}{3}</m> kg of flour
+        in the morning and <m>\frac{3}{4}</m> kg
+        in the afternoon.
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>
+          Calculate the total mass of flour used.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Find the LCM of 3 and 4, which is 12.
+        </p>
+
+        <p>
+          <m>
+            \frac{2}{3}+\frac{3}{4}
+            =\frac{8}{12}+\frac{9}{12}
+            =\frac{17}{12}
+          </m>
+        </p>
+
+        <p>
+          Therefore, the family used
+          <m>1\frac{5}{12}</m> kg of flour.
+        </p>
+      </answer>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          If the family originally had
+          <m>2</m> kg of flour,
+          how much flour remains?
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            2-\frac{17}{12}
+            =\frac{24}{12}-\frac{17}{12}
+            =\frac{7}{12}
+          </m>
+        </p>
+
+        <p>
+          The remaining flour is
+          <m>\frac{7}{12}</m> kg.
+        </p>
+      </answer>
+    </task>
+
+  </activity>
+
+</subsection>
+<subsection xml:id="interactive-fraction-practice">
+
+  <title>Interactive Practice: Addition and Subtraction of Fractions</title>
+
+  <p>
+    Answer the following questions.
+    Enter the missing numerator and click Check.
+    If your answer is incorrect, study the worked solution
+    and try a similar question.
+  </p>
+
+  <!-- QUESTION 1 -->
+
+  <exercise xml:id="fraction-interactive-1"
+            label="fraction-interactive-1">
+
+    <title>Question 1: Adding Like Fractions</title>
+
+    <statement>
+      <p>
+        Calculate <m>\frac{2}{7}+\frac{3}{7}</m>.
+      </p>
+
+      <p>
+        Enter the numerator of the answer:
+        <fillin width="5" answer="5"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Excellent! Your answer is correct.
+              The result is <m>\frac{5}{7}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Not quite. Follow these steps:
+            </p>
+
+            <p>
+              Step 1: The denominators are equal.
+            </p>
+
+            <p>
+              Step 2: Add the numerators.
+            </p>
+
+            <p>
+              <m>
+                \frac{2}{7}+\frac{3}{7}
+                =\frac{2+3}{7}
+                =\frac{5}{7}
+              </m>
+            </p>
+
+            <p>
+              Correct numerator: <m>5</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <!-- QUESTION 2 -->
+
+  <exercise xml:id="fraction-interactive-2"
+            label="fraction-interactive-2">
+
+    <title>Question 2: Subtracting Like Fractions</title>
+
+    <statement>
+      <p>
+        Calculate <m>\frac{7}{9}-\frac{2}{9}</m>.
+      </p>
+
+      <p>
+        Enter the numerator:
+        <fillin width="5" answer="5"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Correct! The answer is
+              <m>\frac{5}{9}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Let's solve it step by step.
+            </p>
+
+            <p>
+              Step 1: Keep the denominator unchanged.
+            </p>
+
+            <p>
+              Step 2: Subtract the numerators.
+            </p>
+
+            <p>
+              <m>
+                \frac{7}{9}-\frac{2}{9}
+                =\frac{7-2}{9}
+                =\frac{5}{9}
+              </m>
+            </p>
+
+            <p>
+              Correct numerator: <m>5</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <!-- QUESTION 3 -->
+
+  <exercise xml:id="fraction-interactive-3"
+            label="fraction-interactive-3">
+
+    <title>Question 3: Adding Unlike Fractions</title>
+
+    <statement>
+      <p>
+        Calculate <m>\frac{1}{3}+\frac{1}{4}</m>.
+      </p>
+
+      <p>
+        Enter the numerator:
+        <fillin width="5" answer="7"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Well done! The answer is
+              <m>\frac{7}{12}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Follow these steps:
+            </p>
+
+            <p>
+              Step 1: Find the LCM of 3 and 4.
+            </p>
+
+            <p>
+              The LCM is <m>12</m>.
+            </p>
+
+            <p>
+              Step 2: Convert to equivalent fractions.
+            </p>
+
+            <p>
+              <m>
+                \frac{1}{3}=\frac{4}{12}
+              </m>
+            </p>
+
+            <p>
+              <m>
+                \frac{1}{4}=\frac{3}{12}
+              </m>
+            </p>
+
+            <p>
+              Step 3: Add.
+            </p>
+
+            <p>
+              <m>
+                \frac{4}{12}+\frac{3}{12}
+                =\frac{7}{12}
+              </m>
+            </p>
+
+            <p>
+              Correct numerator: <m>7</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <!-- QUESTION 4 -->
+
+  <exercise xml:id="fraction-interactive-4"
+            label="fraction-interactive-4">
+
+    <title>Question 4: Subtracting Unlike Fractions</title>
+
+    <statement>
+      <p>
+        Calculate <m>\frac{5}{6}-\frac{1}{4}</m>.
+      </p>
+
+      <p>
+        Enter the numerator:
+        <fillin width="5" answer="7"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Excellent! The answer is
+              <m>\frac{7}{12}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Step 1: Find the LCM of 6 and 4.
+            </p>
+
+            <p>
+              The LCM is <m>12</m>.
+            </p>
+
+            <p>
+              Step 2: Convert the fractions.
+            </p>
+
+            <p>
+              <m>
+                \frac{5}{6}=\frac{10}{12}
+              </m>
+            </p>
+
+            <p>
+              <m>
+                \frac{1}{4}=\frac{3}{12}
+              </m>
+            </p>
+
+            <p>
+              Step 3: Subtract.
+            </p>
+
+            <p>
+              <m>
+                \frac{10}{12}-\frac{3}{12}
+                =\frac{7}{12}
+              </m>
+            </p>
+
+            <p>
+              Correct numerator: <m>7</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <!-- QUESTION 5 -->
+
+  <exercise xml:id="fraction-interactive-5"
+            label="fraction-interactive-5">
+
+    <title>Question 5: Simplifying Fractions</title>
+
+    <statement>
+      <p>
+        Calculate and simplify:
+        <m>\frac{3}{8}+\frac{1}{8}</m>.
+      </p>
+
+      <p>
+        The simplified answer has denominator 2.
+        Enter its numerator:
+        <fillin width="5" answer="1"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Correct! The simplified answer is
+              <m>\frac{1}{2}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Step 1: Add the numerators.
+            </p>
+
+            <p>
+              <m>
+                \frac{3}{8}+\frac{1}{8}
+                =\frac{4}{8}
+              </m>
+            </p>
+
+            <p>
+              Step 2: Divide the numerator
+              and denominator by 4.
+            </p>
+
+            <p>
+              <m>
+                \frac{4}{8}=\frac{1}{2}
+              </m>
+            </p>
+
+            <p>
+              Correct numerator: <m>1</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <!-- QUESTION 6 -->
+
+  <exercise xml:id="fraction-interactive-6"
+            label="fraction-interactive-6">
+
+    <title>Question 6: Real-Life Application</title>
+
+    <statement>
+      <p>
+        A learner uses <m>\frac{2}{3}</m> kg
+        of flour in the morning and
+        <m>\frac{3}{4}</m> kg in the afternoon.
+      </p>
+
+      <p>
+        Calculate the total mass of flour used.
+      </p>
+
+      <p>
+        Express your answer as an improper fraction
+        with denominator 12.
+      </p>
+
+      <p>
+        Enter the numerator:
+        <fillin width="5" answer="17"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Excellent! The total mass is
+              <m>1\frac{5}{12}</m> kg.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Let's work through the problem.
+            </p>
+
+            <p>
+              Step 1: Find the LCM of 3 and 4.
+            </p>
+
+            <p>
+              The LCM is <m>12</m>.
+            </p>
+
+            <p>
+              Step 2: Convert the fractions.
+            </p>
+
+            <p>
+              <m>
+                \frac{2}{3}=\frac{8}{12}
+              </m>
+            </p>
+
+            <p>
+              <m>
+                \frac{3}{4}=\frac{9}{12}
+              </m>
+            </p>
+
+            <p>
+              Step 3: Add.
+            </p>
+
+            <p>
+              <m>
+                \frac{8}{12}+\frac{9}{12}
+                =\frac{17}{12}
+              </m>
+            </p>
+
+            <p>
+              Step 4: Convert to a mixed number.
+            </p>
+
+            <p>
+              <m>
+                \frac{17}{12}=1\frac{5}{12}
+              </m>
+            </p>
+
+            <p>
+              Therefore, the total mass of flour
+              used is <m>1\frac{5}{12}</m> kg.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+  <exercise xml:id="fraction-interactive-7"
+          label="fraction-interactive-7">
+
+  <title>Question 7: Enter the Complete Fraction</title>
+
+  <statement>
+    <p>
+      Calculate and simplify:
+      <m>\frac{2}{3}+\frac{1}{4}</m>.
+    </p>
+
+    <p>
+      Enter your answer as a fraction,
+      for example 3/5.
+    </p>
+
+    <p>
+      Your answer:
+      <fillin width="10" answer="11/12"/>
+    </p>
+  </statement>
+
+  <evaluation>
+    <evaluate>
+
+      <test correct="yes">
+        <strcmp use-answer="yes"/>
+
+        <feedback>
+          <p>
+            Excellent! Your answer is correct.
+          </p>
+
+          <p>
+            <m>
+              \frac{2}{3}+\frac{1}{4}
+              =\frac{11}{12}
+            </m>
+          </p>
+        </feedback>
+      </test>
+
+      <test>
+        <jscmp>true</jscmp>
+
+        <feedback>
+          <p>
+            Your answer is not correct.
+            Study the following solution.
+          </p>
+
+          <p>
+            Step 1: Find the LCM of 3 and 4.
+          </p>
+
+          <p>
+            <m>\operatorname{LCM}(3,4)=12</m>
+          </p>
+
+          <p>
+            Step 2: Convert to equivalent fractions.
+          </p>
+
+          <p>
+            <m>\frac{2}{3}=\frac{8}{12}</m>
+          </p>
+
+          <p>
+            <m>\frac{1}{4}=\frac{3}{12}</m>
+          </p>
+
+          <p>
+            Step 3: Add the numerators.
+          </p>
+
+          <p>
+            <m>
+              \frac{8}{12}+\frac{3}{12}
+              =\frac{11}{12}
+            </m>
+          </p>
+
+          <p>
+            Therefore, the correct answer is
+            <m>\frac{11}{12}</m>.
+          </p>
+        </feedback>
+      </test>
+
+    </evaluate>
+  </evaluation>
+
+</exercise>
+</subsection>
+</section>

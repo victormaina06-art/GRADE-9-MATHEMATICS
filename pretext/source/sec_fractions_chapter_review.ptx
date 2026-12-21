@@ -1,0 +1,639 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-fractions-chapter-review">
+
+  <title>Fractions: Chapter Review and Assessment</title>
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>Review important concepts involving fractions.</p>
+      </li>
+      <li>
+        <p>Perform operations involving fractions accurately.</p>
+      </li>
+      <li>
+        <p>Apply fractions to solve real-life problems.</p>
+      </li>
+      <li>
+        <p>Solve challenging examination-style questions.</p>
+      </li>
+      <li>
+        <p>Evaluate personal understanding of fractions.</p>
+      </li>
+    </ul>
+  </objectives>
+
+
+  <!-- CHAPTER SUMMARY -->
+
+  <subsection xml:id="fractions-chapter-summary">
+
+    <title>Chapter Summary</title>
+
+    <p>
+      In this chapter, you have learned how to represent,
+      compare, order and perform operations involving fractions.
+    </p>
+
+    <remark>
+      <title>Important Rules</title>
+
+      <p>
+        <term>Equivalent fractions:</term>
+        Multiply or divide the numerator and denominator
+        by the same non-zero number.
+      </p>
+
+      <p>
+        <term>Addition:</term>
+        Express fractions using a common denominator
+        before adding the numerators.
+      </p>
+
+      <p>
+        <term>Subtraction:</term>
+        Express fractions using a common denominator
+        before subtracting the numerators.
+      </p>
+
+      <p>
+        <term>Multiplication:</term>
+        Multiply the numerators and multiply
+        the denominators.
+      </p>
+
+      <p>
+        <term>Division:</term>
+        Multiply the first fraction by the
+        reciprocal of the second fraction.
+      </p>
+
+      <p>
+        <term>Combined operations:</term>
+        Apply the correct order of operations,
+        remembering that brackets and multiplication
+        indicated by the word "of" must be considered.
+      </p>
+
+    </remark>
+
+  </subsection>
+
+
+  <!-- REVISION EXERCISES -->
+
+  <subsection xml:id="fractions-revision-exercises">
+
+    <title>Revision Exercises</title>
+
+    <p>
+      Attempt the following questions independently.
+      Show all your working and simplify your answers.
+    </p>
+
+    <exercise xml:id="fractions-revision-1">
+
+      <title>Question 1: Equivalent Fractions</title>
+
+      <statement>
+        <p>
+          Express <m>\frac{18}{24}</m>
+          in its simplest form.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Divide the numerator and denominator by 6.
+        </p>
+
+        <p>
+          <m>
+            \frac{18}{24}=\frac{3}{4}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="fractions-revision-2">
+
+      <title>Question 2: Addition</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{3}{4}+\frac{2}{5}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The lowest common denominator is 20.
+        </p>
+
+        <p>
+          <m>
+            \frac{3}{4}+\frac{2}{5}
+            =\frac{15}{20}+\frac{8}{20}
+            =\frac{23}{20}
+          </m>
+        </p>
+
+        <p>
+          The answer is
+          <m>1\frac{3}{20}</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="fractions-revision-3">
+
+      <title>Question 3: Multiplication</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{7}{9}\times\frac{3}{14}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            \frac{7}{9}\times\frac{3}{14}
+            =\frac{21}{126}
+            =\frac{1}{6}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="fractions-revision-4">
+
+      <title>Question 4: Division</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{5}{6}\div\frac{10}{9}</m>.
+        </p>
+      </statement>
+
+      <answer>
+  <p>
+    To divide fractions, multiply by the reciprocal.
+  </p>
+
+  <p>
+    <m>
+      \frac{5}{6}\div\frac{10}{9}
+      =\frac{5}{6}\times\frac{9}{10}
+      =\frac{45}{60}
+      =\frac{3}{4}
+    </m>
+  </p>
+</answer>
+
+</exercise>
+</subsection>
+<!-- QUESTION 5: COMBINED OPERATIONS -->
+<subsection xml:id="fractions-combined-operations-review">
+
+  <title>Combined Operations Revision</title>
+
+  <p>
+    Apply the correct order of operations
+    when evaluating expressions involving fractions.
+    Show all your working.
+  </p>
+
+<exercise xml:id="fractions-revision-5">
+
+  <title>Question 5: Combined Operations</title>
+
+  <statement>
+    <p>
+      Evaluate
+      <m>
+        \frac{3}{4}
+        +\frac{2}{3}\times\frac{3}{8}
+        -\frac{1}{2}
+      </m>.
+    </p>
+  </statement>
+
+  <answer>
+    <p>
+      Step 1: Perform multiplication.
+    </p>
+
+    <p>
+      <m>
+        \frac{2}{3}\times\frac{3}{8}
+        =\frac{1}{4}
+      </m>
+    </p>
+
+    <p>
+      Step 2: Perform addition and subtraction.
+    </p>
+
+    <p>
+      <m>
+        \frac{3}{4}+\frac{1}{4}-\frac{1}{2}
+        =1-\frac{1}{2}
+        =\frac{1}{2}
+      </m>
+    </p>
+  </answer>
+
+</exercise>
+</subsection>
+
+<!-- EXAMINATION-STYLE QUESTIONS -->
+
+<subsection xml:id="fractions-examination-questions">
+
+  <title>Examination-Style Questions</title>
+
+  <p>
+    Attempt the following questions adapted from
+    the mathematics assessment papers used
+    in this textbook.
+  </p>
+
+
+  <exercise xml:id="fractions-exam-1">
+
+    <title>Question 6: Sharing Juice</title>
+
+    <statement>
+      <p>
+        A cateress prepares
+        <m>3\frac{3}{4}</m> litres of juice.
+        The juice is shared equally among
+        10 learners.
+      </p>
+
+      <p>
+        Calculate the quantity received
+        by each learner.
+      </p>
+    </statement>
+
+    <answer>
+      <p>
+        Convert the mixed number.
+      </p>
+
+      <p>
+        <m>
+          3\frac{3}{4}=\frac{15}{4}
+        </m>
+      </p>
+
+      <p>
+        Divide by 10.
+      </p>
+
+      <p>
+        <m>
+          \frac{15}{4}\div10
+          =\frac{15}{40}
+          =\frac{3}{8}
+        </m>
+      </p>
+
+      <p>
+        Each learner receives
+        <m>\frac{3}{8}</m> litres.
+      </p>
+    </answer>
+
+  </exercise>
+
+
+  <exercise xml:id="fractions-exam-2">
+
+    <title>Question 7: School Rice Supply</title>
+
+    <statement>
+      <p>
+        A school uses
+        <m>\frac{1}{6}</m> of its rice
+        on the first day.
+      </p>
+
+      <p>
+        On the second day, it uses
+        <m>\frac{1}{5}</m> of the
+        remaining rice.
+      </p>
+
+      <p>
+        The rest is shared equally
+        over four days.
+      </p>
+
+      <p>
+        If 37.5 kg is used on the last day,
+        calculate the original mass of rice.
+      </p>
+    </statement>
+
+    <answer>
+      <p>
+        Step 1: Find the fraction remaining
+        after the first day.
+      </p>
+
+      <p>
+        <m>
+          1-\frac{1}{6}=\frac{5}{6}
+        </m>
+      </p>
+
+      <p>
+        Step 2: Find the fraction used
+        on the second day.
+      </p>
+
+      <p>
+        <m>
+          \frac{1}{5}\times\frac{5}{6}
+          =\frac{1}{6}
+        </m>
+      </p>
+
+      <p>
+        Step 3: Find the fraction remaining.
+      </p>
+
+      <p>
+        <m>
+          1-\frac{1}{6}-\frac{1}{6}
+          =\frac{2}{3}
+        </m>
+      </p>
+
+      <p>
+        Step 4: Divide equally over four days.
+      </p>
+
+      <p>
+        <m>
+          \frac{2}{3}\div4=\frac{1}{6}
+        </m>
+      </p>
+
+      <p>
+        Step 5: Calculate the original mass.
+      </p>
+
+      <p>
+        <m>
+          37.5\times6=225
+        </m>
+      </p>
+
+      <p>
+        The original mass was 225 kg.
+      </p>
+    </answer>
+
+  </exercise>
+
+</subsection>
+
+
+<!-- INTERACTIVE ASSESSMENT -->
+
+<subsection xml:id="fractions-chapter-interactive">
+
+  <title>Interactive Chapter Assessment</title>
+
+  <p>
+    Enter your answer in the space provided.
+    Select Check to receive feedback.
+  </p>
+
+
+  <exercise xml:id="fractions-review-interactive-1">
+
+    <title>Interactive Question 1: Addition</title>
+
+    <statement>
+      <p>
+        Evaluate
+        <m>\frac{2}{5}+\frac{1}{5}</m>.
+      </p>
+
+      <p>
+        Enter the numerator:
+        <fillin mode="number"
+                width="5"
+                answer="3"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Excellent! The answer is
+              <m>\frac{3}{5}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Add the numerators and
+              retain the denominator.
+            </p>
+
+            <p>
+              <m>
+                \frac{2}{5}+\frac{1}{5}
+                =\frac{3}{5}
+              </m>
+            </p>
+
+            <p>
+              The correct numerator is 3.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <exercise xml:id="fractions-review-interactive-2">
+
+    <title>Interactive Question 2: Multiplication</title>
+
+    <statement>
+      <p>
+        Evaluate
+        <m>
+          \frac{3}{4}\times\frac{2}{3}
+        </m>.
+      </p>
+
+      <p>
+        The simplified answer has
+        denominator 2.
+        Enter its numerator:
+        <fillin mode="number"
+                width="5"
+                answer="1"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Correct! The answer is
+              <m>\frac{1}{2}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Multiply the numerators
+              and denominators.
+            </p>
+
+            <p>
+              <m>
+                \frac{3}{4}\times\frac{2}{3}
+                =\frac{6}{12}
+                =\frac{1}{2}
+              </m>
+            </p>
+
+            <p>
+              The correct numerator is 1.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <exercise xml:id="fractions-review-interactive-3">
+
+    <title>Interactive Question 3: Challenge</title>
+
+    <statement>
+      <p>
+        Evaluate
+        <m>
+          \left(\frac{3}{4}+\frac{1}{2}\right)
+          \div\frac{5}{6}
+          -\frac{1}{2}
+        </m>.
+      </p>
+
+      <p>
+        Enter your answer:
+        <fillin mode="number"
+                width="5"
+                answer="1"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+
+          <feedback>
+            <p>
+              Excellent! Your answer is correct.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+
+          <feedback>
+            <p>
+              Step 1: Simplify the brackets.
+            </p>
+
+            <p>
+              <m>
+                \frac{3}{4}+\frac{1}{2}
+                =\frac{5}{4}
+              </m>
+            </p>
+
+            <p>
+              Step 2: Perform division.
+            </p>
+
+            <p>
+              <m>
+                \frac{5}{4}\div\frac{5}{6}
+                =\frac{3}{2}
+              </m>
+            </p>
+
+            <p>
+              Step 3: Subtract.
+            </p>
+
+            <p>
+              <m>
+                \frac{3}{2}-\frac{1}{2}=1
+              </m>
+            </p>
+
+            <p>
+              The correct answer is 1.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+</subsection>
+
+</section>

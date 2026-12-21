@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-place-value-decimals">
+
+  <title>Place Value of Digits in Decimals</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Identify the place value of digits
+          in decimal numbers.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Distinguish between whole-number
+          places and decimal places.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Represent decimal numbers using
+          place-value tables.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply knowledge of decimal place value
+          to solve mathematical problems.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="understanding-decimal-place-value">
+
+    <title>Understanding Decimal Place Value</title>
+
+    <p>
+      A decimal number contains a whole-number part
+      and a fractional part separated by a decimal point.
+    </p>
+
+    <p>
+      The position of a digit in a number determines
+      its place value.
+    </p>
+
+    <p>
+      Consider the number <m>347.5826</m>.
+    </p>
+
+    <p>
+      The digits to the left of the decimal point
+      represent hundreds, tens and ones.
+    </p>
+
+    <p>
+      The digits to the right represent tenths,
+      hundredths, thousandths and ten-thousandths.
+    </p>
+
+
+    <remark>
+      <title>Key Point: Decimal Place Value</title>
+
+      <p>
+        Moving one place to the left increases
+        the value of a position by a factor of 10.
+      </p>
+
+      <p>
+        Moving one place to the right decreases
+        the value of a position by a factor of 10.
+      </p>
+
+      <p>
+        The first digit after the decimal point
+        occupies the tenths place.
+      </p>
+
+      <p>
+        The second digit occupies the hundredths place.
+      </p>
+
+      <p>
+        The third digit occupies the thousandths place.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- PLACE VALUE EXAMPLES -->
+
+  <subsection xml:id="identifying-decimal-place-value">
+
+    <title>Identifying Place Values</title>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Identify the place value of digit 7
+          in the number <m>46.3752</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The digits after the decimal point
+          occupy the following positions:
+        </p>
+
+        <p>
+          3 is in the tenths place.
+        </p>
+
+        <p>
+          7 is in the hundredths place.
+        </p>
+
+        <p>
+          5 is in the thousandths place.
+        </p>
+
+        <p>
+          2 is in the ten-thousandths place.
+        </p>
+
+        <p>
+          Therefore, the place value of digit 7
+          is <term>hundredths</term>.
+        </p>
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Identify the place value of digit 4
+          in the number <m>125.0648</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Consider the digits after the decimal point.
+        </p>
+
+        <p>
+          0 occupies the tenths place.
+        </p>
+
+        <p>
+          6 occupies the hundredths place.
+        </p>
+
+        <p>
+          4 occupies the thousandths place.
+        </p>
+
+        <p>
+          8 occupies the ten-thousandths place.
+        </p>
+
+        <p>
+          Therefore, digit 4 is in the
+          <term>thousandths</term> place.
+        </p>
+      </solution>
+    </example>
+
+
+    <!-- CHECKPOINT -->
+
+    <exercise xml:id="checkpoint-decimal-place-value-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Identify the place value of digit 8
+          in the number <m>56.2384</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The digits after the decimal point
+          are 2, 3, 8 and 4.
+        </p>
+
+        <p>
+          Digit 8 is the third digit
+          after the decimal point.
+        </p>
+
+        <p>
+          Therefore, its place value
+          is thousandths.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- PLACE VALUE OF ZERO -->
+
+  <subsection xml:id="zero-in-decimal-numbers">
+
+    <title>The Importance of Zero in Decimal Numbers</title>
+
+    <p>
+      Zero is important because it acts
+      as a placeholder in decimal numbers.
+    </p>
+
+    <p>
+      Consider <m>5.0072</m>.
+    </p>
+
+    <p>
+      The first zero occupies the tenths place.
+    </p>
+
+    <p>
+      The second zero occupies the hundredths place.
+    </p>
+
+    <p>
+      Digit 7 occupies the thousandths place.
+    </p>
+
+    <p>
+      Digit 2 occupies the ten-thousandths place.
+    </p>
+
+    <remark>
+      <title>Key Point: Zero as a Placeholder</title>
+
+      <p>
+        A zero may occupy a place without
+        contributing to the numerical value.
+      </p>
+
+      <p>
+        However, removing a zero between
+        the decimal point and a non-zero digit
+        can change the number.
+      </p>
+
+      <p>
+        For example, <m>0.05</m>
+        and <m>0.5</m> represent
+        different quantities.
+      </p>
+    </remark>
+
+
+    <exercise xml:id="checkpoint-decimal-place-value-2">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Identify the place value of digit 6
+          in the number <m>12.0065</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Digit 6 is the third digit
+          after the decimal point.
+        </p>
+
+        <p>
+          Therefore, it occupies
+          the thousandths place.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- PRACTICAL ACTIVITY -->
+
+  <subsection xml:id="decimal-place-value-activity">
+
+    <title>Practical Activity: Measuring Length</title>
+
+    <activity xml:id="activity-decimal-measurement">
+
+      <title>Activity: Understanding Decimal Measurements</title>
+
+      <introduction>
+        <p>
+          A learner measures the length
+          of a small object and records
+          <m>12.365</m> cm.
+        </p>
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Identify the digit occupying
+            the tenths place.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            Digit 3 occupies the tenths place.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Identify the digit occupying
+            the hundredths place.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            Digit 6 occupies the hundredths place.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Identify the digit occupying
+            the thousandths place.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            Digit 5 occupies the thousandths place.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-decimal-place-value">
+
+    <title>Interactive Practice: Decimal Place Value</title>
+
+    <p>
+      Answer the following questions.
+      Enter the correct digit and select Check.
+    </p>
+
+
+    <!-- QUESTION 1 -->
+
+    <exercise xml:id="decimal-place-interactive-1">
+
+      <title>Question 1: Tenths</title>
+
+      <statement>
+        <p>
+          Consider the number <m>47.582</m>.
+        </p>
+
+        <p>
+          Which digit occupies the tenths place?
+        </p>
+
+        <p>
+          Enter the digit:
+          <fillin mode="number" width="5" answer="5"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! Digit 5 occupies
+                the tenths place.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Remember that the tenths place
+                is immediately to the right
+                of the decimal point.
+              </p>
+
+              <p>
+                In <m>47.582</m>, the first digit
+                after the decimal point is 5.
+              </p>
+
+              <p>
+                Therefore, the correct answer is 5.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 2 -->
+
+    <exercise xml:id="decimal-place-interactive-2">
+
+      <title>Question 2: Hundredths</title>
+
+      <statement>
+        <p>
+          Consider the number <m>125.0638</m>.
+        </p>
+
+        <p>
+          Which digit occupies
+          the hundredths place?
+        </p>
+
+        <p>
+          Enter the digit:
+          <fillin mode="number" width="5" answer="6"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! Digit 6 occupies
+                the hundredths place.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                The hundredths place is
+                the second position after
+                the decimal point.
+              </p>
+
+              <p>
+                In <m>125.0638</m>,
+                digit 0 occupies the tenths place.
+              </p>
+
+              <p>
+                Digit 6 occupies the hundredths place.
+              </p>
+
+              <p>
+                The correct answer is 6.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 3 -->
+
+    <exercise xml:id="decimal-place-interactive-3">
+
+      <title>Question 3: Thousandths</title>
+
+      <statement>
+        <p>
+          Consider the number <m>308.00475</m>.
+        </p>
+
+        <p>
+          Which digit occupies
+          the thousandths place?
+        </p>
+
+        <p>
+          Enter the digit:
+          <fillin mode="number" width="5" answer="4"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! Digit 4 occupies
+                the thousandths place.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Count three positions
+                to the right of the decimal point.
+              </p>
+
+              <p>
+                First position: 0, tenths.
+              </p>
+
+              <p>
+                Second position: 0, hundredths.
+              </p>
+
+              <p>
+                Third position: 4, thousandths.
+              </p>
+
+              <p>
+                Therefore, the correct answer is 4.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>

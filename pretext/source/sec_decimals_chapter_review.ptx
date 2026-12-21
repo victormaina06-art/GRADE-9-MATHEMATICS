@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-decimals-chapter-review">
+
+  <title>Decimals: Chapter Review and Assessment</title>
+
+  <introduction>
+
+    <p>
+      In this chapter, you have learnt how to
+      represent, compare and perform operations
+      involving decimals.
+    </p>
+
+    <p>
+      You have also explored recurring decimals,
+      decimal places, significant figures,
+      standard form and practical applications.
+    </p>
+
+    <p>
+      This review will help you assess your
+      understanding and apply the knowledge
+      and skills acquired.
+    </p>
+
+  </introduction>
+
+
+  <!-- SECTION A -->
+
+  <subsection xml:id="decimals-review-section-a">
+
+    <title>Section A: Basic Understanding</title>
+
+    <p>
+      Attempt all questions before checking
+      your answers.
+    </p>
+
+
+    <exercise xml:id="decimals-review-q1">
+
+      <title>Question 1: Place Value</title>
+
+      <statement>
+        <p>
+          State the place value and total value
+          of the digit 7 in 45.3782.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Place value: Hundredths.
+        </p>
+
+        <p>
+          Total value:
+          <m>0.07</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q2">
+
+      <title>Question 2: Decimal Operations</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>12.75+8.6-4.385</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            12.75+8.6=21.35
+          </m>
+        </p>
+
+        <p>
+          <m>
+            21.35-4.385=16.965
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q3">
+
+      <title>Question 3: Multiplication</title>
+
+      <statement>
+        <p>
+          Calculate:
+          <m>4.25\times1.6</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            4.25\times1.6=6.8
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q4">
+
+      <title>Question 4: Division</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>18.72\div2.4</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            18.72\div2.4=7.8
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q5">
+
+      <title>Question 5: Fractions to Decimals</title>
+
+      <statement>
+        <p>
+          Express
+          <m>\frac{7}{16}</m>
+          as a decimal.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            \frac{7}{16}=0.4375
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q6">
+
+      <title>Question 6: Recurring Decimals</title>
+
+      <statement>
+        <p>
+          Convert
+          <m>0.\dot{2}\dot{7}</m>
+          into a fraction in its simplest form.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Let
+          <m>x=0.\dot{2}\dot{7}</m>.
+        </p>
+
+        <p>
+          <m>100x=27.\dot{2}\dot{7}</m>
+        </p>
+
+        <p>
+          Subtracting:
+        </p>
+
+        <p>
+          <m>100x-x=27</m>
+        </p>
+
+        <p>
+          <m>99x=27</m>
+        </p>
+
+        <p>
+          <m>
+            x=\frac{27}{99}=\frac{3}{11}
+          </m>
+        </p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- SECTION B -->
+
+  <subsection xml:id="decimals-review-section-b">
+
+    <title>Section B: Application of Mathematical Skills</title>
+
+
+    <exercise xml:id="decimals-review-q7">
+
+      <title>Question 7: Decimal Places</title>
+
+      <statement>
+        <p>
+          Round 48.7965 to two decimal places.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The third decimal digit is 6.
+        </p>
+
+        <p>
+          Therefore, round the second
+          decimal digit upwards.
+        </p>
+
+        <p>
+          Answer:
+          <m>48.80</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q8">
+
+      <title>Question 8: Significant Figures</title>
+
+      <statement>
+        <p>
+          Express 0.007856 correct to
+          three significant figures.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The first three significant digits
+          are 7, 8 and 5.
+        </p>
+
+        <p>
+          The next digit is 6.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>0.00786</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q9">
+
+      <title>Question 9: Standard Form</title>
+
+      <statement>
+        <p>
+          Express 0.0000456 in standard form.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            0.0000456=4.56\times10^{-5}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q10">
+
+      <title>Question 10: Combined Operations</title>
+
+      <statement>
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            8.4+3.6\div0.9-2.5\times1.2
+          </m>
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Perform division and multiplication first.
+        </p>
+
+        <p>
+          <m>
+            3.6\div0.9=4
+          </m>
+        </p>
+
+        <p>
+          <m>
+            2.5\times1.2=3
+          </m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            8.4+4-3=9.4
+          </m>
+        </p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- SECTION C -->
+
+  <subsection xml:id="decimals-review-section-c">
+
+    <title>Section C: Higher-Order Thinking and Problem-Solving</title>
+
+    <p>
+      Solve the following problems.
+      Show your working clearly and include
+      appropriate units.
+    </p>
+
+
+    <exercise xml:id="decimals-review-q11">
+
+      <title>Question 11: School Shopping</title>
+
+      <statement>
+
+        <p>
+          A school purchases 24 exercise books
+          at KSh 85.75 each and 15 pens
+          at KSh 32.50 each.
+        </p>
+
+        <p>
+          Calculate:
+        </p>
+
+        <ol marker="(a)">
+          <li>
+            <p>
+              The total cost of the exercise books.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              The total cost of the pens.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              The total amount spent.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              The change received from KSh 3000.
+            </p>
+          </li>
+        </ol>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          (a) Exercise books:
+        </p>
+
+        <p>
+          <m>
+            24\times85.75=2058
+          </m>
+        </p>
+
+        <p>
+          (b) Pens:
+        </p>
+
+        <p>
+          <m>
+            15\times32.50=487.50
+          </m>
+        </p>
+
+        <p>
+          (c) Total cost:
+        </p>
+
+        <p>
+          <m>
+            2058+487.50=2545.50
+          </m>
+        </p>
+
+        <p>
+          (d) Change:
+        </p>
+
+        <p>
+          <m>
+            3000-2545.50=454.50
+          </m>
+        </p>
+
+        <p>
+          The change is KSh 454.50.
+        </p>
+
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="decimals-review-q12">
+
+      <title>Question 12: Measurement and Reasoning</title>
+
+      <statement>
+
+        <p>
+          A rectangular school garden
+          measures 18.75 metres long
+          and 12.4 metres wide.
+        </p>
+
+        <p>
+          Calculate:
+        </p>
+
+        <ol marker="(a)">
+          <li>
+            <p>
+              The perimeter of the garden.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              The area of the garden.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              The cost of fencing the garden
+              at KSh 125.50 per metre.
+            </p>
+          </li>
+        </ol>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          (a) Perimeter:
+        </p>
+
+        <p>
+          <m>
+            P=2(18.75+12.4)
+          </m>
+        </p>
+
+        <p>
+          <m>
+            P=2(31.15)=62.3
+          </m>
+        </p>
+
+        <p>
+          The perimeter is 62.3 metres.
+        </p>
+
+        <p>
+          (b) Area:
+        </p>
+
+        <p>
+          <m>
+            A=18.75\times12.4
+          </m>
+        </p>
+
+        <p>
+          <m>
+            A=232.5
+          </m>
+        </p>
+
+        <p>
+          The area is 232.5 square metres.
+        </p>
+
+        <p>
+          (c) Fencing cost:
+        </p>
+
+        <p>
+          <m>
+            62.3\times125.50=7818.65
+          </m>
+        </p>
+
+        <p>
+          The total fencing cost
+          is KSh 7818.65.
+        </p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- SELF-ASSESSMENT -->
+
+  <subsection xml:id="decimals-review-reflection">
+
+    <title>Self-Assessment and Reflection</title>
+
+    <p>
+      Reflect on your learning by considering
+      the following questions.
+    </p>
+
+    <exercise xml:id="decimals-review-reflection-1">
+
+      <statement>
+
+        <p>
+          Which decimal operations
+          can you perform confidently?
+        </p>
+
+        <p>
+          Which topics require more practice?
+        </p>
+
+        <p>
+          Describe one real-life situation
+          where you can apply decimals.
+        </p>
+
+      </statement>
+
+    </exercise>
+
+  </subsection>
+
+</section>

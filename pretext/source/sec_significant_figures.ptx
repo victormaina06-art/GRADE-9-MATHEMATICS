@@ -1,0 +1,972 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-significant-figures">
+
+  <title>Expressing Numbers in Significant Figures</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Identify significant figures in numbers.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Distinguish between significant figures
+          and decimal places.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Express numbers to a specified
+          number of significant figures.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply significant figures when
+          recording measurements.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Solve mathematical problems
+          involving significant figures.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="understanding-significant-figures">
+
+    <title>Understanding Significant Figures</title>
+
+    <p>
+      Significant figures are digits that
+      contribute to the precision with which
+      a number is expressed.
+    </p>
+
+    <p>
+      When counting significant figures,
+      we begin with the first non-zero digit
+      from the left.
+    </p>
+
+    <p>
+      For example, the number <m>0.00456</m>
+      has three significant figures.
+    </p>
+
+    <p>
+      These are the digits 4, 5 and 6.
+    </p>
+
+    <remark>
+      <title>Key Point: Identifying Significant Figures</title>
+
+      <p>
+        Rule 1: All non-zero digits
+        are significant.
+      </p>
+
+      <p>
+        Rule 2: Zeros between non-zero digits
+        are significant.
+      </p>
+
+      <p>
+        Rule 3: Zeros before the first
+        non-zero digit are not significant.
+      </p>
+
+      <p>
+        Rule 4: Trailing zeros in a decimal
+        number are significant when they
+        indicate the stated precision.
+      </p>
+
+      <p>
+        Rule 5: Trailing zeros in whole numbers
+        without a decimal point may be ambiguous.
+        Standard form can be used to show
+        the intended number of significant figures.
+      </p>
+
+    </remark>
+
+  </subsection>
+
+
+  <!-- COUNTING SIGNIFICANT FIGURES -->
+
+  <subsection xml:id="counting-significant-figures">
+
+    <title>Counting Significant Figures</title>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Determine the number of significant
+          figures in <m>0.005207</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the first non-zero digit.
+        </p>
+
+        <p>
+          The first non-zero digit is 5.
+        </p>
+
+        <p>
+          Step 2: Count all digits from 5
+          to the last digit.
+        </p>
+
+        <p>
+          The significant digits are
+          5, 2, 0 and 7.
+        </p>
+
+        <p>
+          The zero between 2 and 7
+          is significant.
+        </p>
+
+        <p>
+          Therefore, the number has
+          four significant figures.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Determine the number of significant
+          figures in <m>12.040</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          The significant digits are
+          1, 2, 0, 4 and 0.
+        </p>
+
+        <p>
+          The zero between 2 and 4
+          is significant.
+        </p>
+
+        <p>
+          The final zero is also significant
+          because it indicates the precision
+          of the decimal number.
+        </p>
+
+        <p>
+          Therefore, <m>12.040</m>
+          has five significant figures.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-counting-significant">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Determine the number of significant
+          figures in <m>0.03050</m>.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          The zeros before digit 3
+          are not significant.
+        </p>
+
+        <p>
+          The significant digits are
+          3, 0, 5 and 0.
+        </p>
+
+        <p>
+          Therefore, the number has
+          four significant figures.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- ROUNDING TO ONE SIGNIFICANT FIGURE -->
+
+  <subsection xml:id="one-significant-figure">
+
+    <title>Expressing Numbers to One Significant Figure</title>
+
+    <p>
+      To round a number to one significant figure,
+      retain the first non-zero digit and
+      examine the digit immediately after it.
+    </p>
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Express <m>4867</m>
+          correct to one significant figure.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the first significant digit.
+        </p>
+
+        <p>
+          The first significant digit is 4.
+        </p>
+
+        <p>
+          Step 2: Examine the next digit.
+        </p>
+
+        <p>
+          The next digit is 8.
+        </p>
+
+        <p>
+          Since 8 is greater than 5,
+          increase 4 to 5.
+        </p>
+
+        <p>
+          Step 3: Replace the remaining
+          whole-number positions with zeros.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>5000</m>.
+        </p>
+
+        <p>
+          To make the precision explicit,
+          we can write <m>5\times10^3</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-one-significant">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Express <m>0.00784</m>
+          correct to one significant figure.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          The first significant digit is 7.
+        </p>
+
+        <p>
+          The next digit is 8.
+        </p>
+
+        <p>
+          Round 7 upwards to 8.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>0.008</m>.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- TWO SIGNIFICANT FIGURES -->
+
+  <subsection xml:id="two-significant-figures">
+
+    <title>Expressing Numbers to Two Significant Figures</title>
+
+    <example>
+      <title>Worked Example 4</title>
+
+      <statement>
+        <p>
+          Express <m>0.004786</m>
+          correct to two significant figures.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the first
+          two significant digits.
+        </p>
+
+        <p>
+          They are 4 and 7.
+        </p>
+
+        <p>
+          Step 2: Examine the third significant digit.
+        </p>
+
+        <p>
+          The third significant digit is 8.
+        </p>
+
+        <p>
+          Increase 7 to 8.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>0.0048</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-two-significant">
+
+      <title>Checkpoint 3</title>
+
+      <statement>
+        <p>
+          Express <m>58346</m>
+          correct to two significant figures.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          The first two significant digits
+          are 5 and 8.
+        </p>
+
+        <p>
+          The third significant digit is 3.
+        </p>
+
+        <p>
+          Since 3 is less than 5,
+          leave 8 unchanged.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>58000</m>.
+        </p>
+
+        <p>
+          Its precision can be shown
+          explicitly as <m>5.8\times10^4</m>.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- THREE SIGNIFICANT FIGURES -->
+
+  <subsection xml:id="three-significant-figures">
+
+    <title>Expressing Numbers to Three Significant Figures</title>
+
+    <example>
+      <title>Worked Example 5</title>
+
+      <statement>
+        <p>
+          Express <m>46.785</m>
+          correct to three significant figures.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the first
+          three significant digits.
+        </p>
+
+        <p>
+          They are 4, 6 and 7.
+        </p>
+
+        <p>
+          Step 2: Examine the fourth significant digit.
+        </p>
+
+        <p>
+          The fourth significant digit is 8.
+        </p>
+
+        <p>
+          Increase 7 to 8.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>46.8</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-three-significant">
+
+      <title>Checkpoint 4</title>
+
+      <statement>
+        <p>
+          Express <m>0.0078462</m>
+          correct to three significant figures.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          The first three significant digits
+          are 7, 8 and 4.
+        </p>
+
+        <p>
+          The next digit is 6.
+        </p>
+
+        <p>
+          Increase 4 to 5.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>0.00785</m>.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- SIGNIFICANT FIGURES AND DECIMAL PLACES -->
+
+  <subsection xml:id="significant-versus-decimal-places">
+
+    <title>Significant Figures and Decimal Places</title>
+
+    <p>
+      Decimal places and significant figures
+      measure different aspects of numerical precision.
+    </p>
+
+    <p>
+      Decimal places are counted from
+      the decimal point towards the right.
+    </p>
+
+    <p>
+      Significant figures are counted from
+      the first non-zero digit.
+    </p>
+
+    <example>
+      <title>Worked Example 6</title>
+
+      <statement>
+        <p>
+          Express <m>0.004786</m> correct to:
+        </p>
+
+        <p>
+          (a) Two decimal places.
+        </p>
+
+        <p>
+          (b) Two significant figures.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          (a) For two decimal places,
+          examine the third decimal digit.
+        </p>
+
+        <p>
+          The third decimal digit is 4.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>0.00</m>.
+        </p>
+
+        <p>
+          (b) For two significant figures,
+          begin counting from digit 4.
+        </p>
+
+        <p>
+          The first two significant digits
+          are 4 and 7.
+        </p>
+
+        <p>
+          The next digit is 8.
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>0.0048</m>.
+        </p>
+
+      </solution>
+    </example>
+
+    <remark>
+      <title>Important Distinction</title>
+
+      <p>
+        The same number may produce different
+        answers when rounded to a specified
+        number of decimal places and
+        significant figures.
+      </p>
+
+      <p>
+        Always read the instruction carefully.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- PRACTICAL ACTIVITY -->
+
+  <subsection xml:id="significant-figures-application">
+
+    <title>Practical Activity: Recording Measurements</title>
+
+    <activity xml:id="activity-significant-measurements">
+
+      <title>Activity: Measurement Precision</title>
+
+      <introduction>
+
+        <p>
+          Learners measure the masses
+          of three samples and record:
+        </p>
+
+        <p>
+          Sample A: 12.468 kg.
+        </p>
+
+        <p>
+          Sample B: 0.007846 kg.
+        </p>
+
+        <p>
+          Sample C: 245.76 kg.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Express the mass of Sample A
+            correct to three significant figures.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>12.5</m> kg.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Express the mass of Sample B
+            correct to two significant figures.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>0.0078</m> kg.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Express the mass of Sample C
+            correct to three significant figures.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>246</m> kg.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-significant-figures">
+
+    <title>Interactive Practice: Significant Figures</title>
+
+    <p>
+      Round each number as instructed.
+      Enter your answer and select Check.
+    </p>
+
+
+    <!-- QUESTION 1 -->
+
+    <exercise xml:id="significant-interactive-1">
+
+      <title>Question 1: One Significant Figure</title>
+
+      <statement>
+
+        <p>
+          Express <m>0.00684</m>
+          correct to one significant figure.
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="0.007"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The answer is 0.007.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Identify the first significant digit.
+              </p>
+
+              <p>
+                The first significant digit is 6.
+              </p>
+
+              <p>
+                Step 2: Examine the next digit.
+              </p>
+
+              <p>
+                The next digit is 8.
+              </p>
+
+              <p>
+                Round upwards to obtain
+                <m>0.007</m>.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 2 -->
+
+    <exercise xml:id="significant-interactive-2">
+
+      <title>Question 2: Two Significant Figures</title>
+
+      <statement>
+
+        <p>
+          Express <m>36.784</m>
+          correct to two significant figures.
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="37"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! The answer is 37.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                The first two significant digits
+                are 3 and 6.
+              </p>
+
+              <p>
+                The next digit is 7.
+              </p>
+
+              <p>
+                Increase 6 to 7.
+              </p>
+
+              <p>
+                The correct answer is 37.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 3 -->
+
+    <exercise xml:id="significant-interactive-3">
+
+      <title>Question 3: Three Significant Figures</title>
+
+      <statement>
+
+        <p>
+          Express <m>0.004786</m>
+          correct to three significant figures.
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="0.00479"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The answer is 0.00479.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                The first three significant digits
+                are 4, 7 and 8.
+              </p>
+
+              <p>
+                The next digit is 6.
+              </p>
+
+              <p>
+                Increase 8 to 9.
+              </p>
+
+              <p>
+                The correct answer is
+                <m>0.00479</m>.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 4 -->
+
+    <exercise xml:id="significant-interactive-4">
+
+      <title>Question 4: Challenging Rounding</title>
+
+      <statement>
+
+        <p>
+          Express <m>9.996</m>
+          correct to three significant figures.
+        </p>
+
+        <p>
+          Enter the answer exactly as written
+          to three significant figures:
+          <fillin mode="string"
+                  width="8"
+                  answer="10.0"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <strcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The answer is
+                <m>10.0</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                The first three significant digits
+                are 9, 9 and 9.
+              </p>
+
+              <p>
+                The next digit is 6,
+                so round upwards.
+              </p>
+
+              <p>
+                Carrying produces the value 10.
+              </p>
+
+              <p>
+                To show three significant figures,
+                write <m>10.0</m>.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>

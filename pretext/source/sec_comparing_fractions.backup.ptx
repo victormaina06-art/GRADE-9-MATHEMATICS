@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<section xml:id="sec-comparing-fractions">
+
+  <title>Comparing and Ordering Fractions</title>
+
+  <introduction>
+    <p>
+      Fractions are commonly used to compare quantities
+      in everyday life. For example, farmers may compare
+      portions of land under cultivation, while learners
+      may compare distances travelled or quantities of
+      food shared.
+    </p>
+
+    <p>
+      In this section, you will learn how to compare
+      fractions and arrange them in ascending and
+      descending order.
+    </p>
+  </introduction>
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <p>
+      By the end of this section, the learner should
+      be able to:
+    </p>
+
+    <ol>
+      <li>
+        <p>Compare fractions using different methods.</p>
+      </li>
+
+      <li>
+        <p>Arrange fractions in ascending order.</p>
+      </li>
+
+      <li>
+        <p>Arrange fractions in descending order.</p>
+      </li>
+
+      <li>
+        <p>
+          Apply comparison of fractions in real-life
+          situations.
+        </p>
+      </li>
+    </ol>
+  </objectives>
+
+  <subsection xml:id="subsec-comparing-fractions">
+
+    <title>Comparing Fractions</title>
+
+    <definition xml:id="def-comparing-fractions">
+      <title>Comparing Fractions</title>
+
+      <p>
+        Comparing fractions involves determining
+        whether one fraction is greater than,
+        less than, or equal to another fraction.
+      </p>
+    </definition>
+
+    <remark>
+      <title>Key Point</title>
+
+      <p>
+        Fractions can be compared by expressing
+        them using a common denominator or
+        by cross-multiplication.
+      </p>
+    </remark>
+
+    <example xml:id="ex-compare-fractions-1">
+
+      <title>Example 1: Comparing Two Fractions</title>
+
+      <p>
+        Compare <m>\frac{3}{4}</m> and
+        <m>\frac{5}{8}</m>.
+      </p>
+
+      <p>
+        <em>Solution</em>
+      </p>
+
+      <p>
+        The lowest common denominator of
+        <m>4</m> and <m>8</m> is <m>8</m>.
+      </p>
+
+      <me>
+        \frac{3}{4}=\frac{6}{8}
+      </me>
+
+      <p>
+        Since <m>6&gt;5</m>,
+      </p>
+
+      <me>
+        \frac{6}{8}&gt;\frac{5}{8}
+      </me>
+
+      <p>
+        Therefore,
+        <m>\frac{3}{4}&gt;\frac{5}{8}</m>.
+      </p>
+
+    </example>
+
+    <example xml:id="ex-compare-fractions-2">
+
+      <title>Example 2: Ascending Order</title>
+
+      <p>
+        Arrange the following fractions
+        in ascending order:
+      </p>
+
+      <me>
+        \frac{2}{3},\quad
+        \frac{3}{4},\quad
+        \frac{5}{6}
+      </me>
+
+      <p>
+        <em>Solution</em>
+      </p>
+
+      <p>
+        The lowest common denominator is
+        <m>12</m>.
+      </p>
+
+      <me>
+        \frac{2}{3}=\frac{8}{12}
+      </me>
+
+      <me>
+        \frac{3}{4}=\frac{9}{12}
+      </me>
+
+      <me>
+        \frac{5}{6}=\frac{10}{12}
+      </me>
+
+      <p>
+        Therefore, the ascending order is:
+      </p>
+
+      <me>
+        \boxed{
+        \frac{2}{3},\quad
+        \frac{3}{4},\quad
+        \frac{5}{6}
+        }
+      </me>
+
+    </example>
+
+    <example xml:id="ex-compare-fractions-3">
+
+      <title>Example 3: Descending Order</title>
+
+      <p>
+        Arrange the following fractions
+        in descending order:
+      </p>
+
+      <me>
+        \frac{3}{5},\quad
+        \frac{7}{10},\quad
+        \frac{1}{2}
+      </me>
+
+      <p>
+        <em>Solution</em>
+      </p>
+
+      <p>
+        Express each fraction with
+        denominator <m>10</m>.
+      </p>
+
+      <me>
+        \frac{3}{5}=\frac{6}{10}
+      </me>
+
+      <me>
+        \frac{7}{10}=\frac{7}{10}
+      </me>
+
+      <me>
+        \frac{1}{2}=\frac{5}{10}
+      </me>
+
+      <p>
+        Therefore, the descending order is:
+      </p>
+
+      <me>
+        \boxed{
+        \frac{7}{10},\quad
+        \frac{3}{5},\quad
+        \frac{1}{2}
+        }
+      </me>
+
+    </example>
+
+    <remark>
+      <title>Remember</title>
+
+      <p>
+        Ascending order means arranging numbers
+        from the smallest to the largest.
+      </p>
+
+      <p>
+        Descending order means arranging numbers
+        from the largest to the smallest.
+      </p>
+    </remark>
+
+    <exercise xml:id="checkpoint-fractions-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Arrange the following fractions
+          in ascending order:
+        </p>
+
+        <me>
+          \frac{3}{8},\quad
+          \frac{1}{2},\quad
+          \frac{5}{16}
+        </me>
+      </statement>
+
+      <answer>
+        <p>
+          Express the fractions using
+          denominator <m>16</m>.
+        </p>
+
+        <me>
+          \frac{3}{8}=\frac{6}{16}
+        </me>
+
+        <me>
+          \frac{1}{2}=\frac{8}{16}
+        </me>
+
+        <p>
+          Therefore:
+        </p>
+
+        <me>
+          \boxed{
+          \frac{5}{16},\quad
+          \frac{3}{8},\quad
+          \frac{1}{2}
+          }
+        </me>
+      </answer>
+
+    </exercise>
+
+    <exercise xml:id="checkpoint-fractions-2">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Arrange the following fractions
+          in descending order:
+        </p>
+
+        <me>
+          \frac{2}{5},\quad
+          \frac{3}{4},\quad
+          \frac{7}{10}
+        </me>
+      </statement>
+
+      <answer>
+        <p>
+          Using denominator <m>20</m>:
+        </p>
+
+        <me>
+          \frac{2}{5}=\frac{8}{20}
+        </me>
+
+        <me>
+          \frac{3}{4}=\frac{15}{20}
+        </me>
+
+        <me>
+          \frac{7}{10}=\frac{14}{20}
+        </me>
+
+        <p>
+          Therefore:
+        </p>
+
+        <me>
+          \boxed{
+          \frac{3}{4},\quad
+          \frac{7}{10},\quad
+          \frac{2}{5}
+          }
+        </me>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+</section>

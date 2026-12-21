@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-total-value-decimals">
+
+  <title>Total Value of Digits in Decimals</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Determine the total value of digits
+          in decimal numbers.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Distinguish between place value
+          and total value.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Express decimal numbers in expanded form.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply knowledge of total value
+          to solve mathematical problems.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="understanding-total-value">
+
+    <title>Understanding Total Value</title>
+
+    <p>
+      Every digit in a number has a place value
+      and a total value.
+    </p>
+
+    <p>
+      The place value identifies the position
+      occupied by a digit.
+    </p>
+
+    <p>
+      The total value represents the actual
+      quantity contributed by that digit.
+    </p>
+
+    <remark>
+      <title>Key Point: Total Value</title>
+
+      <p>
+        The total value of a digit is obtained
+        by multiplying the digit by the value
+        of its position.
+      </p>
+
+      <p>
+        <m>
+          \text{Total value}
+          =\text{Digit}\times\text{Value of position}
+        </m>
+      </p>
+
+      <p>
+        For example, in <m>45.67</m>,
+        digit 6 occupies the tenths place.
+      </p>
+
+      <p>
+        Its total value is
+        <m>6\times0.1=0.6</m>.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- WORKED EXAMPLES -->
+
+  <subsection xml:id="calculating-total-value">
+
+    <title>Calculating the Total Value of Digits</title>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Determine the total value of digit 8
+          in the number <m>56.384</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Step 1: Identify the position of digit 8.
+        </p>
+
+        <p>
+          Digit 8 occupies the hundredths place.
+        </p>
+
+        <p>
+          Step 2: Multiply the digit by
+          the value of its position.
+        </p>
+
+        <p>
+          <m>
+            8\times\frac{1}{100}
+            =\frac{8}{100}
+            =0.08
+          </m>
+        </p>
+
+        <p>
+          Therefore, the total value of digit 8
+          is <m>0.08</m>.
+        </p>
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Determine the total value of digit 7
+          in <m>125.0674</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Step 1: Identify the position.
+        </p>
+
+        <p>
+          Digit 7 occupies the thousandths place.
+        </p>
+
+        <p>
+          Step 2: Calculate its total value.
+        </p>
+
+        <p>
+          <m>
+            7\times\frac{1}{1000}
+            =\frac{7}{1000}
+            =0.007
+          </m>
+        </p>
+
+        <p>
+          Therefore, the total value is
+          <m>0.007</m>.
+        </p>
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-total-value-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Determine the total value of digit 5
+          in <m>48.0256</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Digit 5 occupies the thousandths place.
+        </p>
+
+        <p>
+          <m>
+            5\times\frac{1}{1000}
+            =0.005
+          </m>
+        </p>
+
+        <p>
+          The total value is <m>0.005</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- EXPANDED FORM -->
+
+  <subsection xml:id="decimal-expanded-form">
+
+    <title>Expressing Decimal Numbers in Expanded Form</title>
+
+    <p>
+      A decimal number can be expressed as
+      the sum of the total values of its digits.
+    </p>
+
+    <remark>
+      <title>Key Point: Expanded Form</title>
+
+      <p>
+        Expanded form shows the contribution
+        of each digit to the number.
+      </p>
+
+      <p>
+        For example:
+      </p>
+
+      <p>
+        <m>
+          24.365
+          =20+4+0.3+0.06+0.005
+        </m>
+      </p>
+    </remark>
+
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Express <m>305.072</m>
+          in expanded form.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Identify the total value
+          of each non-zero digit.
+        </p>
+
+        <p>
+          Digit 3 represents 300.
+        </p>
+
+        <p>
+          Digit 5 represents 5.
+        </p>
+
+        <p>
+          Digit 7 represents 0.07.
+        </p>
+
+        <p>
+          Digit 2 represents 0.002.
+        </p>
+
+        <p>
+          Therefore,
+        </p>
+
+        <p>
+          <m>
+            305.072
+            =300+5+0.07+0.002
+          </m>
+        </p>
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-total-value-2">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Express <m>72.408</m>
+          in expanded form.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            72.408
+            =70+2+0.4+0.008
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- PRACTICAL ACTIVITY -->
+
+  <subsection xml:id="total-value-practical-activity">
+
+    <title>Practical Activity: Measuring Mass</title>
+
+    <activity xml:id="activity-decimal-mass">
+
+      <title>Activity: Understanding Measurements</title>
+
+      <introduction>
+        <p>
+          A learner measures the mass
+          of a sample of maize and records
+          <m>12.375</m> kg.
+        </p>
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Determine the total value
+            of digit 3.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>3\times0.1=0.3</m>
+          </p>
+
+          <p>
+            The total value is 0.3 kg.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Determine the total value
+            of digit 7.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>7\times0.01=0.07</m>
+          </p>
+
+          <p>
+            The total value is 0.07 kg.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Express the measurement
+            in expanded form.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              12.375
+              =10+2+0.3+0.07+0.005
+            </m>
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-total-value-decimals">
+
+    <title>Interactive Practice: Total Value of Digits</title>
+
+    <p>
+      Answer the following questions.
+      Enter the correct numerical value
+      and select Check.
+    </p>
+
+
+    <!-- QUESTION 1 -->
+
+    <exercise xml:id="total-value-interactive-1">
+
+      <title>Question 1: Tenths</title>
+
+      <statement>
+        <p>
+          Determine the total value of digit 6
+          in <m>45.672</m>.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="0.6"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The total value
+                is <m>0.6</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Step 1: Identify the place value.
+              </p>
+
+              <p>
+                Digit 6 occupies the tenths place.
+              </p>
+
+              <p>
+                Step 2: Multiply by 0.1.
+              </p>
+
+              <p>
+                <m>6\times0.1=0.6</m>
+              </p>
+
+              <p>
+                The correct answer is 0.6.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 2 -->
+
+    <exercise xml:id="total-value-interactive-2">
+
+      <title>Question 2: Thousandths</title>
+
+      <statement>
+        <p>
+          Determine the total value of digit 8
+          in <m>125.0486</m>.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="0.008"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! The total value
+                is <m>0.008</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Step 1: Identify the position.
+              </p>
+
+              <p>
+                Digit 8 occupies the thousandths place.
+              </p>
+
+              <p>
+                Step 2: Calculate the total value.
+              </p>
+
+              <p>
+                <m>
+                  8\times0.001=0.008
+                </m>
+              </p>
+
+              <p>
+                The correct answer is 0.008.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 3 -->
+
+    <exercise xml:id="total-value-interactive-3">
+
+      <title>Question 3: Challenge</title>
+
+      <statement>
+        <p>
+          Consider the number <m>348.5726</m>.
+        </p>
+
+        <p>
+          Calculate the sum of the total values
+          of digits 5 and 2.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="0.502"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The answer
+                is <m>0.502</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Step 1: Find the total value of 5.
+              </p>
+
+              <p>
+                <m>5\times0.1=0.5</m>
+              </p>
+
+              <p>
+                Step 2: Find the total value of 2.
+              </p>
+
+              <p>
+                <m>2\times0.001=0.002</m>
+              </p>
+
+              <p>
+                Step 3: Add the values.
+              </p>
+
+              <p>
+                <m>0.5+0.002=0.502</m>
+              </p>
+
+              <p>
+                The correct answer is 0.502.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>

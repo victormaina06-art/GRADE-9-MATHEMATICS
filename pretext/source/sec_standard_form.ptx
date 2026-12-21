@@ -1,0 +1,1021 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-standard-form">
+
+  <title>Expressing Numbers in Standard Form</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Explain the meaning of standard form.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Express large and small numbers
+          in standard form.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Convert numbers from standard form
+          into ordinary notation.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Perform calculations involving
+          numbers expressed in standard form.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply standard form in real-life situations.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="understanding-standard-form">
+
+    <title>Understanding Standard Form</title>
+
+    <p>
+      Standard form is a convenient way
+      of expressing very large or very small numbers
+      using powers of ten.
+    </p>
+
+    <p>
+      A number in standard form is written as:
+    </p>
+
+    <p>
+      <m>a\times10^n</m>
+    </p>
+
+    <p>
+      Where <m>1\leq |a|&lt;10</m>
+      and <m>n</m> is an integer.
+    </p>
+
+    <p>
+      For positive numbers, the coefficient
+      <m>a</m> is at least 1 but less than 10.
+    </p>
+
+    <remark>
+      <title>Key Point: Standard Form</title>
+
+      <p>
+        Standard form uses a coefficient
+        multiplied by a power of ten.
+      </p>
+
+      <p>
+        For example:
+      </p>
+
+      <p>
+        <m>45000=4.5\times10^4</m>
+      </p>
+
+      <p>
+        <m>0.0032=3.2\times10^{-3}</m>
+      </p>
+
+      <p>
+        Positive powers of ten are used
+        when expressing numbers greater than
+        or equal to 10 in standard form.
+      </p>
+
+      <p>
+        Negative powers of ten are used
+        when expressing positive numbers
+        smaller than 1 in standard form.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- POWERS OF TEN -->
+
+  <subsection xml:id="powers-of-ten-standard-form">
+
+    <title>Understanding Powers of Ten</title>
+
+    <p>
+      Powers of ten help us express numbers
+      using multiplication and division by ten.
+    </p>
+
+    <p>
+      Consider the following examples:
+    </p>
+
+    <p>
+      <m>10^1=10</m>
+    </p>
+
+    <p>
+      <m>10^2=100</m>
+    </p>
+
+    <p>
+      <m>10^3=1000</m>
+    </p>
+
+    <p>
+      <m>10^{-1}=0.1</m>
+    </p>
+
+    <p>
+      <m>10^{-2}=0.01</m>
+    </p>
+
+    <p>
+      <m>10^{-3}=0.001</m>
+    </p>
+
+    <remark>
+      <title>Key Point: Powers of Ten</title>
+
+      <p>
+        Multiplication by <m>10^n</m>,
+        where <m>n</m> is positive,
+        increases the place value
+        of each digit by <m>n</m> positions.
+      </p>
+
+      <p>
+        Multiplication by <m>10^{-n}</m>,
+        where <m>n</m> is positive,
+        decreases the place value
+        of each digit by <m>n</m> positions.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- LARGE NUMBERS -->
+
+  <subsection xml:id="large-numbers-standard-form">
+
+    <title>Expressing Large Numbers in Standard Form</title>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Express <m>567000</m>
+          in standard form.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the first
+          non-zero digit.
+        </p>
+
+        <p>
+          The first non-zero digit is 5.
+        </p>
+
+        <p>
+          Step 2: Write the coefficient
+          between 1 and 10.
+        </p>
+
+        <p>
+          <m>5.67</m>
+        </p>
+
+        <p>
+          Step 3: Determine the power of ten.
+        </p>
+
+        <p>
+          The coefficient must be multiplied
+          by <m>100000</m>.
+        </p>
+
+        <p>
+          <m>100000=10^5</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            567000=5.67\times10^5
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-large-standard-form">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Express <m>8240000</m>
+          in standard form.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Write the coefficient as <m>8.24</m>.
+        </p>
+
+        <p>
+          Multiply by <m>10^6</m>.
+        </p>
+
+        <p>
+          <m>
+            8240000=8.24\times10^6
+          </m>
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- SMALL NUMBERS -->
+
+  <subsection xml:id="small-numbers-standard-form">
+
+    <title>Expressing Small Numbers in Standard Form</title>
+
+    <p>
+      Very small positive numbers are expressed
+      using negative powers of ten.
+    </p>
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Express <m>0.000456</m>
+          in standard form.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the first
+          non-zero digit.
+        </p>
+
+        <p>
+          The first non-zero digit is 4.
+        </p>
+
+        <p>
+          Step 2: Write the coefficient
+          between 1 and 10.
+        </p>
+
+        <p>
+          <m>4.56</m>
+        </p>
+
+        <p>
+          Step 3: Determine the power of ten.
+        </p>
+
+        <p>
+          Since
+          <m>0.000456=4.56\div10000</m>,
+          the power is <m>10^{-4}</m>.
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            0.000456=4.56\times10^{-4}
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-small-standard-form">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Express <m>0.0000725</m>
+          in standard form.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Write the coefficient as <m>7.25</m>.
+        </p>
+
+        <p>
+          The required power is <m>10^{-5}</m>.
+        </p>
+
+        <p>
+          <m>
+            0.0000725=7.25\times10^{-5}
+          </m>
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- STANDARD FORM TO ORDINARY NUMBERS -->
+
+  <subsection xml:id="standard-form-to-ordinary">
+
+    <title>Converting Standard Form into Ordinary Numbers</title>
+
+    <p>
+      Numbers written in standard form
+      can be converted back into ordinary notation.
+    </p>
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Express <m>3.75\times10^4</m>
+          as an ordinary number.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the power of ten.
+        </p>
+
+        <p>
+          The power is 4.
+        </p>
+
+        <p>
+          Step 2: Multiply by 10000.
+        </p>
+
+        <p>
+          <m>
+            3.75\times10000=37500
+          </m>
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>37500</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 4</title>
+
+      <statement>
+        <p>
+          Express <m>6.24\times10^{-3}</m>
+          as an ordinary decimal.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the negative power.
+        </p>
+
+        <p>
+          The power is <m>-3</m>.
+        </p>
+
+        <p>
+          Step 2: Divide by 1000.
+        </p>
+
+        <p>
+          <m>
+            6.24\div1000=0.00624
+          </m>
+        </p>
+
+        <p>
+          Therefore, the answer is
+          <m>0.00624</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-ordinary-standard-form">
+
+      <title>Checkpoint 3</title>
+
+      <statement>
+        <p>
+          Express <m>8.36\times10^{-4}</m>
+          as an ordinary decimal.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Divide 8.36 by 10000.
+        </p>
+
+        <p>
+          <m>
+            8.36\times10^{-4}=0.000836
+          </m>
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- CALCULATIONS -->
+
+  <subsection xml:id="calculations-standard-form">
+
+    <title>Calculations Involving Standard Form</title>
+
+    <p>
+      Numbers in standard form can be multiplied
+      or divided using the laws of indices.
+    </p>
+
+    <remark>
+      <title>Key Point: Laws of Indices</title>
+
+      <p>
+        When multiplying powers of ten,
+        add the indices.
+      </p>
+
+      <p>
+        <m>
+          10^a\times10^b=10^{a+b}
+        </m>
+      </p>
+
+      <p>
+        When dividing powers of ten,
+        subtract the indices.
+      </p>
+
+      <p>
+        <m>
+          \frac{10^a}{10^b}=10^{a-b}
+        </m>
+      </p>
+    </remark>
+
+
+    <example>
+      <title>Worked Example 5</title>
+
+      <statement>
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            (3\times10^4)(2\times10^3)
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Multiply the coefficients.
+        </p>
+
+        <p>
+          <m>3\times2=6</m>
+        </p>
+
+        <p>
+          Step 2: Add the indices.
+        </p>
+
+        <p>
+          <m>10^4\times10^3=10^7</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            (3\times10^4)(2\times10^3)
+            =6\times10^7
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 6</title>
+
+      <statement>
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            \frac{8\times10^6}{2\times10^2}
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Divide the coefficients.
+        </p>
+
+        <p>
+          <m>8\div2=4</m>
+        </p>
+
+        <p>
+          Step 2: Subtract the indices.
+        </p>
+
+        <p>
+          <m>10^{6-2}=10^4</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            \frac{8\times10^6}{2\times10^2}
+            =4\times10^4
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <!-- REAL-LIFE APPLICATION -->
+
+  <subsection xml:id="standard-form-real-life">
+
+    <title>Real-Life Application: Scientific Measurements</title>
+
+    <activity xml:id="activity-standard-form-science">
+
+      <title>Activity: Expressing Measurements</title>
+
+      <introduction>
+
+        <p>
+          Scientists often use standard form
+          when recording very large
+          or very small measurements.
+        </p>
+
+        <p>
+          Consider the following quantities:
+        </p>
+
+        <p>
+          Measurement A: 4500000 metres.
+        </p>
+
+        <p>
+          Measurement B: 0.000032 metres.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Express Measurement A
+            in standard form.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              4500000=4.5\times10^6
+            </m>
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Express Measurement B
+            in standard form.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              0.000032=3.2\times10^{-5}
+            </m>
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Explain why standard form
+            is useful when recording
+            scientific measurements.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            Standard form makes very large
+            and very small numbers easier
+            to write, compare and calculate.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-standard-form">
+
+    <title>Interactive Practice: Standard Form</title>
+
+    <p>
+      Attempt each question independently.
+      Enter your answer and select Check.
+    </p>
+
+
+    <!-- QUESTION 1 -->
+
+    <exercise xml:id="standard-form-interactive-1">
+
+      <title>Question 1: Large Numbers</title>
+
+      <statement>
+
+        <p>
+          Express <m>560000</m>
+          in standard form.
+        </p>
+
+        <p>
+          The coefficient is 5.6.
+          Enter the power of ten:
+          <fillin mode="number"
+                  width="5"
+                  answer="5"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent!
+                <m>560000=5.6\times10^5</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Write the coefficient as 5.6.
+              </p>
+
+              <p>
+                Step 2: Determine the power of ten.
+              </p>
+
+              <p>
+                <m>
+                  560000=5.6\times100000
+                </m>
+              </p>
+
+              <p>
+                Since <m>100000=10^5</m>,
+                the correct power is 5.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 2 -->
+
+    <exercise xml:id="standard-form-interactive-2">
+
+      <title>Question 2: Small Numbers</title>
+
+      <statement>
+
+        <p>
+          Express <m>0.00072</m>
+          in standard form.
+        </p>
+
+        <p>
+          The coefficient is 7.2.
+          Enter the exponent:
+          <fillin mode="number"
+                  width="5"
+                  answer="-4"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct!
+                <m>0.00072=7.2\times10^{-4}</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Write the coefficient as 7.2.
+              </p>
+
+              <p>
+                Step 2: Divide by 10000.
+              </p>
+
+              <p>
+                <m>
+                  0.00072=7.2\div10000
+                </m>
+              </p>
+
+              <p>
+                Since <m>10000=10^4</m>,
+                the exponent is -4.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 3 -->
+
+    <exercise xml:id="standard-form-interactive-3">
+
+      <title>Question 3: Ordinary Notation</title>
+
+      <statement>
+
+        <p>
+          Express <m>4.25\times10^3</m>
+          as an ordinary number.
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number"
+                  width="10"
+                  answer="4250"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The answer is 4250.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Multiply 4.25 by 1000.
+              </p>
+
+              <p>
+                <m>
+                  4.25\times1000=4250
+                </m>
+              </p>
+
+              <p>
+                The correct answer is 4250.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 4 -->
+
+    <exercise xml:id="standard-form-interactive-4">
+
+      <title>Question 4: Challenging Calculation</title>
+
+      <statement>
+
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            (4\times10^5)(3\times10^2)
+          </m>
+        </p>
+
+        <p>
+          Express the answer in standard form.
+        </p>
+
+        <p>
+          The coefficient is 1.2.
+          Enter the exponent:
+          <fillin mode="number"
+                  width="5"
+                  answer="8"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent!
+                The answer is
+                <m>1.2\times10^8</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Multiply the coefficients.
+              </p>
+
+              <p>
+                <m>4\times3=12</m>
+              </p>
+
+              <p>
+                Step 2: Add the indices.
+              </p>
+
+              <p>
+                <m>10^5\times10^2=10^7</m>
+              </p>
+
+              <p>
+                Step 3: Combine.
+              </p>
+
+              <p>
+                <m>
+                  12\times10^7
+                  =1.2\times10^8
+                </m>
+              </p>
+
+              <p>
+                Therefore, the correct exponent is 8.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>

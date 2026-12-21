@@ -1,0 +1,895 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-applications-decimals">
+
+  <title>Applications of Decimals in Real-Life Situations</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Apply decimal operations to solve
+          real-life mathematical problems.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Calculate costs, quantities and change
+          in shopping situations.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Solve measurement problems involving decimals.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply combined operations of decimals
+          in practical situations.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Interpret mathematical answers
+          and communicate solutions clearly.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="decimal-applications-introduction">
+
+    <title>Understanding Applications of Decimals</title>
+
+    <p>
+      Decimals are used in everyday activities
+      such as shopping, measuring quantities,
+      calculating distances and managing money.
+    </p>
+
+    <p>
+      Understanding decimal operations helps us
+      make accurate calculations and informed decisions.
+    </p>
+
+    <remark>
+      <title>Key Point: Solving Decimal Problems</title>
+
+      <p>
+        Step 1: Read and understand the problem.
+      </p>
+
+      <p>
+        Step 2: Identify the given quantities.
+      </p>
+
+      <p>
+        Step 3: Select the appropriate mathematical
+        operations.
+      </p>
+
+      <p>
+        Step 4: Perform the calculations accurately.
+      </p>
+
+      <p>
+        Step 5: Check whether the answer is reasonable.
+      </p>
+
+      <p>
+        Step 6: Include the appropriate units
+        in the final answer.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- APPLICATION 1 -->
+
+  <subsection xml:id="decimals-shopping">
+
+    <title>Application 1: Shopping and Budgeting</title>
+
+    <p>
+      Decimals are commonly used when calculating
+      prices, total costs and change.
+    </p>
+
+    <example>
+      <title>Worked Example 1: Buying School Supplies</title>
+
+      <statement>
+
+        <p>
+          A school purchases 12 exercise books
+          at KSh 85.50 each and 8 pens
+          at KSh 27.75 each.
+        </p>
+
+        <p>
+          Calculate:
+        </p>
+
+        <p>
+          (a) The total cost of the exercise books.
+        </p>
+
+        <p>
+          (b) The total cost of the pens.
+        </p>
+
+        <p>
+          (c) The total amount spent.
+        </p>
+
+        <p>
+          (d) The change received from KSh 1500.
+        </p>
+
+      </statement>
+
+      <solution>
+
+        <p>
+          (a) Cost of exercise books:
+        </p>
+
+        <p>
+          <m>
+            12\times85.50=1026
+          </m>
+        </p>
+
+        <p>
+          The exercise books cost KSh 1026.
+        </p>
+
+        <p>
+          (b) Cost of pens:
+        </p>
+
+        <p>
+          <m>
+            8\times27.75=222
+          </m>
+        </p>
+
+        <p>
+          The pens cost KSh 222.
+        </p>
+
+        <p>
+          (c) Total amount spent:
+        </p>
+
+        <p>
+          <m>
+            1026+222=1248
+          </m>
+        </p>
+
+        <p>
+          The total amount spent is KSh 1248.
+        </p>
+
+        <p>
+          (d) Change received:
+        </p>
+
+        <p>
+          <m>
+            1500-1248=252
+          </m>
+        </p>
+
+        <p>
+          The change is KSh 252.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-decimal-shopping">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+
+        <p>
+          A learner buys 3 mathematical sets
+          at KSh 245.75 each.
+        </p>
+
+        <p>
+          Calculate the total cost.
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          Multiply the price by the quantity.
+        </p>
+
+        <p>
+          <m>
+            245.75\times3=737.25
+          </m>
+        </p>
+
+        <p>
+          The total cost is KSh 737.25.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- APPLICATION 2 -->
+
+  <subsection xml:id="decimals-measurement">
+
+    <title>Application 2: Measurement</title>
+
+    <p>
+      Decimals are useful when measuring
+      lengths, masses, capacities and distances.
+    </p>
+
+    <example>
+      <title>Worked Example 2: Measuring a School Field</title>
+
+      <statement>
+
+        <p>
+          A rectangular school field
+          measures 45.5 metres long
+          and 28.4 metres wide.
+        </p>
+
+        <p>
+          Calculate:
+        </p>
+
+        <p>
+          (a) The perimeter of the field.
+        </p>
+
+        <p>
+          (b) The area of the field.
+        </p>
+
+      </statement>
+
+      <solution>
+
+        <p>
+          (a) Perimeter:
+        </p>
+
+        <p>
+          <m>
+            P=2(l+w)
+          </m>
+        </p>
+
+        <p>
+          <m>
+            P=2(45.5+28.4)
+          </m>
+        </p>
+
+        <p>
+          <m>
+            P=2(73.9)=147.8
+          </m>
+        </p>
+
+        <p>
+          The perimeter is 147.8 metres.
+        </p>
+
+        <p>
+          (b) Area:
+        </p>
+
+        <p>
+          <m>
+            A=l\times w
+          </m>
+        </p>
+
+        <p>
+          <m>
+            A=45.5\times28.4
+          </m>
+        </p>
+
+        <p>
+          <m>
+            A=1292.2
+          </m>
+        </p>
+
+        <p>
+          The area is 1292.2 square metres.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-decimal-measurement">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+
+        <p>
+          A rope measures 18.75 metres.
+          It is cut into 5 equal pieces.
+        </p>
+
+        <p>
+          Calculate the length of each piece.
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          Divide the total length by 5.
+        </p>
+
+        <p>
+          <m>
+            18.75\div5=3.75
+          </m>
+        </p>
+
+        <p>
+          Each piece measures 3.75 metres.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- APPLICATION 3 -->
+
+  <subsection xml:id="decimals-sharing-quantities">
+
+    <title>Application 3: Sharing Quantities</title>
+
+    <p>
+      Division of decimals helps us
+      share quantities equally.
+    </p>
+
+    <example>
+      <title>Worked Example 3: Sharing Rice</title>
+
+      <statement>
+
+        <p>
+          A school has 37.5 kg of rice.
+        </p>
+
+        <p>
+          The rice is divided equally
+          into 15 containers.
+        </p>
+
+        <p>
+          Calculate the mass of rice
+          in each container.
+        </p>
+
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the operation.
+        </p>
+
+        <p>
+          Equal sharing requires division.
+        </p>
+
+        <p>
+          Step 2: Divide.
+        </p>
+
+        <p>
+          <m>
+            37.5\div15=2.5
+          </m>
+        </p>
+
+        <p>
+          Therefore, each container holds
+          2.5 kg of rice.
+        </p>
+
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <!-- PRACTICAL ACTIVITY -->
+
+  <subsection xml:id="decimal-applications-activity">
+
+    <title>Practical Activity: Planning a School Meal</title>
+
+    <activity xml:id="activity-decimal-school-meal">
+
+      <title>Activity: Calculating Food Requirements</title>
+
+      <introduction>
+
+        <p>
+          A school prepares lunch for 120 learners.
+        </p>
+
+        <p>
+          Each learner requires 0.15 kg of rice
+          and 0.08 kg of beans.
+        </p>
+
+        <p>
+          Rice costs KSh 180 per kilogram
+          and beans cost KSh 160 per kilogram.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the total mass
+            of rice required.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              120\times0.15=18
+            </m>
+          </p>
+
+          <p>
+            The school requires 18 kg of rice.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the total mass
+            of beans required.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              120\times0.08=9.6
+            </m>
+          </p>
+
+          <p>
+            The school requires 9.6 kg of beans.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the total cost
+            of rice and beans.
+          </p>
+        </statement>
+
+        <answer>
+
+          <p>
+            Cost of rice:
+          </p>
+
+          <p>
+            <m>
+              18\times180=3240
+            </m>
+          </p>
+
+          <p>
+            Cost of beans:
+          </p>
+
+          <p>
+            <m>
+              9.6\times160=1536
+            </m>
+          </p>
+
+          <p>
+            Total cost:
+          </p>
+
+          <p>
+            <m>
+              3240+1536=4776
+            </m>
+          </p>
+
+          <p>
+            The total cost is KSh 4776.
+          </p>
+
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-decimal-applications">
+
+    <title>Interactive Practice: Applications of Decimals</title>
+
+    <p>
+      Attempt each question independently.
+      Enter your answer and select Check.
+    </p>
+
+    <p>
+      If your answer is incorrect,
+      study the worked solution.
+    </p>
+
+
+    <!-- QUESTION 1 -->
+
+    <exercise xml:id="decimal-applications-interactive-1">
+
+      <title>Question 1: Shopping</title>
+
+      <statement>
+
+        <p>
+          A learner buys 4 notebooks
+          at KSh 75.50 each.
+        </p>
+
+        <p>
+          Calculate the total cost.
+        </p>
+
+        <p>
+          Enter your answer in shillings:
+          <fillin mode="number"
+                  width="8"
+                  answer="302"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The total cost
+                is KSh 302.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Multiply the price by the quantity.
+              </p>
+
+              <p>
+                <m>
+                  75.50\times4=302
+                </m>
+              </p>
+
+              <p>
+                The correct answer is KSh 302.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 2 -->
+
+    <exercise xml:id="decimal-applications-interactive-2">
+
+      <title>Question 2: Measurement</title>
+
+      <statement>
+
+        <p>
+          A rope measuring 24.6 metres
+          is divided into 6 equal pieces.
+        </p>
+
+        <p>
+          Calculate the length of each piece.
+        </p>
+
+        <p>
+          Enter your answer in metres:
+          <fillin mode="number"
+                  width="8"
+                  answer="4.1"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! Each piece
+                measures 4.1 metres.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Divide the total length
+                by the number of pieces.
+              </p>
+
+              <p>
+                <m>
+                  24.6\div6=4.1
+                </m>
+              </p>
+
+              <p>
+                The correct answer is 4.1 metres.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 3 -->
+
+    <exercise xml:id="decimal-applications-interactive-3">
+
+      <title>Question 3: School Meal</title>
+
+      <statement>
+
+        <p>
+          A school prepares lunch
+          for 120 learners.
+        </p>
+
+        <p>
+          Each learner requires 0.15 kg of rice.
+        </p>
+
+        <p>
+          Calculate the total mass
+          of rice required.
+        </p>
+
+        <p>
+          Enter your answer in kilograms:
+          <fillin mode="number"
+                  width="8"
+                  answer="18"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The school
+                requires 18 kg of rice.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Multiply the number of learners
+                by the quantity required
+                per learner.
+              </p>
+
+              <p>
+                <m>
+                  120\times0.15=18
+                </m>
+              </p>
+
+              <p>
+                The correct answer is 18 kg.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 4 -->
+
+    <exercise xml:id="decimal-applications-interactive-4">
+
+      <title>Question 4: Challenging Shopping Problem</title>
+
+      <statement>
+
+        <p>
+          A school buys 6 exercise books
+          at KSh 85.50 each and 4 pens
+          at KSh 27.75 each.
+        </p>
+
+        <p>
+          If the school pays KSh 700,
+          calculate the change received.
+        </p>
+
+        <p>
+          Enter your answer in shillings:
+          <fillin mode="number"
+                  width="10"
+                  answer="76"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The change
+                is KSh 76.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Calculate the cost
+                of exercise books.
+              </p>
+
+              <p>
+                <m>
+                  6\times85.50=513
+                </m>
+              </p>
+
+              <p>
+                Step 2: Calculate the cost of pens.
+              </p>
+
+              <p>
+                <m>
+                  4\times27.75=111
+                </m>
+              </p>
+
+              <p>
+                Step 3: Calculate the total cost.
+              </p>
+
+              <p>
+                <m>
+                  513+111=624
+                </m>
+              </p>
+
+              <p>
+                Step 4: Calculate the change.
+              </p>
+
+              <p>
+                <m>
+                  700-624=76
+                </m>
+              </p>
+
+              <p>
+                The correct answer is KSh 76.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>

@@ -1,0 +1,885 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-division-decimals">
+
+  <title>Division of Decimals</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>Divide decimal numbers by whole numbers.</p>
+      </li>
+
+      <li>
+        <p>Divide decimal numbers by other decimal numbers.</p>
+      </li>
+
+      <li>
+        <p>Apply place-value concepts when dividing decimals.</p>
+      </li>
+
+      <li>
+        <p>Solve real-life problems involving division of decimals.</p>
+      </li>
+    </ul>
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="understanding-division-decimals">
+
+    <title>Understanding Division of Decimals</title>
+
+    <p>
+      Division is the process of sharing a quantity
+      equally or determining how many times
+      one quantity is contained in another.
+    </p>
+
+    <p>
+      Decimal division is useful in measuring,
+      shopping, sharing quantities and calculating
+      rates.
+    </p>
+
+    <p>
+      For example, if 7.5 litres of juice
+      are shared equally among 3 learners,
+      each learner receives
+      <m>7.5\div3=2.5</m> litres.
+    </p>
+
+    <remark>
+      <title>Key Point: Division of Decimals</title>
+
+      <p>
+        When dividing decimals, it is important
+        to consider the position of the decimal point.
+      </p>
+
+      <p>
+        Multiplying both the dividend and divisor
+        by the same non-zero number does not
+        change the quotient.
+      </p>
+
+      <p>
+        This principle is particularly useful
+        when dividing by a decimal number.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- DIVISION BY WHOLE NUMBERS -->
+
+  <subsection xml:id="division-decimals-whole-numbers">
+
+    <title>Dividing Decimals by Whole Numbers</title>
+
+    <p>
+      When dividing a decimal by a whole number,
+      we can use the usual division procedure
+      while considering decimal place value.
+    </p>
+
+    <remark>
+      <title>Key Point: Division by Whole Numbers</title>
+
+      <p>
+        Step 1: Divide using the usual
+        division procedure.
+      </p>
+
+      <p>
+        Step 2: Place the decimal point
+        in the quotient directly above
+        the decimal point in the dividend
+        when using the standard long-division layout.
+      </p>
+
+      <p>
+        Step 3: Continue dividing,
+        adding zeros after the decimal digits
+        where necessary.
+      </p>
+
+      <p>
+        Step 4: Check your answer
+        by multiplying the quotient
+        by the divisor.
+      </p>
+    </remark>
+
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Evaluate <m>18.75\div5</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Express the dividend
+          in hundredths.
+        </p>
+
+        <p>
+          <m>18.75=\frac{1875}{100}</m>
+        </p>
+
+        <p>
+          Step 2: Divide by 5.
+        </p>
+
+        <p>
+          <m>
+            18.75\div5
+            =\frac{1875}{100}\div5
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{375}{100}
+            =3.75
+          </m>
+        </p>
+
+        <p>
+          Step 3: Check the answer.
+        </p>
+
+        <p>
+          <m>3.75\times5=18.75</m>
+        </p>
+
+        <p>
+          Therefore, the answer is <m>3.75</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Evaluate <m>7.2\div8</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Express 7.2 as a fraction.
+        </p>
+
+        <p>
+          <m>7.2=\frac{72}{10}</m>
+        </p>
+
+        <p>
+          Step 2: Divide by 8.
+        </p>
+
+        <p>
+          <m>
+            \frac{72}{10}\div8
+            =\frac{72}{80}
+          </m>
+        </p>
+
+        <p>
+          Step 3: Simplify.
+        </p>
+
+        <p>
+          <m>
+            \frac{72}{80}
+            =\frac{9}{10}
+            =0.9
+          </m>
+        </p>
+
+        <p>
+          Therefore, <m>7.2\div8=0.9</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-division-whole">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Evaluate <m>24.48\div6</m>.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Express the dividend in hundredths.
+        </p>
+
+        <p>
+          <m>
+            24.48\div6
+            =\frac{2448}{100}\div6
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{408}{100}
+            =4.08
+          </m>
+        </p>
+
+        <p>
+          The answer is <m>4.08</m>.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- DIVISION BY DECIMALS -->
+
+  <subsection xml:id="division-decimals-by-decimals">
+
+    <title>Dividing Decimals by Decimals</title>
+
+    <p>
+      When the divisor is a decimal,
+      we can convert it into a whole number
+      by multiplying both the dividend
+      and divisor by the same power of ten.
+    </p>
+
+    <remark>
+      <title>Key Point: Division by Decimals</title>
+
+      <p>
+        Step 1: Identify the number
+        of decimal places in the divisor.
+      </p>
+
+      <p>
+        Step 2: Multiply both numbers
+        by the appropriate power of ten
+        to make the divisor a whole number.
+      </p>
+
+      <p>
+        Step 3: Perform the division.
+      </p>
+
+      <p>
+        Step 4: Check the answer
+        using multiplication.
+      </p>
+
+      <p>
+        For example:
+      </p>
+
+      <p>
+        <m>
+          4.8\div0.6
+          =48\div6
+          =8
+        </m>
+      </p>
+    </remark>
+
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Evaluate <m>12.6\div0.3</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the decimal places.
+        </p>
+
+        <p>
+          The divisor 0.3 has one decimal place.
+        </p>
+
+        <p>
+          Step 2: Multiply both numbers by 10.
+        </p>
+
+        <p>
+          <m>
+            12.6\div0.3
+            =126\div3
+          </m>
+        </p>
+
+        <p>
+          Step 3: Divide.
+        </p>
+
+        <p>
+          <m>126\div3=42</m>
+        </p>
+
+        <p>
+          Step 4: Check.
+        </p>
+
+        <p>
+          <m>42\times0.3=12.6</m>
+        </p>
+
+        <p>
+          Therefore, the answer is <m>42</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 4</title>
+
+      <statement>
+        <p>
+          Evaluate <m>5.625\div0.15</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: The divisor has two decimal places.
+        </p>
+
+        <p>
+          Step 2: Multiply both numbers by 100.
+        </p>
+
+        <p>
+          <m>
+            5.625\div0.15
+            =562.5\div15
+          </m>
+        </p>
+
+        <p>
+          Step 3: Divide.
+        </p>
+
+        <p>
+          <m>
+            562.5\div15=37.5
+          </m>
+        </p>
+
+        <p>
+          Step 4: Check the answer.
+        </p>
+
+        <p>
+          <m>
+            37.5\times0.15=5.625
+          </m>
+        </p>
+
+        <p>
+          Therefore, the answer is <m>37.5</m>.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-division-decimals">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Evaluate <m>8.64\div0.24</m>.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          Multiply both numbers by 100.
+        </p>
+
+        <p>
+          <m>
+            8.64\div0.24
+            =864\div24
+          </m>
+        </p>
+
+        <p>
+          <m>864\div24=36</m>
+        </p>
+
+        <p>
+          Therefore, the answer is <m>36</m>.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- REAL-LIFE APPLICATION -->
+
+  <subsection xml:id="division-decimals-real-life">
+
+    <title>Real-Life Application: Sharing and Measurement</title>
+
+    <activity xml:id="activity-division-juice">
+
+      <title>Activity: Sharing Juice Equally</title>
+
+      <introduction>
+
+        <p>
+          A school prepares 18.75 litres of juice
+          for a class activity.
+        </p>
+
+        <p>
+          The juice is poured equally
+          into 15 containers.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the quantity of juice
+            in each container.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              18.75\div15=1.25
+            </m>
+          </p>
+
+          <p>
+            Each container holds 1.25 litres.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            If each learner receives 0.25 litres,
+            how many learners can be served
+            from one container?
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              1.25\div0.25
+              =125\div25
+              =5
+            </m>
+          </p>
+
+          <p>
+            One container serves 5 learners.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Determine the total number
+            of learners who can receive
+            0.25 litres each.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              18.75\div0.25=75
+            </m>
+          </p>
+
+          <p>
+            The juice can serve 75 learners.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-division-decimals">
+
+    <title>Interactive Practice: Division of Decimals</title>
+
+    <p>
+      Attempt each question independently.
+      Enter your answer and select Check.
+    </p>
+
+    <p>
+      If your answer is incorrect,
+      study the worked solution before
+      attempting another question.
+    </p>
+
+
+    <!-- QUESTION 1 -->
+
+    <exercise xml:id="division-decimals-interactive-1">
+
+      <title>Question 1: Division by a Whole Number</title>
+
+      <statement>
+
+        <p>
+          Evaluate <m>16.8\div4</m>.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="4.2"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The answer is 4.2.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Express the dividend
+                in tenths.
+              </p>
+
+              <p>
+                <m>16.8=\frac{168}{10}</m>
+              </p>
+
+              <p>
+                Step 2: Divide by 4.
+              </p>
+
+              <p>
+                <m>
+                  \frac{168}{10}\div4
+                  =\frac{42}{10}
+                  =4.2
+                </m>
+              </p>
+
+              <p>
+                The correct answer is 4.2.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 2 -->
+
+    <exercise xml:id="division-decimals-interactive-2">
+
+      <title>Question 2: Division by a Decimal</title>
+
+      <statement>
+
+        <p>
+          Evaluate <m>7.2\div0.6</m>.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="12"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! The answer is 12.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Multiply both numbers by 10.
+              </p>
+
+              <p>
+                <m>
+                  7.2\div0.6=72\div6
+                </m>
+              </p>
+
+              <p>
+                Step 2: Divide.
+              </p>
+
+              <p>
+                <m>72\div6=12</m>
+              </p>
+
+              <p>
+                The correct answer is 12.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 3 -->
+
+    <exercise xml:id="division-decimals-interactive-3">
+
+      <title>Question 3: Challenging Division</title>
+
+      <statement>
+
+        <p>
+          Evaluate <m>9.45\div0.15</m>.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="63"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The answer is 63.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Multiply both numbers by 100.
+              </p>
+
+              <p>
+                <m>
+                  9.45\div0.15
+                  =945\div15
+                </m>
+              </p>
+
+              <p>
+                Step 2: Divide.
+              </p>
+
+              <p>
+                <m>945\div15=63</m>
+              </p>
+
+              <p>
+                Step 3: Check.
+              </p>
+
+              <p>
+                <m>63\times0.15=9.45</m>
+              </p>
+
+              <p>
+                The correct answer is 63.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 4 -->
+
+    <exercise xml:id="division-decimals-interactive-4">
+
+      <title>Question 4: Real-Life Application</title>
+
+      <statement>
+
+        <p>
+          A school has 18.75 litres of juice.
+          Each learner receives 0.25 litres.
+        </p>
+
+        <p>
+          Calculate the number of learners
+          who can receive juice.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="75"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The juice can serve
+                75 learners.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Divide the total quantity
+                by the amount each learner receives.
+              </p>
+
+              <p>
+                <m>18.75\div0.25</m>
+              </p>
+
+              <p>
+                Step 2: Multiply both numbers by 100.
+              </p>
+
+              <p>
+                <m>
+                  18.75\div0.25
+                  =1875\div25
+                </m>
+              </p>
+
+              <p>
+                Step 3: Divide.
+              </p>
+
+              <p>
+                <m>1875\div25=75</m>
+              </p>
+
+              <p>
+                Therefore, 75 learners
+                can receive juice.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>

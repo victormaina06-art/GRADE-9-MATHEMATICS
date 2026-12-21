@@ -1,0 +1,1143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-squares-decimals">
+
+  <title>Squares of Decimals</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Explain the meaning of squaring a decimal number.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Calculate squares of decimal numbers
+          less than and greater than 1.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Determine the correct position
+          of the decimal point when squaring.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Find squares of decimals
+          by converting them into fractions.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply squares of decimals
+          in solving real-life problems.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="squares-decimals-introduction">
+
+    <title>Understanding Squares of Decimals</title>
+
+    <p>
+      In the previous sections, we learnt
+      how to calculate squares of whole numbers
+      and fractions.
+    </p>
+
+    <p>
+      We can also calculate squares
+      of decimal numbers.
+    </p>
+
+    <p>
+      Squaring a decimal means multiplying
+      the decimal number by itself.
+    </p>
+
+    <p>
+      For example:
+    </p>
+
+    <p>
+      <m>0.5^2=0.5\times0.5</m>
+    </p>
+
+    <p>
+      <m>0.5^2=0.25</m>
+    </p>
+
+    <definition>
+      <title>Square of a Decimal</title>
+
+      <p>
+        The square of a decimal number
+        is the product obtained when
+        the decimal is multiplied by itself.
+      </p>
+
+      <p>
+        In general:
+      </p>
+
+      <p>
+        <m>a^2=a\times a</m>
+      </p>
+    </definition>
+
+    <remark>
+      <title>Important Observation</title>
+
+      <p>
+        When a positive decimal less than 1
+        is squared, the result is smaller
+        than the original number.
+      </p>
+
+      <p>
+        For example:
+      </p>
+
+      <p>
+        <m>0.6^2=0.36</m>
+      </p>
+
+      <p>
+        However, when a decimal greater
+        than 1 is squared, the result
+        is greater than the original number.
+      </p>
+
+      <p>
+        For example:
+      </p>
+
+      <p>
+        <m>1.5^2=2.25</m>
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- DECIMALS LESS THAN ONE -->
+
+  <subsection xml:id="squares-decimals-less-than-one">
+
+    <title>Squares of Decimals Less Than 1</title>
+
+    <p>
+      To square a decimal number less than 1,
+      multiply the number by itself.
+    </p>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Calculate the square of 0.4.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Write the decimal
+          as a multiplication.
+        </p>
+
+        <p>
+          <m>0.4^2=0.4\times0.4</m>
+        </p>
+
+        <p>
+          Step 2: Multiply.
+        </p>
+
+        <p>
+          <m>4\times4=16</m>
+        </p>
+
+        <p>
+          Step 3: Place the decimal point.
+        </p>
+
+        <p>
+          Each factor has one decimal place.
+          The product therefore has
+          two decimal places.
+        </p>
+
+        <p>
+          <m>0.4^2=0.16</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Evaluate <m>0.07^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>0.07^2=0.07\times0.07</m>
+        </p>
+
+        <p>
+          Ignoring the decimal points:
+        </p>
+
+        <p>
+          <m>7\times7=49</m>
+        </p>
+
+        <p>
+          Each factor has two decimal places.
+          Therefore, the product has
+          four decimal places.
+        </p>
+
+        <p>
+          <m>0.07^2=0.0049</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="squares-decimals-checkpoint-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+
+        <p>
+          Calculate:
+        </p>
+
+        <ol marker="(a)">
+          <li>
+            <p><m>0.3^2</m></p>
+          </li>
+
+          <li>
+            <p><m>0.8^2</m></p>
+          </li>
+
+          <li>
+            <p><m>0.05^2</m></p>
+          </li>
+
+          <li>
+            <p><m>0.12^2</m></p>
+          </li>
+        </ol>
+
+      </statement>
+
+      <answer>
+
+        <p>(a) <m>0.09</m></p>
+
+        <p>(b) <m>0.64</m></p>
+
+        <p>(c) <m>0.0025</m></p>
+
+        <p>(d) <m>0.0144</m></p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- DECIMALS GREATER THAN ONE -->
+
+  <subsection xml:id="squares-decimals-greater-than-one">
+
+    <title>Squares of Decimals Greater Than 1</title>
+
+    <p>
+      The same multiplication method
+      is used when squaring decimal
+      numbers greater than 1.
+    </p>
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Calculate <m>2.4^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>2.4^2=2.4\times2.4</m>
+        </p>
+
+        <p>
+          Ignoring the decimal points:
+        </p>
+
+        <p>
+          <m>24\times24=576</m>
+        </p>
+
+        <p>
+          The product must have
+          two decimal places.
+        </p>
+
+        <p>
+          <m>2.4^2=5.76</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 4</title>
+
+      <statement>
+        <p>
+          Evaluate <m>1.25^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>1.25^2=1.25\times1.25</m>
+        </p>
+
+        <p>
+          Ignoring decimal points:
+        </p>
+
+        <p>
+          <m>125\times125=15625</m>
+        </p>
+
+        <p>
+          Each factor has two decimal places.
+          The product therefore has
+          four decimal places.
+        </p>
+
+        <p>
+          <m>1.25^2=1.5625</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="squares-decimals-checkpoint-2">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+
+        <p>
+          Find the squares of:
+        </p>
+
+        <ol marker="(a)">
+          <li>
+            <p><m>1.2</m></p>
+          </li>
+
+          <li>
+            <p><m>3.5</m></p>
+          </li>
+
+          <li>
+            <p><m>2.25</m></p>
+          </li>
+        </ol>
+
+      </statement>
+
+      <answer>
+
+        <p>(a) <m>1.44</m></p>
+
+        <p>(b) <m>12.25</m></p>
+
+        <p>(c) <m>5.0625</m></p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- DECIMAL PLACES -->
+
+  <subsection xml:id="decimal-places-when-squaring">
+
+    <title>Determining Decimal Places When Squaring</title>
+
+    <p>
+      When multiplying decimal numbers,
+      the number of decimal places
+      in the product is the sum
+      of the decimal places in the factors.
+    </p>
+
+    <p>
+      Therefore, when squaring a decimal
+      with two decimal places,
+      the product initially has
+      four decimal places.
+    </p>
+
+    <example>
+      <title>Worked Example 5</title>
+
+      <statement>
+        <p>
+          Calculate <m>0.35^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>0.35^2=0.35\times0.35</m>
+        </p>
+
+        <p>
+          <m>35\times35=1225</m>
+        </p>
+
+        <p>
+          Since each factor has two
+          decimal places, the product
+          has four decimal places.
+        </p>
+
+        <p>
+          <m>0.35^2=0.1225</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <remark>
+      <title>Remember</title>
+
+      <p>
+        The decimal point must be positioned
+        correctly when squaring decimals.
+      </p>
+
+      <p>
+        Trailing zeros may be removed
+        without changing the value.
+      </p>
+
+      <p>
+        For example:
+      </p>
+
+      <p>
+        <m>1.20^2=1.4400=1.44</m>
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- CONVERTING DECIMALS TO FRACTIONS -->
+
+  <subsection xml:id="squares-decimals-as-fractions">
+
+    <title>Squaring Decimals Using Fractions</title>
+
+    <p>
+      A decimal can first be converted
+      into a fraction before squaring.
+    </p>
+
+    <p>
+      This method is particularly useful
+      for decimals that can easily
+      be expressed as simple fractions.
+    </p>
+
+    <example>
+      <title>Worked Example 6</title>
+
+      <statement>
+        <p>
+          Evaluate <m>0.75^2</m>
+          by converting the decimal
+          into a fraction.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Convert the decimal
+          into a fraction.
+        </p>
+
+        <p>
+          <m>0.75=\frac{3}{4}</m>
+        </p>
+
+        <p>
+          Step 2: Square the fraction.
+        </p>
+
+        <p>
+          <m>
+            \left(\frac{3}{4}\right)^2
+            =
+            \frac{9}{16}
+          </m>
+        </p>
+
+        <p>
+          Step 3: Convert the answer
+          into a decimal.
+        </p>
+
+        <p>
+          <m>
+            \frac{9}{16}=0.5625
+          </m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>0.75^2=0.5625</m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 7</title>
+
+      <statement>
+        <p>
+          Calculate <m>1.5^2</m>
+          using fractions.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>1.5=\frac{3}{2}</m>
+        </p>
+
+        <p>
+          <m>
+            \left(\frac{3}{2}\right)^2
+            =
+            \frac{9}{4}
+          </m>
+        </p>
+
+        <p>
+          <m>\frac{9}{4}=2.25</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>1.5^2=2.25</m>
+        </p>
+
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <!-- PRACTICAL APPLICATIONS -->
+
+  <subsection xml:id="applications-squares-decimals">
+
+    <title>Applications of Squares of Decimals</title>
+
+    <p>
+      Squares of decimals are useful
+      when calculating areas of square
+      surfaces with decimal measurements.
+    </p>
+
+    <example>
+      <title>Worked Example 8: School Garden</title>
+
+      <statement>
+
+        <p>
+          A square vegetable garden
+          has sides measuring 4.5 metres.
+        </p>
+
+        <p>
+          Calculate the area of the garden.
+        </p>
+
+      </statement>
+
+      <solution>
+
+        <p>
+          Area of a square:
+        </p>
+
+        <p>
+          <m>A=s^2</m>
+        </p>
+
+        <p>
+          <m>A=4.5^2</m>
+        </p>
+
+        <p>
+          <m>A=4.5\times4.5</m>
+        </p>
+
+        <p>
+          <m>A=20.25</m>
+        </p>
+
+        <p>
+          Therefore, the area of the garden
+          is 20.25 square metres.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <activity xml:id="activity-squares-decimals">
+
+      <title>Practical Activity: Designing Square Tiles</title>
+
+      <introduction>
+
+        <p>
+          A school plans to use square tiles
+          to cover part of a classroom floor.
+        </p>
+
+        <p>
+          Each tile measures 0.4 metres
+          on each side.
+        </p>
+
+        <p>
+          Work in groups to solve
+          the following problems.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the area of one tile.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>0.4^2=0.16</m>
+          </p>
+
+          <p>
+            The area is 0.16 square metres.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the total area
+            covered by 25 tiles.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>25\times0.16=4</m>
+          </p>
+
+          <p>
+            The total area is
+            4 square metres.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            If each tile costs KSh 85,
+            calculate the total cost
+            of 25 tiles.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>25\times85=2125</m>
+          </p>
+
+          <p>
+            The total cost is KSh 2125.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-squares-decimals">
+
+    <title>Interactive Practice</title>
+
+    <p>
+      Attempt each question independently.
+      Enter your answer and check your work.
+    </p>
+
+
+    <exercise xml:id="squares-decimals-interactive-1">
+
+      <title>Question 1</title>
+
+      <statement>
+
+        <p>
+          Calculate <m>0.6^2</m>.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="0.36"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct!
+                <m>0.6^2=0.36</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Multiply 0.6 by itself.
+              </p>
+
+              <p>
+                <m>0.6\times0.6=0.36</m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="squares-decimals-interactive-2">
+
+      <title>Question 2</title>
+
+      <statement>
+
+        <p>
+          Evaluate <m>1.4^2</m>.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="1.96"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent!
+                <m>1.4^2=1.96</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                <m>14\times14=196</m>
+              </p>
+
+              <p>
+                Therefore:
+                <m>1.4^2=1.96</m>.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="squares-decimals-interactive-3">
+
+      <title>Question 3</title>
+
+      <statement>
+
+        <p>
+          Calculate <m>0.25^2</m>.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="0.0625"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done!
+                <m>0.25^2=0.0625</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                <m>25\times25=625</m>
+              </p>
+
+              <p>
+                The product has four
+                decimal places.
+              </p>
+
+              <p>
+                <m>0.25^2=0.0625</m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="squares-decimals-interactive-4">
+
+      <title>Question 4: Application</title>
+
+      <statement>
+
+        <p>
+          A square piece of cardboard
+          has sides measuring 2.5 metres.
+        </p>
+
+        <p>
+          Calculate its area in square metres.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="8"
+                  answer="6.25"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent!
+                The area is 6.25 square metres.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Area of a square:
+              </p>
+
+              <p>
+                <m>A=s^2</m>
+              </p>
+
+              <p>
+                <m>A=2.5^2=6.25</m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- CHALLENGE QUESTIONS -->
+
+  <subsection xml:id="squares-decimals-challenge">
+
+    <title>Challenge Questions</title>
+
+    <exercise xml:id="squares-decimals-challenge-1">
+
+      <statement>
+
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>2.5^2-1.5^2</m>
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          <m>2.5^2=6.25</m>
+        </p>
+
+        <p>
+          <m>1.5^2=2.25</m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>6.25-2.25=4</m>
+        </p>
+
+      </answer>
+    </exercise>
+
+
+    <exercise xml:id="squares-decimals-challenge-2">
+
+      <statement>
+
+        <p>
+          A square garden has sides
+          measuring 6.5 metres.
+        </p>
+
+        <p>
+          Another square garden has sides
+          measuring 4.5 metres.
+        </p>
+
+        <p>
+          Calculate the difference
+          between their areas.
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          Area of the first garden:
+        </p>
+
+        <p>
+          <m>6.5^2=42.25</m>
+        </p>
+
+        <p>
+          Area of the second garden:
+        </p>
+
+        <p>
+          <m>4.5^2=20.25</m>
+        </p>
+
+        <p>
+          Difference:
+        </p>
+
+        <p>
+          <m>42.25-20.25=22</m>
+        </p>
+
+        <p>
+          The difference is
+          22 square metres.
+        </p>
+
+      </answer>
+    </exercise>
+
+
+    <exercise xml:id="squares-decimals-challenge-3">
+
+      <statement>
+
+        <p>
+          A learner claims that squaring
+          a number always makes it larger.
+        </p>
+
+        <p>
+          Is the learner correct?
+          Explain your answer using examples.
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          The learner is not correct.
+        </p>
+
+        <p>
+          For example:
+        </p>
+
+        <p>
+          <m>0.5^2=0.25</m>
+        </p>
+
+        <p>
+          The result is smaller
+          than the original number.
+        </p>
+
+        <p>
+          However:
+        </p>
+
+        <p>
+          <m>2.5^2=6.25</m>
+        </p>
+
+        <p>
+          This result is larger
+          than the original number.
+        </p>
+
+        <p>
+          Squaring a positive number
+          between 0 and 1 makes it smaller,
+          while squaring a number greater
+          than 1 makes it larger.
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+</section>

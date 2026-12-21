@@ -1,0 +1,1121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-squares-fractions">
+
+  <title>Squares of Fractions</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Explain the meaning of squaring a fraction.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Calculate squares of proper and improper fractions.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Find squares of mixed numbers.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Simplify fractions obtained after squaring.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply squares of fractions
+          in solving real-life problems.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="squares-fractions-introduction">
+
+    <title>Understanding Squares of Fractions</title>
+
+    <p>
+      In the previous section, we learnt that
+      squaring a whole number means multiplying
+      the number by itself.
+    </p>
+
+    <p>
+      The same principle applies to fractions.
+    </p>
+
+    <p>
+      For example:
+    </p>
+
+    <p>
+      <m>
+        \left(\frac{2}{3}\right)^2
+        =
+        \frac{2}{3}\times\frac{2}{3}
+      </m>
+    </p>
+
+    <p>
+      <m>
+        =\frac{2\times2}{3\times3}
+      </m>
+    </p>
+
+    <p>
+      <m>
+        =\frac{4}{9}
+      </m>
+    </p>
+
+    <definition>
+      <title>Square of a Fraction</title>
+
+      <p>
+        To square a fraction, multiply
+        its numerator by itself and
+        its denominator by itself.
+      </p>
+
+      <p>
+        In general:
+      </p>
+
+      <p>
+        <m>
+          \left(\frac{a}{b}\right)^2
+          =
+          \frac{a^2}{b^2}
+        </m>
+      </p>
+
+      <p>
+        Here, <m>b\ne0</m>.
+      </p>
+
+    </definition>
+
+    <remark>
+      <title>Important Note</title>
+
+      <p>
+        When squaring a fraction,
+        both the numerator and denominator
+        must be squared.
+      </p>
+
+      <p>
+        For example:
+      </p>
+
+      <p>
+        <m>
+          \left(\frac{3}{5}\right)^2
+          =
+          \frac{9}{25}
+        </m>
+      </p>
+
+      <p>
+        It is incorrect to write
+        <m>\frac{6}{10}</m>
+        as the square of
+        <m>\frac{3}{5}</m>.
+      </p>
+
+    </remark>
+
+  </subsection>
+
+
+  <!-- PROPER FRACTIONS -->
+
+  <subsection xml:id="squares-proper-fractions">
+
+    <title>Squares of Proper Fractions</title>
+
+    <p>
+      A proper fraction has a numerator
+      smaller than its denominator.
+    </p>
+
+    <p>
+      To square a proper fraction,
+      multiply the numerator by itself
+      and the denominator by itself.
+    </p>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>
+            \left(\frac{3}{4}\right)^2
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Multiply the fraction by itself.
+        </p>
+
+        <p>
+          <m>
+            \frac{3}{4}\times\frac{3}{4}
+          </m>
+        </p>
+
+        <p>
+          Step 2: Multiply the numerators
+          and denominators.
+        </p>
+
+        <p>
+          <m>
+            \frac{3\times3}{4\times4}
+          </m>
+        </p>
+
+        <p>
+          Step 3: Simplify.
+        </p>
+
+        <p>
+          <m>
+            \frac{9}{16}
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Find the square of
+          <m>\frac{5}{8}</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>
+            \left(\frac{5}{8}\right)^2
+            =
+            \frac{5^2}{8^2}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{25}{64}
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="squares-fractions-checkpoint-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+
+        <p>
+          Calculate:
+        </p>
+
+        <ol marker="(a)">
+          <li>
+            <p>
+              <m>
+                \left(\frac{2}{5}\right)^2
+              </m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>
+                \left(\frac{4}{7}\right)^2
+              </m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>
+                \left(\frac{3}{10}\right)^2
+              </m>
+            </p>
+          </li>
+        </ol>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          (a)
+          <m>\frac{4}{25}</m>
+        </p>
+
+        <p>
+          (b)
+          <m>\frac{16}{49}</m>
+        </p>
+
+        <p>
+          (c)
+          <m>\frac{9}{100}</m>
+        </p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- IMPROPER FRACTIONS -->
+
+  <subsection xml:id="squares-improper-fractions">
+
+    <title>Squares of Improper Fractions</title>
+
+    <p>
+      An improper fraction has a numerator
+      greater than or equal to its denominator.
+    </p>
+
+    <p>
+      The method of squaring improper fractions
+      is the same as that used for proper fractions.
+    </p>
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>
+            \left(\frac{7}{4}\right)^2
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>
+            \left(\frac{7}{4}\right)^2
+            =
+            \frac{7\times7}{4\times4}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{49}{16}
+          </m>
+        </p>
+
+        <p>
+          Expressing the answer
+          as a mixed number:
+        </p>
+
+        <p>
+          <m>
+            \frac{49}{16}
+            =
+            3\frac{1}{16}
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 4</title>
+
+      <statement>
+        <p>
+          Find the square of
+          <m>\frac{11}{6}</m>.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>
+            \left(\frac{11}{6}\right)^2
+            =
+            \frac{121}{36}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =3\frac{13}{36}
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <!-- MIXED NUMBERS -->
+
+  <subsection xml:id="squares-mixed-numbers">
+
+    <title>Squares of Mixed Numbers</title>
+
+    <p>
+      A mixed number contains a whole number
+      and a proper fraction.
+    </p>
+
+    <p>
+      Before squaring a mixed number,
+      convert it into an improper fraction.
+    </p>
+
+    <example>
+      <title>Worked Example 5</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>
+            \left(1\frac{2}{3}\right)^2
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Convert the mixed number
+          into an improper fraction.
+        </p>
+
+        <p>
+          <m>
+            1\frac{2}{3}=\frac{5}{3}
+          </m>
+        </p>
+
+        <p>
+          Step 2: Square the improper fraction.
+        </p>
+
+        <p>
+          <m>
+            \left(\frac{5}{3}\right)^2
+            =
+            \frac{25}{9}
+          </m>
+        </p>
+
+        <p>
+          Step 3: Express as a mixed number.
+        </p>
+
+        <p>
+          <m>
+            \frac{25}{9}
+            =
+            2\frac{7}{9}
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 6</title>
+
+      <statement>
+        <p>
+          Calculate:
+          <m>
+            \left(2\frac{1}{4}\right)^2
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          <m>
+            2\frac{1}{4}=\frac{9}{4}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            \left(\frac{9}{4}\right)^2
+            =
+            \frac{81}{16}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =5\frac{1}{16}
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="squares-fractions-checkpoint-2">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+
+        <p>
+          Evaluate:
+        </p>
+
+        <ol marker="(a)">
+          <li>
+            <p>
+              <m>
+                \left(1\frac{1}{2}\right)^2
+              </m>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <m>
+                \left(2\frac{2}{3}\right)^2
+              </m>
+            </p>
+          </li>
+        </ol>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          (a)
+          <m>
+            \frac{9}{4}=2\frac{1}{4}
+          </m>
+        </p>
+
+        <p>
+          (b)
+          <m>
+            \frac{64}{9}=7\frac{1}{9}
+          </m>
+        </p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- SIMPLIFICATION -->
+
+  <subsection xml:id="simplifying-squares-fractions">
+
+    <title>Simplifying Squares of Fractions</title>
+
+    <p>
+      Sometimes, the fraction obtained
+      after squaring can be simplified.
+    </p>
+
+    <p>
+      It is often easier to simplify
+      the original fraction before squaring.
+    </p>
+
+    <example>
+      <title>Worked Example 7</title>
+
+      <statement>
+        <p>
+          Evaluate:
+          <m>
+            \left(\frac{6}{10}\right)^2
+          </m>
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Simplify the fraction.
+        </p>
+
+        <p>
+          <m>
+            \frac{6}{10}=\frac{3}{5}
+          </m>
+        </p>
+
+        <p>
+          Step 2: Square the simplified fraction.
+        </p>
+
+        <p>
+          <m>
+            \left(\frac{3}{5}\right)^2
+            =
+            \frac{9}{25}
+          </m>
+        </p>
+
+      </solution>
+    </example>
+
+    <remark>
+      <title>Remember</title>
+
+      <p>
+        Simplifying a fraction before squaring
+        often makes calculations easier.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- APPLICATIONS -->
+
+  <subsection xml:id="applications-squares-fractions">
+
+    <title>Applications of Squares of Fractions</title>
+
+    <p>
+      Squares of fractions are useful
+      in calculations involving areas,
+      measurements and scale factors.
+    </p>
+
+    <example>
+      <title>Worked Example 8: Area of a Square</title>
+
+      <statement>
+
+        <p>
+          A square piece of cardboard
+          has sides measuring
+          <m>\frac{3}{4}</m> metre.
+        </p>
+
+        <p>
+          Calculate its area.
+        </p>
+
+      </statement>
+
+      <solution>
+
+        <p>
+          Area of a square:
+        </p>
+
+        <p>
+          <m>A=s^2</m>
+        </p>
+
+        <p>
+          <m>
+            A=\left(\frac{3}{4}\right)^2
+          </m>
+        </p>
+
+        <p>
+          <m>
+            A=\frac{9}{16}
+          </m>
+        </p>
+
+        <p>
+          Therefore, the area is
+          <m>\frac{9}{16}</m>
+          square metre.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <activity xml:id="activity-squares-fractions">
+
+      <title>Practical Activity: Designing a Square Tile</title>
+
+      <introduction>
+
+        <p>
+          Work in groups to investigate
+          the areas of square tiles
+          with fractional side lengths.
+        </p>
+
+        <p>
+          A square tile has sides measuring
+          <m>\frac{2}{5}</m> metre.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the area of the tile.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              A=\left(\frac{2}{5}\right)^2
+              =\frac{4}{25}
+            </m>
+          </p>
+
+          <p>
+            The area is
+            <m>\frac{4}{25}</m>
+            square metre.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            If the side length is doubled,
+            calculate the new area.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            New side length:
+          </p>
+
+          <p>
+            <m>
+              2\times\frac{2}{5}
+              =\frac{4}{5}
+            </m>
+          </p>
+
+          <p>
+            New area:
+          </p>
+
+          <p>
+            <m>
+              \left(\frac{4}{5}\right)^2
+              =\frac{16}{25}
+            </m>
+          </p>
+
+          <p>
+            The new area is
+            <m>\frac{16}{25}</m>
+            square metre.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Compare the original area
+            with the new area.
+            What do you notice?
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              \frac{16}{25}
+              \div
+              \frac{4}{25}
+              =4
+            </m>
+          </p>
+
+          <p>
+            Doubling the side length
+            makes the area four times
+            as large.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE EXERCISES -->
+
+  <subsection xml:id="interactive-squares-fractions">
+
+    <title>Interactive Practice</title>
+
+    <p>
+      Attempt the following questions.
+      Enter each answer as a fraction
+      in its simplest form.
+    </p>
+
+    <p>
+      Use a forward slash to separate
+      the numerator and denominator,
+      for example, 3/4.
+    </p>
+
+
+    <exercise xml:id="squares-fractions-interactive-1">
+
+      <title>Question 1: Proper Fraction</title>
+
+      <statement>
+
+        <p>
+          Evaluate:
+          <m>
+            \left(\frac{2}{3}\right)^2
+          </m>
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="string"
+                  width="8"
+                  answer="4/9"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <strcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct!
+                <m>
+                  \left(\frac{2}{3}\right)^2
+                  =\frac{4}{9}
+                </m>
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Square both the numerator
+                and denominator.
+              </p>
+
+              <p>
+                <m>
+                  \frac{2^2}{3^2}
+                  =\frac{4}{9}
+                </m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="squares-fractions-interactive-2">
+
+      <title>Question 2: Improper Fraction</title>
+
+      <statement>
+
+        <p>
+          Evaluate:
+          <m>
+            \left(\frac{5}{4}\right)^2
+          </m>
+        </p>
+
+        <p>
+          Give your answer as an improper fraction.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="string"
+                  width="8"
+                  answer="25/16"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <strcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent!
+                <m>
+                  \left(\frac{5}{4}\right)^2
+                  =\frac{25}{16}
+                </m>
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Multiply the fraction by itself.
+              </p>
+
+              <p>
+                <m>
+                  \frac{5}{4}\times\frac{5}{4}
+                  =\frac{25}{16}
+                </m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="squares-fractions-interactive-3">
+
+      <title>Question 3: Mixed Number</title>
+
+      <statement>
+
+        <p>
+          Evaluate:
+          <m>
+            \left(1\frac{1}{2}\right)^2
+          </m>
+        </p>
+
+        <p>
+          Give your answer as an improper fraction.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="string"
+                  width="8"
+                  answer="9/4"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <strcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done!
+                <m>
+                  \left(\frac{3}{2}\right)^2
+                  =\frac{9}{4}
+                </m>
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Convert the mixed number
+                into an improper fraction first.
+              </p>
+
+              <p>
+                <m>
+                  1\frac{1}{2}=\frac{3}{2}
+                </m>
+              </p>
+
+              <p>
+                <m>
+                  \left(\frac{3}{2}\right)^2
+                  =\frac{9}{4}
+                </m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- CHALLENGE QUESTIONS -->
+
+  <subsection xml:id="squares-fractions-challenge">
+
+    <title>Challenge Questions</title>
+
+    <exercise xml:id="squares-fractions-challenge-1">
+
+      <statement>
+        <p>
+          Evaluate:
+        </p>
+
+        <p>
+          <m>
+            \left(\frac{3}{4}\right)^2
+            +
+            \left(\frac{2}{3}\right)^2
+          </m>
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          <m>
+            \frac{9}{16}+\frac{4}{9}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{81}{144}+\frac{64}{144}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{145}{144}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =1\frac{1}{144}
+          </m>
+        </p>
+
+      </answer>
+    </exercise>
+
+
+    <exercise xml:id="squares-fractions-challenge-2">
+
+      <statement>
+        <p>
+          Find the difference between
+          the squares of
+          <m>\frac{5}{6}</m>
+          and
+          <m>\frac{1}{3}</m>.
+        </p>
+      </statement>
+
+      <answer>
+
+        <p>
+          <m>
+            \left(\frac{5}{6}\right)^2
+            -
+            \left(\frac{1}{3}\right)^2
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{25}{36}-\frac{1}{9}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{25}{36}-\frac{4}{36}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            =\frac{21}{36}
+            =\frac{7}{12}
+          </m>
+        </p>
+
+      </answer>
+    </exercise>
+
+  </subsection>
+
+</section>

@@ -1,0 +1,973 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-multiplication-division-fractions">
+
+  <title>Multiplication and Division of Fractions</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>Multiply proper and improper fractions.</p>
+      </li>
+
+      <li>
+        <p>Multiply mixed numbers.</p>
+      </li>
+
+      <li>
+        <p>Divide fractions using reciprocals.</p>
+      </li>
+
+      <li>
+        <p>Divide mixed numbers.</p>
+      </li>
+
+      <li>
+        <p>Apply multiplication and division of fractions
+        to solve real-life problems.</p>
+      </li>
+    </ul>
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="introduction-multiplication-division">
+
+    <title>Introduction</title>
+
+    <p>
+      Fractions are used in everyday activities such as
+      cooking, farming, measuring quantities and sharing
+      resources.
+    </p>
+
+    <p>
+      Suppose a farmer owns <m>\frac{3}{4}</m> hectare
+      of land and plants vegetables on
+      <m>\frac{2}{3}</m> of the land.
+    </p>
+
+    <p>
+      How can we calculate the area planted with vegetables?
+    </p>
+
+    <p>
+      We use multiplication of fractions.
+    </p>
+
+    <p>
+      <m>
+        \frac{2}{3}\times\frac{3}{4}
+        =\frac{6}{12}
+        =\frac{1}{2}
+      </m>
+    </p>
+
+    <p>
+      Therefore, the planted area is
+      <m>\frac{1}{2}</m> hectare.
+    </p>
+
+  </subsection>
+
+
+  <!-- MULTIPLICATION OF PROPER FRACTIONS -->
+
+  <subsection xml:id="multiplication-proper-fractions">
+
+    <title>Multiplication of Proper Fractions</title>
+
+    <p>
+      A proper fraction has a numerator smaller
+      than its denominator.
+    </p>
+
+    <remark>
+      <title>Key Point: Multiplying Fractions</title>
+
+      <p>
+        To multiply fractions:
+      </p>
+
+      <p>
+        Step 1: Multiply the numerators.
+      </p>
+
+      <p>
+        Step 2: Multiply the denominators.
+      </p>
+
+      <p>
+        Step 3: Simplify the answer where possible.
+      </p>
+
+      <p>
+        <m>
+          \frac{a}{b}\times\frac{c}{d}
+          =\frac{ac}{bd}
+        </m>
+      </p>
+
+      <p>
+        The denominators must be non-zero.
+      </p>
+    </remark>
+
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{2}{3}\times\frac{3}{5}</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Multiply the numerators and denominators.
+        </p>
+
+        <p>
+          <m>
+            \frac{2}{3}\times\frac{3}{5}
+            =\frac{2\times3}{3\times5}
+            =\frac{6}{15}
+          </m>
+        </p>
+
+        <p>
+          Simplify by dividing by 3.
+        </p>
+
+        <p>
+          <m>
+            \frac{6}{15}=\frac{2}{5}
+          </m>
+        </p>
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-proper-multiplication">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{3}{4}\times\frac{2}{5}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            \frac{3}{4}\times\frac{2}{5}
+            =\frac{6}{20}
+            =\frac{3}{10}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- MULTIPLICATION OF IMPROPER FRACTIONS -->
+
+  <subsection xml:id="multiplication-improper-fractions">
+
+    <title>Multiplication of Improper Fractions</title>
+
+    <p>
+      An improper fraction has a numerator greater
+      than or equal to its denominator.
+    </p>
+
+    <remark>
+      <title>Key Point</title>
+
+      <p>
+        Improper fractions are multiplied using
+        the same procedure as proper fractions.
+      </p>
+
+      <p>
+        Multiply the numerators, multiply the
+        denominators and simplify.
+      </p>
+    </remark>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{7}{4}\times\frac{6}{5}</m>.
+        </p>
+      </statement>
+            <solution>
+        <p>
+          Multiply the numerators and denominators.
+        </p>
+
+        <p>
+          <m>
+            \frac{7}{4}\times\frac{6}{5}
+            =\frac{42}{20}
+          </m>
+        </p>
+
+        <p>
+          Simplify the fraction.
+        </p>
+
+        <p>
+          <m>
+            \frac{42}{20}
+            =\frac{21}{10}
+            =2\frac{1}{10}
+          </m>
+        </p>
+      </solution>
+    </example>
+
+    <exercise xml:id="checkpoint-improper-multiplication">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{5}{3}\times\frac{9}{4}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            \frac{5}{3}\times\frac{9}{4}
+            =\frac{45}{12}
+            =\frac{15}{4}
+            =3\frac{3}{4}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- MULTIPLICATION OF MIXED NUMBERS -->
+
+  <subsection xml:id="multiplication-mixed-numbers">
+
+    <title>Multiplication of Mixed Numbers</title>
+
+    <p>
+      A mixed number consists of a whole number
+      and a proper fraction.
+    </p>
+
+    <remark>
+      <title>Key Point: Multiplying Mixed Numbers</title>
+
+      <p>
+        Step 1: Convert the mixed numbers into
+        improper fractions.
+      </p>
+
+      <p>
+        Step 2: Multiply the fractions.
+      </p>
+
+      <p>
+        Step 3: Simplify the answer.
+      </p>
+    </remark>
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>1\frac{1}{2}\times2\frac{1}{3}</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Convert the mixed numbers into improper fractions.
+        </p>
+
+        <p>
+          <m>
+            1\frac{1}{2}=\frac{3}{2}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            2\frac{1}{3}=\frac{7}{3}
+          </m>
+        </p>
+
+        <p>
+          Multiply.
+        </p>
+
+        <p>
+          <m>
+            \frac{3}{2}\times\frac{7}{3}
+            =\frac{21}{6}
+            =\frac{7}{2}
+          </m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            \frac{7}{2}=3\frac{1}{2}
+          </m>
+        </p>
+      </solution>
+    </example>
+
+    <exercise xml:id="checkpoint-mixed-multiplication">
+
+      <title>Checkpoint 3</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>1\frac{1}{4}\times2\frac{2}{5}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Convert the mixed numbers into improper fractions.
+        </p>
+
+        <p>
+          <m>
+            \frac{5}{4}\times\frac{12}{5}
+            =\frac{60}{20}
+            =3
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- DIVISION OF FRACTIONS -->
+
+  <subsection xml:id="division-of-fractions">
+
+    <title>Division of Fractions</title>
+
+    <p>
+      Dividing fractions involves finding how many
+      times one fraction is contained in another quantity.
+    </p>
+
+    <remark>
+      <title>Key Point: Dividing Fractions</title>
+
+      <p>
+        Step 1: Keep the first fraction unchanged.
+      </p>
+
+      <p>
+        Step 2: Change division into multiplication.
+      </p>
+
+      <p>
+        Step 3: Find the reciprocal of the second fraction.
+      </p>
+
+      <p>
+        Step 4: Multiply and simplify.
+      </p>
+
+      <p>
+        The general rule is:
+      </p>
+
+      <p>
+        <m>
+          \frac{a}{b}\div\frac{c}{d}
+          =\frac{a}{b}\times\frac{d}{c}
+        </m>
+      </p>
+
+      <p>
+        The divisor must not be zero.
+      </p>
+    </remark>
+
+    <example>
+      <title>Worked Example 4</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{3}{4}\div\frac{2}{5}</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Find the reciprocal of
+          <m>\frac{2}{5}</m>.
+        </p>
+
+        <p>
+          The reciprocal is
+          <m>\frac{5}{2}</m>.
+        </p>
+
+        <p>
+          Change division into multiplication.
+        </p>
+
+        <p>
+          <m>
+            \frac{3}{4}\div\frac{2}{5}
+            =\frac{3}{4}\times\frac{5}{2}
+            =\frac{15}{8}
+          </m>
+        </p>
+
+        <p>
+          Therefore:
+        </p>
+
+        <p>
+          <m>
+            \frac{15}{8}=1\frac{7}{8}
+          </m>
+        </p>
+      </solution>
+    </example>
+
+    <exercise xml:id="checkpoint-fraction-division">
+
+      <title>Checkpoint 4</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>\frac{5}{6}\div\frac{2}{3}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            \frac{5}{6}\div\frac{2}{3}
+            =\frac{5}{6}\times\frac{3}{2}
+            =\frac{15}{12}
+            =\frac{5}{4}
+            =1\frac{1}{4}
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- DIVISION OF MIXED NUMBERS -->
+
+  <subsection xml:id="division-mixed-numbers">
+
+    <title>Division Involving Mixed Numbers</title>
+
+    <remark>
+      <title>Key Point: Dividing Mixed Numbers</title>
+
+      <p>
+        First convert mixed numbers into improper fractions.
+      </p>
+
+      <p>
+        Then multiply the first fraction by the reciprocal
+        of the second fraction.
+      </p>
+    </remark>
+
+    <example>
+      <title>Worked Example 5</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>2\frac{1}{2}\div1\frac{1}{4}</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Convert to improper fractions.
+        </p>
+
+        <p>
+          <m>
+            2\frac{1}{2}=\frac{5}{2}
+          </m>
+        </p>
+
+        <p>
+          <m>
+            1\frac{1}{4}=\frac{5}{4}
+          </m>
+        </p>
+
+        <p>
+          Change division into multiplication.
+        </p>
+
+        <p>
+          <m>
+            \frac{5}{2}\div\frac{5}{4}
+            =\frac{5}{2}\times\frac{4}{5}
+            =\frac{20}{10}
+            =2
+          </m>
+        </p>
+      </solution>
+    </example>
+
+    <exercise xml:id="checkpoint-mixed-division">
+
+      <title>Checkpoint 5</title>
+
+      <statement>
+        <p>
+          Evaluate
+          <m>3\frac{1}{2}\div1\frac{3}{4}</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>
+            \frac{7}{2}\div\frac{7}{4}
+            =\frac{7}{2}\times\frac{4}{7}
+            =2
+          </m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- REAL-LIFE APPLICATION -->
+
+  <subsection xml:id="multiplication-division-real-life">
+
+    <title>Real-Life Application: Farming</title>
+
+    <activity xml:id="activity-farming-fractions">
+
+      <title>Activity: Planting Vegetables</title>
+
+      <introduction>
+        <p>
+          A farmer owns <m>\frac{3}{4}</m>
+          hectare of land.
+        </p>
+
+        <p>
+          The farmer plants vegetables on
+          <m>\frac{2}{3}</m> of the land.
+        </p>
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the area planted with vegetables.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              \frac{2}{3}\times\frac{3}{4}
+              =\frac{6}{12}
+              =\frac{1}{2}
+            </m>
+          </p>
+
+          <p>
+            The planted area is
+            <m>\frac{1}{2}</m> hectare.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the area not planted
+            with vegetables.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>
+              \frac{3}{4}-\frac{1}{2}
+              =\frac{3}{4}-\frac{2}{4}
+              =\frac{1}{4}
+            </m>
+          </p>
+
+          <p>
+            The remaining area is
+            <m>\frac{1}{4}</m> hectare.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+<subsection xml:id="interactive-multiplication-division">
+
+  <title>Interactive Practice: Multiplication and Division</title>
+
+  <p>
+    Solve each question and enter your answer
+    as a simplified fraction.
+    Click Check to receive immediate feedback.
+  </p>
+
+  <!-- QUESTION 1 -->
+
+  <exercise xml:id="multiply-practice-1"
+            label="multiply-practice-1">
+
+    <title>Question 1: Proper Fractions</title>
+
+    <statement>
+      <p>
+        Calculate:
+        <m>\frac{2}{3}\times\frac{3}{5}</m>.
+      </p>
+
+      <p>
+        Your answer:
+        <fillin mode="string" width="10" answer="2/5"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <strcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Excellent! The correct answer is
+              <m>\frac{2}{5}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+          <feedback>
+            <p>Let's solve it step by step.</p>
+
+            <p>
+              Step 1: Multiply the numerators.
+            </p>
+
+            <p><m>2\times3=6</m></p>
+
+            <p>
+              Step 2: Multiply the denominators.
+            </p>
+
+            <p><m>3\times5=15</m></p>
+
+            <p>
+              Step 3: Simplify.
+            </p>
+
+            <p>
+              <m>
+                \frac{6}{15}=\frac{2}{5}
+              </m>
+            </p>
+
+            <p>
+              Correct answer: <m>\frac{2}{5}</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <!-- QUESTION 2 -->
+
+  <exercise xml:id="multiply-practice-2"
+            label="multiply-practice-2">
+
+    <title>Question 2: Improper Fractions</title>
+
+    <statement>
+      <p>
+        Calculate and simplify:
+        <m>\frac{7}{4}\times\frac{6}{5}</m>.
+      </p>
+
+      <p>
+        Enter your answer as an improper fraction:
+        <fillin mode="string" width="10" answer="21/10"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <strcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Correct! The answer is
+              <m>\frac{21}{10}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+          <feedback>
+            <p>
+              Step 1: Multiply the numerators.
+            </p>
+
+            <p><m>7\times6=42</m></p>
+
+            <p>
+              Step 2: Multiply the denominators.
+            </p>
+
+            <p><m>4\times5=20</m></p>
+
+            <p>
+              Step 3: Simplify.
+            </p>
+
+            <p>
+              <m>
+                \frac{42}{20}
+                =\frac{21}{10}
+                =2\frac{1}{10}
+              </m>
+            </p>
+
+            <p>
+              Correct answer: <m>\frac{21}{10}</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <!-- QUESTION 3 -->
+
+  <exercise xml:id="divide-practice-1"
+            label="divide-practice-1">
+
+    <title>Question 3: Division of Fractions</title>
+
+    <statement>
+      <p>
+        Calculate:
+        <m>\frac{3}{4}\div\frac{2}{5}</m>.
+      </p>
+
+      <p>
+        Enter your answer as an improper fraction:
+        <fillin mode="string" width="10" answer="15/8"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <strcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Excellent! The answer is
+              <m>\frac{15}{8}</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+          <feedback>
+            <p>
+              Step 1: Keep the first fraction.
+            </p>
+
+            <p><m>\frac{3}{4}</m></p>
+
+            <p>
+              Step 2: Find the reciprocal
+              of the second fraction.
+            </p>
+
+            <p>
+              <m>
+                \frac{2}{5}
+                \rightarrow\frac{5}{2}
+              </m>
+            </p>
+
+            <p>
+              Step 3: Multiply.
+            </p>
+
+            <p>
+              <m>
+                \frac{3}{4}\times\frac{5}{2}
+                =\frac{15}{8}
+              </m>
+            </p>
+
+            <p>
+              Correct answer: <m>\frac{15}{8}</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+
+  <!-- QUESTION 4 -->
+
+  <exercise xml:id="mixed-division-practice"
+            label="mixed-division-practice">
+
+    <title>Question 4: Division of Mixed Numbers</title>
+
+    <statement>
+      <p>
+        Calculate:
+        <m>2\frac{1}{2}\div1\frac{1}{4}</m>.
+      </p>
+
+      <p>
+        Enter your answer:
+        <fillin mode="number" width="10" answer="2"/>
+      </p>
+    </statement>
+
+    <evaluation>
+      <evaluate>
+
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Well done! The correct answer is
+              <m>2</m>.
+            </p>
+          </feedback>
+        </test>
+
+        <test>
+          <jscmp>true</jscmp>
+          <feedback>
+            <p>
+              Step 1: Convert the mixed numbers
+              into improper fractions.
+            </p>
+
+            <p>
+              <m>
+                2\frac{1}{2}=\frac{5}{2}
+              </m>
+            </p>
+
+            <p>
+              <m>
+                1\frac{1}{4}=\frac{5}{4}
+              </m>
+            </p>
+
+            <p>
+              Step 2: Change division
+              into multiplication.
+            </p>
+
+            <p>
+              <m>
+                \frac{5}{2}\div\frac{5}{4}
+                =\frac{5}{2}\times\frac{4}{5}
+              </m>
+            </p>
+
+            <p>
+              Step 3: Multiply and simplify.
+            </p>
+
+            <p>
+              <m>
+                \frac{20}{10}=2
+              </m>
+            </p>
+
+            <p>
+              Correct answer: <m>2</m>.
+            </p>
+          </feedback>
+        </test>
+
+      </evaluate>
+    </evaluation>
+
+  </exercise>
+
+</subsection>
+</section>

@@ -1,0 +1,1099 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-applications-fractions">
+
+  <title>Applications of Fractions in Real-Life Situations</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Apply operations involving fractions to solve
+          problems in everyday situations.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Calculate fractions of quantities in practical
+          situations.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Solve problems involving fractions of
+          remaining quantities.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Interpret mathematical results and communicate
+          solutions clearly.
+        </p>
+      </li>
+    </ul>
+
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="fractions-applications-introduction">
+
+    <title>Understanding Applications of Fractions</title>
+
+    <p>
+      Fractions are used in many everyday activities,
+      including sharing food, measuring ingredients,
+      managing money, farming and planning time.
+    </p>
+
+    <p>
+      When solving real-life problems involving fractions,
+      it is important to understand the situation before
+      selecting the mathematical operation.
+    </p>
+
+    <remark>
+      <title>Key Point: Solving Fraction Problems</title>
+
+      <p>
+        Follow these steps when solving problems
+        involving fractions.
+      </p>
+
+      <p>
+        Step 1: Read and understand the problem.
+      </p>
+
+      <p>
+        Step 2: Identify the given information.
+      </p>
+
+      <p>
+        Step 3: Determine the appropriate operation.
+      </p>
+
+      <p>
+        Step 4: Perform the calculations accurately.
+      </p>
+
+      <p>
+        Step 5: Simplify the answer where necessary.
+      </p>
+
+      <p>
+        Step 6: Interpret the answer in the context
+        of the problem.
+      </p>
+
+    </remark>
+
+  </subsection>
+
+
+  <!-- APPLICATION 1 -->
+
+  <subsection xml:id="fractions-sharing-quantities">
+
+    <title>Sharing Quantities Equally</title>
+
+    <p>
+      Division of fractions is useful when a quantity
+      is shared equally among several people.
+    </p>
+
+    <example>
+      <title>Worked Example 1: Sharing Juice</title>
+
+      <statement>
+        <p>
+          A cateress prepares
+          <m>3\frac{3}{4}</m> litres of juice.
+          The juice is shared equally among
+          10 learners.
+        </p>
+
+        <p>
+          Calculate the quantity of juice
+          received by each learner.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Convert the mixed number
+          into an improper fraction.
+        </p>
+
+        <p><m>
+          3\frac{3}{4}=\frac{15}{4}
+        </m></p>
+
+        <p>
+          Step 2: Divide by the number
+          of learners.
+        </p>
+
+        <p><m>
+          \frac{15}{4}\div 10
+          =\frac{15}{4}\times\frac{1}{10}
+        </m></p>
+
+        <p>
+          Step 3: Multiply and simplify.
+        </p>
+
+        <p><m>
+          \frac{15}{40}=\frac{3}{8}
+        </m></p>
+
+        <p>
+          Therefore, each learner receives
+          <m>\frac{3}{8}</m> litres of juice.
+        </p>
+
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-sharing-fractions">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          A farmer has
+          <m>4\frac{1}{2}</m> kg of seeds.
+          The seeds are shared equally
+          among 6 farmers.
+        </p>
+
+        <p>
+          Calculate the mass of seeds
+          received by each farmer.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Convert the mixed number.
+        </p>
+
+        <p><m>
+          4\frac{1}{2}=\frac{9}{2}
+        </m></p>
+
+        <p>
+          Divide by 6.
+        </p>
+
+        <p><m>
+          \frac{9}{2}\div 6
+          =\frac{9}{2}\times\frac{1}{6}
+          =\frac{9}{12}
+          =\frac{3}{4}
+        </m></p>
+
+        <p>
+          Each farmer receives
+          <m>\frac{3}{4}</m> kg.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- APPLICATION 2 -->
+
+  <subsection xml:id="fractions-remaining-quantities">
+
+    <title>Fractions of Remaining Quantities</title>
+
+    <p>
+      Some problems involve using a fraction
+      of a quantity and then using another
+      fraction of what remains.
+    </p>
+
+    <p>
+      In such situations, the second fraction
+      applies to the remaining quantity,
+      not the original quantity.
+    </p>
+
+    <remark>
+      <title>Key Point: Fractions of a Remainder</title>
+
+      <p>
+        If a fraction <m>\frac{a}{b}</m>
+        of a quantity is used, the fraction
+        remaining is
+      </p>
+
+      <p><m>
+        1-\frac{a}{b}
+      </m></p>
+
+      <p>
+        To find a fraction of the remainder,
+        multiply the fractions.
+      </p>
+
+      <p>
+        Remember that the word
+        <term>of</term> usually indicates
+        multiplication.
+      </p>
+
+    </remark>
+
+
+    <example>
+      <title>Worked Example 2: School Rice Supply</title>
+
+      <statement>
+
+        <p>
+          A school uses
+          <m>\frac{1}{6}</m> of its rice
+          on the first day.
+        </p>
+
+        <p>
+          On the second day, the school uses
+          <m>\frac{1}{5}</m> of the
+          remaining rice.
+        </p>
+
+        <p>
+          The rest of the rice is shared
+          equally over the next four days.
+        </p>
+
+        <p>
+          If 37.5 kg is used on the last day,
+          calculate the original mass of rice.
+        </p>
+
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Find the fraction remaining
+          after the first day.
+        </p>
+
+        <p><m>
+          1-\frac{1}{6}=\frac{5}{6}
+        </m></p>
+
+        <p>
+          Step 2: Find the fraction used
+          on the second day.
+        </p>
+
+        <p><m>
+          \frac{1}{5}\times\frac{5}{6}
+          =\frac{1}{6}
+        </m></p>
+
+        <p>
+          Step 3: Find the fraction remaining
+          after the second day.
+        </p>
+
+        <p><m>
+          1-\frac{1}{6}-\frac{1}{6}
+          =\frac{4}{6}
+          =\frac{2}{3}
+        </m></p>
+
+        <p>
+          Step 4: Find the fraction used
+          on each of the final four days.
+        </p>
+
+        <p><m>
+          \frac{2}{3}\div 4
+          =\frac{2}{3}\times\frac{1}{4}
+          =\frac{1}{6}
+        </m></p>
+
+        <p>
+          Step 5: Calculate the original
+          quantity of rice.
+        </p>
+
+        <p>
+          Since <m>\frac{1}{6}</m> of
+          the original quantity is 37.5 kg,
+        </p>
+
+        <p><m>
+          \text{Original mass}
+          =37.5\times 6
+        </m></p>
+
+        <p><m>
+          =225\text{ kg}
+        </m></p>
+
+        <p>
+          Therefore, the original mass
+          of rice was <m>225</m> kg.
+        </p>
+
+      </solution>
+
+    </example>
+
+
+    <exercise xml:id="checkpoint-remaining-quantities">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+
+        <p>
+          A farmer sells
+          <m>\frac{1}{4}</m> of the
+          harvested maize.
+        </p>
+
+        <p>
+          The farmer then gives away
+          <m>\frac{1}{3}</m> of the
+          remaining maize.
+        </p>
+
+        <p>
+          What fraction of the original
+          maize remains?
+        </p>
+
+      </statement>
+
+      <answer>
+
+        <p>
+          Fraction remaining after selling:
+        </p>
+
+        <p><m>
+          1-\frac{1}{4}=\frac{3}{4}
+        </m></p>
+
+        <p>
+          Fraction given away:
+        </p>
+
+        <p><m>
+          \frac{1}{3}\times\frac{3}{4}
+          =\frac{1}{4}
+        </m></p>
+
+        <p>
+          Fraction remaining:
+        </p>
+
+        <p><m>
+          \frac{3}{4}-\frac{1}{4}
+          =\frac{1}{2}
+        </m></p>
+
+        <p>
+          Therefore, half of the original
+          maize remains.
+        </p>
+
+      </answer>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- APPLICATION 3 -->
+
+  <subsection xml:id="fractions-school-survey">
+
+    <title>Fractions in Surveys and Decision-Making</title>
+
+    <p>
+      Fractions can represent proportions
+      of people choosing different activities.
+    </p>
+
+    <p>
+      Such information helps schools
+      interpret survey results and make
+      informed decisions.
+    </p>
+
+
+    <example>
+      <title>Worked Example 3: Favourite Sports</title>
+
+      <statement>
+
+        <p>
+          In a school survey,
+          <m>\frac{7}{20}</m> of the
+          learners chose football and
+          <m>\frac{1}{4}</m> chose netball.
+        </p>
+
+        <p>
+          Of the remaining learners,
+          <m>\frac{1}{5}</m> chose basketball.
+        </p>
+
+        <p>
+          The rest chose handball.
+          If 96 learners chose handball,
+          determine the total number
+          of learners surveyed.
+        </p>
+
+      </statement>
+
+      <solution>
+
+        <p>
+          Step 1: Find the fraction choosing
+          football and netball.
+        </p>
+
+        <p><m>
+          \frac{7}{20}+\frac{1}{4}
+          =\frac{7}{20}+\frac{5}{20}
+          =\frac{12}{20}
+          =\frac{3}{5}
+        </m></p>
+
+        <p>
+          Step 2: Find the fraction remaining.
+        </p>
+
+        <p><m>
+          1-\frac{3}{5}=\frac{2}{5}
+        </m></p>
+
+        <p>
+          Step 3: Find the fraction
+          choosing basketball.
+        </p>
+
+        <p><m>
+          \frac{1}{5}\times\frac{2}{5}
+          =\frac{2}{25}
+        </m></p>
+
+        <p>
+          Step 4: Find the fraction
+          choosing handball.
+        </p>
+
+        <p><m>
+          \frac{2}{5}-\frac{2}{25}
+          =\frac{10}{25}-\frac{2}{25}
+          =\frac{8}{25}
+        </m></p>
+
+        <p>
+          Step 5: Let the total number
+          of learners be <m>N</m>.
+        </p>
+
+        <p><m>
+          \frac{8}{25}N=96
+        </m></p>
+
+        <p><m>
+          N=96\times\frac{25}{8}
+        </m></p>
+
+        <p><m>
+          N=300
+        </m></p>
+
+        <p>
+          Therefore, 300 learners
+          participated in the survey.
+        </p>
+
+      </solution>
+
+    </example>
+
+  </subsection>
+
+
+  <!-- PRACTICAL ACTIVITY -->
+
+  <subsection xml:id="fractions-practical-activity">
+
+    <title>Practical Activity: Planning a School Meal</title>
+
+    <activity xml:id="activity-school-meal">
+
+      <title>Activity: Sharing Food Supplies</title>
+
+      <introduction>
+
+        <p>
+          Your school receives 60 kg of rice
+          for a feeding programme.
+        </p>
+
+        <p>
+          On Monday, the school uses
+          <m>\frac{1}{5}</m> of the rice.
+        </p>
+
+        <p>
+          On Tuesday, it uses
+          <m>\frac{1}{4}</m> of the
+          remaining rice.
+        </p>
+
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the mass of rice
+            used on Monday.
+          </p>
+        </statement>
+
+        <answer>
+          <p><m>
+            \frac{1}{5}\times60=12
+          </m></p>
+
+          <p>
+            The school uses 12 kg.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the mass of rice
+            remaining after Monday.
+          </p>
+        </statement>
+
+        <answer>
+          <p><m>
+            60-12=48
+          </m></p>
+
+          <p>
+            The remaining mass is 48 kg.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the mass of rice
+            used on Tuesday.
+          </p>
+        </statement>
+
+        <answer>
+          <p><m>
+            \frac{1}{4}\times48=12
+          </m></p>
+
+          <p>
+            The school uses 12 kg.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Determine the fraction of
+            the original rice remaining
+            after Tuesday.
+          </p>
+        </statement>
+
+        <answer>
+          <p><m>
+            60-12-12=36
+          </m></p>
+
+          <p><m>
+            \frac{36}{60}=\frac{3}{5}
+          </m></p>
+
+          <p>
+            The fraction remaining is
+            <m>\frac{3}{5}</m>.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="fractions-applications-interactive">
+
+    <title>Interactive Practice: Applications of Fractions</title>
+
+    <p>
+      Attempt each question independently.
+      Enter your answer and select Check.
+    </p>
+
+    <p>
+      If your answer is incorrect,
+      study the feedback and worked solution
+      before attempting the next question.
+    </p>
+
+
+    <!-- QUESTION 1 -->
+
+    <exercise xml:id="applications-interactive-1">
+
+      <title>Question 1: Sharing Juice</title>
+
+      <statement>
+
+        <p>
+          A cateress shares
+          <m>3\frac{3}{4}</m> litres
+          of juice equally among 10 learners.
+        </p>
+
+        <p>
+          Each learner receives a fraction
+          of a litre with denominator 8.
+        </p>
+
+        <p>
+          Enter the numerator:
+          <fillin mode="number" width="5" answer="3"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! Each learner receives
+                <m>\frac{3}{8}</m> litres.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Let's solve the problem step by step.
+              </p>
+
+              <p>
+                Convert the mixed number:
+              </p>
+
+              <p><m>
+                3\frac{3}{4}=\frac{15}{4}
+              </m></p>
+
+              <p>
+                Divide by 10:
+              </p>
+
+              <p><m>
+                \frac{15}{4}\div10
+                =\frac{15}{40}
+                =\frac{3}{8}
+              </m></p>
+
+              <p>
+                The correct numerator is 3.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 2 -->
+
+    <exercise xml:id="applications-interactive-2">
+
+      <title>Question 2: Fractions of a Remainder</title>
+
+      <statement>
+
+        <p>
+          A farmer sells
+          <m>\frac{1}{4}</m> of
+          the harvested maize.
+        </p>
+
+        <p>
+          The farmer then gives away
+          <m>\frac{1}{3}</m> of
+          the remaining maize.
+        </p>
+
+        <p>
+          What fraction of the original
+          maize remains?
+        </p>
+
+        <p>
+          The simplified fraction has
+          denominator 2.
+          Enter its numerator:
+          <fillin mode="number" width="5" answer="1"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! Half of the original
+                maize remains.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Find the fraction remaining
+                after selling.
+              </p>
+
+              <p><m>
+                1-\frac{1}{4}=\frac{3}{4}
+              </m></p>
+
+              <p>
+                Step 2: Find the fraction
+                given away.
+              </p>
+
+              <p><m>
+                \frac{1}{3}\times\frac{3}{4}
+                =\frac{1}{4}
+              </m></p>
+
+              <p>
+                Step 3: Subtract.
+              </p>
+
+              <p><m>
+                \frac{3}{4}-\frac{1}{4}
+                =\frac{1}{2}
+              </m></p>
+
+              <p>
+                The correct numerator is 1.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 3 -->
+
+    <exercise xml:id="applications-interactive-3">
+
+      <title>Question 3: School Sports Survey</title>
+
+      <statement>
+
+        <p>
+          In a school survey,
+          <m>\frac{7}{20}</m> of the
+          learners chose football and
+          <m>\frac{1}{4}</m> chose netball.
+        </p>
+
+        <p>
+          Of the remaining learners,
+          <m>\frac{1}{5}</m> chose basketball.
+        </p>
+
+        <p>
+          The rest chose handball.
+        </p>
+
+        <p>
+          If 96 learners chose handball,
+          calculate the total number
+          of learners surveyed.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number" width="8" answer="300"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent work!
+                The total number of learners
+                is 300.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Let's work through the problem.
+              </p>
+
+              <p>
+                Step 1: Add the fractions
+                choosing football and netball.
+              </p>
+
+              <p><m>
+                \frac{7}{20}+\frac{1}{4}
+                =\frac{3}{5}
+              </m></p>
+
+              <p>
+                Step 2: Find the fraction remaining.
+              </p>
+
+              <p><m>
+                1-\frac{3}{5}=\frac{2}{5}
+              </m></p>
+
+              <p>
+                Step 3: Find the fraction
+                choosing basketball.
+              </p>
+
+              <p><m>
+                \frac{1}{5}\times\frac{2}{5}
+                =\frac{2}{25}
+              </m></p>
+
+              <p>
+                Step 4: Find the fraction
+                choosing handball.
+              </p>
+
+              <p><m>
+                \frac{2}{5}-\frac{2}{25}
+                =\frac{8}{25}
+              </m></p>
+
+              <p>
+                Step 5: Calculate the total.
+              </p>
+
+              <p><m>
+                \frac{8}{25}N=96
+              </m></p>
+
+              <p><m>
+                N=96\times\frac{25}{8}
+              </m></p>
+
+              <p><m>
+                N=300
+              </m></p>
+
+              <p>
+                Therefore, the correct answer
+                is 300 learners.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <!-- QUESTION 4 -->
+
+    <exercise xml:id="applications-interactive-4">
+
+      <title>Question 4: School Rice Supply</title>
+
+      <statement>
+
+        <p>
+          A school uses
+          <m>\frac{1}{6}</m> of its rice
+          on the first day.
+        </p>
+
+        <p>
+          On the second day, it uses
+          <m>\frac{1}{5}</m> of
+          the remaining rice.
+        </p>
+
+        <p>
+          The rest is shared equally
+          over four days.
+        </p>
+
+        <p>
+          If 37.5 kg is used on the last day,
+          calculate the original mass of rice.
+        </p>
+
+        <p>
+          Enter your answer in kilograms:
+          <fillin mode="number" width="8" answer="225"/>
+        </p>
+
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The original mass
+                was 225 kg.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+
+              <p>
+                Step 1: Find the fraction
+                remaining after the first day.
+              </p>
+
+              <p><m>
+                1-\frac{1}{6}=\frac{5}{6}
+              </m></p>
+
+              <p>
+                Step 2: Find the fraction
+                used on the second day.
+              </p>
+
+              <p><m>
+                \frac{1}{5}\times\frac{5}{6}
+                =\frac{1}{6}
+              </m></p>
+
+              <p>
+                Step 3: Find the fraction
+                remaining after the second day.
+              </p>
+
+              <p><m>
+                1-\frac{1}{6}-\frac{1}{6}
+                =\frac{2}{3}
+              </m></p>
+
+              <p>
+                Step 4: Divide equally
+                over four days.
+              </p>
+
+              <p><m>
+                \frac{2}{3}\div4=\frac{1}{6}
+              </m></p>
+
+              <p>
+                Step 5: Calculate the original mass.
+              </p>
+
+              <p><m>
+                37.5\times6=225
+              </m></p>
+
+              <p>
+                Therefore, the original mass
+                was 225 kg.
+              </p>
+
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>
+

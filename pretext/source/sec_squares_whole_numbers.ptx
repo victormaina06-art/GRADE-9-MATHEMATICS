@@ -1,0 +1,719 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-squares-whole-numbers">
+
+  <title>Squares of Whole Numbers</title>
+
+  <!-- LEARNING OUTCOMES -->
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>
+          Explain the meaning of squaring a whole number.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Calculate squares of whole numbers.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Identify perfect squares.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Recognise patterns in square numbers.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          Apply squares of whole numbers
+          to solve real-life problems.
+        </p>
+      </li>
+    </ul>
+  </objectives>
+
+
+  <!-- INTRODUCTION -->
+
+  <subsection xml:id="squares-whole-introduction">
+
+    <title>Understanding Squares of Whole Numbers</title>
+
+    <p>
+      A square number is obtained by multiplying
+      a number by itself.
+    </p>
+
+    <p>
+      For example, multiplying 4 by itself gives:
+    </p>
+
+    <p>
+      <m>4\times4=16</m>
+    </p>
+
+    <p>
+      We say that the square of 4 is 16.
+    </p>
+
+    <p>
+      Mathematically, we write:
+    </p>
+
+    <p>
+      <m>4^2=16</m>
+    </p>
+
+    <definition>
+      <title>Square of a Number</title>
+
+      <p>
+        The square of a number is the product
+        obtained when the number is multiplied
+        by itself.
+      </p>
+
+      <p>
+        In general:
+      </p>
+
+      <p>
+        <m>a^2=a\times a</m>
+      </p>
+    </definition>
+
+    <remark>
+      <title>Important Note</title>
+
+      <p>
+        Squaring a number does not mean
+        multiplying the number by 2.
+      </p>
+
+      <p>
+        For example:
+      </p>
+
+      <p>
+        <m>5^2=5\times5=25</m>
+      </p>
+
+      <p>
+        It is incorrect to calculate
+        <m>5^2</m> as <m>5\times2=10</m>.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- FINDING SQUARES -->
+
+  <subsection xml:id="finding-squares-whole">
+
+    <title>Finding Squares of Whole Numbers</title>
+
+    <p>
+      To find the square of a whole number,
+      multiply the number by itself.
+    </p>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Find the square of 7.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          <m>7^2=7\times7</m>
+        </p>
+
+        <p>
+          <m>7^2=49</m>
+        </p>
+
+        <p>
+          Therefore, the square of 7 is 49.
+        </p>
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Evaluate <m>15^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          <m>15^2=15\times15</m>
+        </p>
+
+        <p>
+          <m>15^2=225</m>
+        </p>
+
+        <p>
+          Therefore, the square of 15 is 225.
+        </p>
+      </solution>
+    </example>
+
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Calculate <m>25^2</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          <m>25^2=25\times25</m>
+        </p>
+
+        <p>
+          <m>25^2=625</m>
+        </p>
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <!-- PERFECT SQUARES -->
+
+  <subsection xml:id="perfect-squares-whole">
+
+    <title>Perfect Squares</title>
+
+    <p>
+      A perfect square is a whole number
+      obtained by multiplying a whole number
+      by itself.
+    </p>
+
+    <p>
+      The following table shows the squares
+      of whole numbers from 0 to 15.
+    </p>
+
+    <table>
+      <title>Squares of Whole Numbers</title>
+
+      <tabular>
+        <row>
+          <cell>Number</cell>
+          <cell>Square</cell>
+        </row>
+
+        <row><cell>0</cell><cell>0</cell></row>
+        <row><cell>1</cell><cell>1</cell></row>
+        <row><cell>2</cell><cell>4</cell></row>
+        <row><cell>3</cell><cell>9</cell></row>
+        <row><cell>4</cell><cell>16</cell></row>
+        <row><cell>5</cell><cell>25</cell></row>
+        <row><cell>6</cell><cell>36</cell></row>
+        <row><cell>7</cell><cell>49</cell></row>
+        <row><cell>8</cell><cell>64</cell></row>
+        <row><cell>9</cell><cell>81</cell></row>
+        <row><cell>10</cell><cell>100</cell></row>
+        <row><cell>11</cell><cell>121</cell></row>
+        <row><cell>12</cell><cell>144</cell></row>
+        <row><cell>13</cell><cell>169</cell></row>
+        <row><cell>14</cell><cell>196</cell></row>
+        <row><cell>15</cell><cell>225</cell></row>
+      </tabular>
+    </table>
+
+    <exercise xml:id="squares-checkpoint-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Identify the perfect squares
+          among the following numbers:
+        </p>
+
+        <p>
+          18, 25, 36, 50, 64, 72, 81.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The perfect squares are:
+        </p>
+
+        <p>
+          25, 36, 64 and 81.
+        </p>
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- PATTERNS -->
+
+  <subsection xml:id="patterns-square-numbers">
+
+    <title>Patterns in Square Numbers</title>
+
+    <p>
+      Square numbers follow interesting
+      mathematical patterns.
+    </p>
+
+    <p>
+      Consider the sequence:
+    </p>
+
+    <p>
+      <m>1,4,9,16,25,36,49</m>
+    </p>
+
+    <p>
+      The differences between consecutive
+      square numbers are:
+    </p>
+
+    <p>
+      <m>3,5,7,9,11,13</m>
+    </p>
+
+    <p>
+      These differences are consecutive
+      odd numbers.
+    </p>
+
+    <example>
+      <title>Worked Example 4: Finding the Next Square</title>
+
+      <statement>
+        <p>
+          Use the pattern of square numbers
+          to find the square number after 49.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The next difference is 15.
+        </p>
+
+        <p>
+          <m>49+15=64</m>
+        </p>
+
+        <p>
+          Therefore, the next square number
+          is 64.
+        </p>
+      </solution>
+    </example>
+
+    <remark>
+      <title>Key Observation</title>
+
+      <p>
+        The difference between the squares
+        of two consecutive whole numbers
+        is always an odd number.
+      </p>
+
+      <p>
+        In general:
+      </p>
+
+      <p>
+        <m>(n+1)^2-n^2=2n+1</m>
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <!-- APPLICATIONS -->
+
+  <subsection xml:id="applications-squares-whole">
+
+    <title>Applications of Squares of Whole Numbers</title>
+
+    <p>
+      Squares of whole numbers are useful
+      when calculating areas of square
+      surfaces and solving practical problems.
+    </p>
+
+    <example>
+      <title>Worked Example 5: School Garden</title>
+
+      <statement>
+        <p>
+          A school has a square vegetable garden
+          measuring 18 metres on each side.
+        </p>
+
+        <p>
+          Calculate the area of the garden.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Area of a square:
+        </p>
+
+        <p>
+          <m>A=s^2</m>
+        </p>
+
+        <p>
+          <m>A=18^2</m>
+        </p>
+
+        <p>
+          <m>A=18\times18=324</m>
+        </p>
+
+        <p>
+          Therefore, the area of the garden
+          is 324 square metres.
+        </p>
+      </solution>
+    </example>
+
+
+    <activity xml:id="activity-squares-school-compound">
+
+      <title>Practical Activity: Designing a Square Garden</title>
+
+      <introduction>
+        <p>
+          Your school plans to establish
+          a square vegetable garden.
+        </p>
+
+        <p>
+          Work in groups to investigate
+          possible garden sizes.
+        </p>
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the area of a square
+            garden measuring 12 metres
+            on each side.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>12^2=144</m>
+          </p>
+
+          <p>
+            Area = 144 square metres.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the area of a square
+            garden measuring 20 metres
+            on each side.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>20^2=400</m>
+          </p>
+
+          <p>
+            Area = 400 square metres.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Compare the two areas.
+            How much larger is the second garden?
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>400-144=256</m>
+          </p>
+
+          <p>
+            The second garden is larger
+            by 256 square metres.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-squares-whole">
+
+    <title>Interactive Practice</title>
+
+    <p>
+      Attempt the following questions.
+      Enter your answers and check your work.
+    </p>
+
+
+    <exercise xml:id="squares-whole-interactive-1">
+
+      <title>Question 1</title>
+
+      <statement>
+        <p>
+          Calculate <m>8^2</m>.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="6"
+                  answer="64"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! 8 multiplied by 8
+                equals 64.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Remember:
+                <m>8^2=8\times8=64</m>.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="squares-whole-interactive-2">
+
+      <title>Question 2</title>
+
+      <statement>
+        <p>
+          Calculate <m>13^2</m>.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="6"
+                  answer="169"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The square of 13
+                is 169.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Multiply 13 by itself.
+              </p>
+
+              <p>
+                <m>13\times13=169</m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="squares-whole-interactive-3">
+
+      <title>Question 3: Application</title>
+
+      <statement>
+        <p>
+          A square classroom floor
+          measures 9 metres on each side.
+        </p>
+
+        <p>
+          Calculate its area in square metres.
+        </p>
+
+        <p>
+          Answer:
+          <fillin mode="number"
+                  width="6"
+                  answer="81"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The area
+                is 81 square metres.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Area of a square:
+              </p>
+
+              <p>
+                <m>A=9^2=81</m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+
+  <!-- CHALLENGE -->
+
+  <subsection xml:id="squares-whole-challenge">
+
+    <title>Challenge Questions</title>
+
+    <exercise xml:id="squares-whole-challenge-1">
+
+      <statement>
+        <p>
+          Find the difference between
+          the squares of 21 and 19.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>21^2-19^2</m>
+        </p>
+
+        <p>
+          <m>441-361=80</m>
+        </p>
+      </answer>
+    </exercise>
+
+
+    <exercise xml:id="squares-whole-challenge-2">
+
+      <statement>
+        <p>
+          Two square gardens have sides
+          measuring 15 metres and 10 metres
+          respectively.
+        </p>
+
+        <p>
+          Calculate the difference
+          between their areas.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>15^2-10^2</m>
+        </p>
+
+        <p>
+          <m>225-100=125</m>
+        </p>
+
+        <p>
+          The difference is 125 square metres.
+        </p>
+      </answer>
+    </exercise>
+
+  </subsection>
+
+</section>

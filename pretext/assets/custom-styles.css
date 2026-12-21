@@ -77,3 +77,68 @@ pre,
   --link-text-color: #C1FDE8;
   --link-active-text-color: #7DB1B8;
 }
+/* =====================================
+   MY MATHEMATICS TEXTBOOK
+   CUSTOM BLUE THEME
+   ===================================== */
+
+/* Main headings */
+.ptx-content h1,
+.ptx-content h2,
+.ptx-content h3 {
+    color: #174A8B;
+}
+
+/* Section headings */
+.ptx-content h4,
+.ptx-content h5 {
+    color: #2563A6;
+}
+
+/* Links */
+.ptx-content a {
+    color: #1557A0;
+}
+
+/* Learning activities */
+.ptx-content .activity {
+    border-left: 5px solid #2563A6;
+    background-color: #EFF6FF;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Worked examples */
+.ptx-content .example {
+    border-left: 5px solid #0E7490;
+    background-color: #F0F9FF;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Exercises */
+.ptx-content .exercise {
+    border-left: 4px solid #3B82F6;
+    background-color: #F8FAFC;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+/* Tables */
+.ptx-content table {
+    border-collapse: collapse;
+}
+
+.ptx-content th {
+    background-color: #174A8B;
+    color: white;
+    padding: 10px;
+}
+
+.ptx-content td {
+    padding: 8px;
+    border: 1px solid #CBD5E1;
+}

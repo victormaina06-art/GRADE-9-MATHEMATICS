@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-decimal-places">
+
+  <title>Decimal Places</title>
+
+  <objectives>
+    <title>Learning Outcomes</title>
+    <ul>
+      <li>
+        <p>Identify decimal places in numbers.</p>
+      </li>
+      <li>
+        <p>Round numbers to specified decimal places.</p>
+      </li>
+      <li>
+        <p>Apply rounding rules accurately.</p>
+      </li>
+      <li>
+        <p>Solve practical problems involving decimal approximations.</p>
+      </li>
+    </ul>
+  </objectives>
+
+
+  <subsection xml:id="decimal-places-introduction">
+
+    <title>Understanding Decimal Places</title>
+
+    <p>
+      Decimal places refer to the positions of digits
+      to the right of the decimal point.
+    </p>
+
+    <p>
+      For example, <m>24.367</m> has three decimal places.
+    </p>
+
+    <remark>
+      <title>Key Point: Rounding Decimals</title>
+
+      <p>
+        Step 1: Identify the required decimal place.
+      </p>
+
+      <p>
+        Step 2: Examine the digit immediately to its right.
+      </p>
+
+      <p>
+        Step 3: If the next digit is less than 5,
+        leave the rounding digit unchanged.
+      </p>
+
+      <p>
+        Step 4: If the next digit is 5 or greater,
+        increase the rounding digit by 1.
+      </p>
+
+      <p>
+        Step 5: Retain the required number of decimal places.
+      </p>
+    </remark>
+
+  </subsection>
+
+
+  <subsection xml:id="rounding-one-decimal">
+
+    <title>Rounding to One Decimal Place</title>
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Express <m>24.67</m> correct to one decimal place.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The tenths digit is 6.
+        </p>
+
+        <p>
+          The hundredths digit is 7.
+        </p>
+
+        <p>
+          Since 7 is greater than 5, increase 6 to 7.
+        </p>
+
+        <p>
+          Therefore, the answer is <m>24.7</m>.
+        </p>
+      </solution>
+    </example>
+
+    <exercise xml:id="decimal-places-checkpoint-1">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Express <m>18.43</m> correct to one decimal place.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The hundredths digit is 3, which is less than 5.
+        </p>
+
+        <p>
+          Therefore, the answer is <m>18.4</m>.
+        </p>
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <subsection xml:id="rounding-two-decimals">
+
+    <title>Rounding to Two Decimal Places</title>
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Express <m>13.456</m> correct to two decimal places.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The hundredths digit is 5.
+        </p>
+
+        <p>
+          The thousandths digit is 6.
+        </p>
+
+        <p>
+          Increase the hundredths digit by 1.
+        </p>
+
+        <p>
+          Therefore, the answer is <m>13.46</m>.
+        </p>
+      </solution>
+    </example>
+
+    <exercise xml:id="decimal-places-checkpoint-2">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Express <m>7.2846</m> correct to two decimal places.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The thousandths digit is 4.
+        </p>
+
+        <p>
+          Therefore, the answer is <m>7.28</m>.
+        </p>
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <subsection xml:id="rounding-three-decimals">
+
+    <title>Rounding to Three Decimal Places</title>
+
+    <example>
+      <title>Worked Example 3</title>
+
+      <statement>
+        <p>
+          Express <m>6.37864</m> correct to three decimal places.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The thousandths digit is 8.
+        </p>
+
+        <p>
+          The next digit is 6.
+        </p>
+
+        <p>
+          Increase 8 to 9.
+        </p>
+
+        <p>
+          Therefore, the answer is <m>6.379</m>.
+        </p>
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <subsection xml:id="decimal-rounding-carrying">
+
+    <title>Rounding Involving Carrying</title>
+
+    <example>
+      <title>Worked Example 4</title>
+
+      <statement>
+        <p>
+          Express <m>9.996</m> correct to two decimal places.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The thousandths digit is 6.
+        </p>
+
+        <p>
+          Therefore, round the hundredths digit upwards.
+        </p>
+
+        <p>
+          Carrying occurs through the tenths and ones places.
+        </p>
+
+        <p>
+          The answer is <m>10.00</m>.
+        </p>
+
+        <p>
+          The two zeros are retained to show
+          that the answer is expressed to two decimal places.
+        </p>
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <subsection xml:id="decimal-places-activity">
+
+    <title>Practical Activity: Recording Measurements</title>
+
+    <activity xml:id="activity-decimal-measurements">
+
+      <title>Activity: Rounding Measurements</title>
+
+      <introduction>
+        <p>
+          Learners measure the lengths of three objects
+          and record 12.468 cm, 8.735 cm and 15.996 cm.
+        </p>
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Express 12.468 cm correct to one decimal place.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            The answer is <m>12.5</m> cm.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Express 8.735 cm correct to two decimal places.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            The answer is <m>8.74</m> cm.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            Express 15.996 cm correct to two decimal places.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            The answer is <m>16.00</m> cm.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <subsection xml:id="decimal-places-interactive">
+
+    <title>Interactive Practice: Decimal Places</title>
+
+    <p>
+      Round each number as instructed.
+      Enter your answer and select Check.
+    </p>
+
+
+    <exercise xml:id="decimal-rounding-interactive-1">
+
+      <title>Question 1: One Decimal Place</title>
+
+      <statement>
+        <p>
+          Express <m>18.76</m> correct to one decimal place.
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number" width="8" answer="18.8"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The answer is 18.8.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                The tenths digit is 7.
+              </p>
+
+              <p>
+                The next digit is 6, so round upwards.
+              </p>
+
+              <p>
+                The correct answer is <m>18.8</m>.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="decimal-rounding-interactive-2">
+
+      <title>Question 2: Two Decimal Places</title>
+
+      <statement>
+        <p>
+          Express <m>6.347</m> correct to two decimal places.
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number" width="8" answer="6.35"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! The answer is 6.35.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                The hundredths digit is 4.
+              </p>
+
+              <p>
+                The next digit is 7, so increase 4 to 5.
+              </p>
+
+              <p>
+                The correct answer is <m>6.35</m>.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="decimal-rounding-interactive-3">
+
+      <title>Question 3: Three Decimal Places</title>
+
+      <statement>
+        <p>
+          Express <m>0.00486</m> correct to three decimal places.
+        </p>
+
+        <p>
+          Your answer:
+          <fillin mode="number" width="8" answer="0.005"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The answer is 0.005.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                The thousandths digit is 4.
+              </p>
+
+              <p>
+                The next digit is 8.
+              </p>
+
+              <p>
+                Round upwards to obtain <m>0.005</m>.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="decimal-rounding-interactive-4">
+
+      <title>Question 4: Challenging Rounding</title>
+
+      <statement>
+        <p>
+          Express <m>9.996</m> correct to two decimal places.
+        </p>
+
+        <p>
+          Enter the answer exactly as written
+          to two decimal places:
+          <fillin mode="string" width="8" answer="10.00"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <strcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The answer is <m>10.00</m>.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                The thousandths digit is 6,
+                so the hundredths digit rounds upwards.
+              </p>
+
+              <p>
+                Carrying gives the numerical value 10.
+              </p>
+
+              <p>
+                Since two decimal places are required,
+                write <m>10.00</m>.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>

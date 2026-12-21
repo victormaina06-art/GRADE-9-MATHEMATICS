@@ -1,0 +1,3846 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section xml:id="sec-whole-numbers">
+
+  <title>Whole Numbers</title>
+
+  <introduction>
+
+    <p>
+      Whole numbers are numbers used for
+      counting and representing quantities.
+
+      Examples include
+      <m>0,1,2,3,4,5,\ldots</m>.
+    </p>
+
+  </introduction>
+
+  <subsection xml:id="subsec-whole-intro">
+
+    <title>Introduction to Whole Numbers</title>
+
+    <p>
+      Whole numbers are important in everyday
+      activities such as counting learners,
+      recording population figures and
+      conducting business transactions.
+    </p>
+
+  </subsection>
+<subsection xml:id="subsec-place-value">
+
+  <title>Place Value and Total Value</title>
+
+  <introduction>
+    <p>
+      In this activity, you will explore how
+      the position of a digit determines its
+      value in a whole number.
+    </p>
+  </introduction>
+
+  <subsubsection xml:id="subsubsec-place-activity">
+
+    <title>Activity 1: Constructing Numbers</title>
+
+    <p>
+      Work in groups of four learners.
+    </p>
+
+    <p>
+      Materials required:
+    </p>
+
+    <p><ul>
+      <li>Locally collected bottle tops or beans</li>
+      <li>Pieces of cardboard or manila paper</li>
+      <li>A marker pen or pencil</li>
+      <li>Small pieces of paper</li>
+    </ul>
+
+    </p><p>
+      Follow these steps:
+    </p>
+
+    <p><ol>
+      <li>
+        Draw a place-value chart with four
+        columns labelled Thousands, Hundreds,
+        Tens and Ones.
+      </li>
+
+      <li>
+        Write the digits 2, 4, 5 and 7
+        on separate pieces of paper.
+      </li>
+
+      <li>
+        Arrange the digits to form
+        the number <m>2457</m>.
+      </li>
+
+      <li>
+        Place each digit in its correct
+        position on the chart.
+      </li>
+
+      <li>
+        Use bottle tops or beans to represent
+        the digits in each column.
+        Each object represents one unit
+        of the labelled place value.
+      </li>
+
+      <li>
+        Rearrange the digits to form
+        three other numbers.
+      </li>
+    </ol>
+
+    </p><p>
+      Discuss the following questions:
+    </p>
+
+    <p><ol>
+      <li>
+        What is the place value of 4 in 2457?
+      </li>
+
+      <li>
+        What is the total value of 5?
+      </li>
+
+      <li>
+        Which arrangement gives the
+        greatest possible number?
+      </li>
+
+      <li>
+        Which arrangement gives the
+        smallest possible number?
+      </li>
+
+      <li>
+        What happens to the value of a digit
+        when it moves one position to the left?
+      </li>
+    </ol>
+
+  </p></subsubsection>
+
+
+  <subsubsection xml:id="subsubsec-place-explanation">
+
+    <title>What Have You Discovered?</title>
+
+    <p>
+      The value of a digit depends on
+      its position in a number.
+    </p>
+
+    <p>
+      Consider the number <m>2457</m>.
+    </p>
+
+    <table xml:id="table-place-value-2457">
+
+      <title>Place Value of Digits in 2457</title>
+
+      <tabular>
+        <row header="yes">
+          <cell>Digit</cell>
+          <cell>Place Value</cell>
+          <cell>Total Value</cell>
+        </row>
+
+        <row>
+          <cell>2</cell>
+          <cell>Thousands</cell>
+          <cell>2000</cell>
+        </row>
+
+        <row>
+          <cell>4</cell>
+          <cell>Hundreds</cell>
+          <cell>400</cell>
+        </row>
+
+        <row>
+          <cell>5</cell>
+          <cell>Tens</cell>
+          <cell>50</cell>
+        </row>
+
+        <row>
+          <cell>7</cell>
+          <cell>Ones</cell>
+          <cell>7</cell>
+        </row>
+      </tabular>
+
+    </table>
+
+    <p>
+      Therefore:
+    </p>
+
+    <p><md>
+      2457 = 2000 + 400 + 50 + 7
+    </md></p><p>
+      Moving a digit one place to the left
+      multiplies its total value by 10.
+    </p>
+
+  </subsubsection>
+
+
+  <subsubsection xml:id="subsubsec-place-example">
+
+    <title>Worked Example</title>
+
+    <example xml:id="ex-place-value-example">
+
+      <statement>
+        <p>
+          Determine the place value and
+          total value of the digit 6
+          in the number 36,425.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The digit 6 occupies the
+          thousands position.
+        </p>
+
+        <p><md>
+          6 \times 1000 = 6000
+        </md></p><p>
+          Place value: Thousands.
+        </p>
+
+        <p>
+          Total value: 6000.
+        </p>
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <subsubsection xml:id="subsubsec-place-practice">
+
+    <title>Practice Activity</title>
+
+    <exercise xml:id="ex-place-practice-1">
+
+      <statement>
+        <p>
+          Determine the total value
+          of the digit 8 in 48,352.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The digit 8 occupies the
+          thousands position.
+          Its total value is 8000.
+        </p>
+      </answer>
+
+    </exercise>
+
+    <exercise xml:id="ex-place-practice-2">
+
+      <statement>
+        <p>
+          Using the digits 3, 5, 7 and 9
+          exactly once, form the greatest
+          and smallest possible
+          four-digit numbers.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Greatest number: 9753.
+        </p>
+        <p>
+          Smallest number: 3579.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsubsection>
+<subsubsection xml:id="subsubsec-large-numbers">
+
+  <title>Place Value up to Hundreds of Millions</title>
+
+  <p>
+    In this activity, you will investigate
+    the place value and total value of digits
+    in numbers up to hundreds of millions.
+  </p>
+
+  <activity xml:id="act-large-place-value">
+
+    <title>Explore: Building Large Numbers</title>
+
+    <statement>
+
+      <p>
+        Work in groups of four learners.
+      </p>
+
+      <p>
+        Materials required:
+      </p>
+
+      <p><ul>
+        <li>Old cardboard boxes</li>
+        <li>Bottle tops or beans</li>
+        <li>Pieces of paper</li>
+        <li>Pencils or marker pens</li>
+      </ul>
+
+      </p><p>
+        Follow these instructions:
+      </p>
+
+      <p><ol>
+        <li>
+          Draw a place-value chart with
+          nine columns, from Ones to
+          Hundreds of Millions.
+        </li>
+
+        <li>
+          Write the digits 1 to 9
+          on separate pieces of paper.
+        </li>
+
+        <li>
+          Arrange the digits to form
+          the number 345,678,912.
+        </li>
+
+        <li>
+          Place each digit in its
+          correct column.
+        </li>
+
+        <li>
+          Use bottle tops to represent
+          the digits in each column.
+          Each bottle top represents
+          one unit of that column's
+          place value.
+        </li>
+
+        <li>
+          Exchange number cards with
+          another group and construct
+          a different nine-digit number.
+        </li>
+      </ol>
+
+      </p><p>
+        Discuss:
+      </p>
+
+      <p><ol>
+        <li>
+          What is the place value of 3?
+        </li>
+
+        <li>
+          What is the total value of 5?
+        </li>
+
+        <li>
+          Which digit occupies the
+          ten-thousands position?
+        </li>
+
+        <li>
+          How does moving a digit
+          one position to the left
+          affect its value?
+        </li>
+      </ol>
+
+    </p></statement>
+
+  </activity>
+
+  <p>
+    Study the following place-value table.
+  </p>
+
+  <table xml:id="table-large-place-value">
+
+    <title>Place Value in 345,678,912</title>
+
+    <tabular>
+
+      <row header="yes">
+        <cell>Digit</cell>
+        <cell>Place Value</cell>
+        <cell>Total Value</cell>
+      </row>
+
+      <row>
+        <cell>3</cell>
+        <cell>Hundreds of Millions</cell>
+        <cell>300,000,000</cell>
+      </row>
+
+      <row>
+        <cell>4</cell>
+        <cell>Tens of Millions</cell>
+        <cell>40,000,000</cell>
+      </row>
+
+      <row>
+        <cell>5</cell>
+        <cell>Millions</cell>
+        <cell>5,000,000</cell>
+      </row>
+
+      <row>
+        <cell>6</cell>
+        <cell>Hundreds of Thousands</cell>
+        <cell>600,000</cell>
+      </row>
+
+      <row>
+        <cell>7</cell>
+        <cell>Tens of Thousands</cell>
+        <cell>70,000</cell>
+      </row>
+
+      <row>
+        <cell>8</cell>
+        <cell>Thousands</cell>
+        <cell>8,000</cell>
+      </row>
+
+      <row>
+        <cell>9</cell>
+        <cell>Hundreds</cell>
+        <cell>900</cell>
+      </row>
+
+      <row>
+        <cell>1</cell>
+        <cell>Tens</cell>
+        <cell>10</cell>
+      </row>
+
+      <row>
+        <cell>2</cell>
+        <cell>Ones</cell>
+        <cell>2</cell>
+      </row>
+
+    </tabular>
+
+  </table>
+
+  <example xml:id="example-large-place-value">
+
+    <statement>
+      <p>
+        Determine the place value and
+        total value of the digit 4
+        in 345,678,912.
+      </p>
+    </statement>
+
+    <solution>
+      <p>
+        The digit 4 occupies the
+        tens of millions position.
+      </p>
+
+      <p><md>
+        4 \times 10,000,000 = 40,000,000
+      </md></p><p>
+        Place value: Tens of Millions.
+      </p>
+
+      <p>
+        Total value: 40,000,000.
+      </p>
+    </solution>
+
+  </example>
+
+</subsubsection>
+</subsection>
+<!-- READING AND WRITING NUMBERS IN SYMBOLS -->
+
+<subsection xml:id="subsec-numbers-symbols">
+
+  <title>Reading and Writing Numbers in Symbols</title>
+
+  <introduction>
+    <p>
+      Numbers can be represented using words
+      or numerical symbols.
+
+      In this subsection, you will learn
+      how to represent numbers up to
+      hundreds of millions using symbols.
+    </p>
+  </introduction>
+
+  <subsubsection xml:id="subsubsec-number-groups">
+
+    <title>Grouping Digits in Large Numbers</title>
+
+    <activity xml:id="act-number-cards">
+
+    <title>Activity 1: Number Card Challenge</title>
+
+    <statement>
+
+      <p>
+        Work in groups of four learners.
+      </p>
+
+      <p>
+        Materials required:
+      </p>
+
+      <p><ul>
+        <li>Old cardboard boxes</li>
+        <li>Pieces of paper</li>
+        <li>Marker pens or pencils</li>
+        <li>Old newspapers</li>
+      </ul>
+
+      </p><p>
+        Follow these instructions:
+      </p>
+
+      <p><ol>
+        <li>
+          Cut ten small cards from cardboard.
+        </li>
+
+        <li>
+          Write the digits 0 to 9,
+          one digit on each card.
+        </li>
+
+        <li>
+          Arrange some cards to form
+          different numbers.
+        </li>
+
+        <li>
+          Ask another group to read
+          each number aloud.
+        </li>
+
+        <li>
+          Exchange cards and repeat
+          the activity.
+        </li>
+      </ol>
+
+      </p><p>
+        Discuss how commas help us
+        read large numbers correctly.
+      </p>
+
+    </statement>
+
+  </activity>
+
+
+  <p>
+      Large numbers are grouped into
+      sets of three digits, starting
+      from the right.
+    </p>
+
+    <p>
+      Consider the number
+      <m>345,678,912</m>.
+    </p>
+
+    <table xml:id="table-number-groups">
+
+      <title>Grouping Large Numbers</title>
+
+      <tabular>
+        <row header="yes">
+          <cell>Millions</cell>
+          <cell>Thousands</cell>
+          <cell>Ones</cell>
+        </row>
+
+        <row>
+          <cell>345</cell>
+          <cell>678</cell>
+          <cell>912</cell>
+        </row>
+      </tabular>
+
+    </table>
+
+    <p>
+      Each group represents a different
+      period of the number.
+    </p>
+
+  </subsubsection>
+
+
+  <subsubsection xml:id="subsubsec-symbols-examples">
+
+    <title>Worked Examples</title>
+
+    <example xml:id="example-symbols-1">
+
+      <statement>
+        <p>
+          Write seventy-five million,
+          four hundred and twenty-three
+          thousand, six hundred and eight
+          in symbols.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Millions: 75
+        </p>
+
+        <p>
+          Thousands: 423
+        </p>
+
+        <p>
+          Ones: 608
+        </p>
+
+        <p>
+          Therefore, the number is
+          <m>75,423,608</m>.
+        </p>
+      </solution>
+
+    </example>
+
+    <example xml:id="example-symbols-2">
+
+      <statement>
+        <p>
+          Write two hundred and six million,
+          fifteen thousand and forty-two
+          in symbols.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Millions: 206
+        </p>
+
+        <p>
+          Thousands: 015
+        </p>
+
+        <p>
+          Ones: 042
+        </p>
+
+        <p>
+          Therefore, the number is
+          <m>206,015,042</m>.
+        </p>
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <subsubsection xml:id="subsubsec-symbols-practice">
+
+    <title>Practice Exercises</title>
+
+    <exercise xml:id="ex-symbols-1">
+
+      <statement>
+        <p>
+          Write eighty-four million,
+          three hundred and six thousand,
+          two hundred and fifteen
+          in symbols.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>84,306,215</m>
+        </p>
+      </answer>
+
+    </exercise>
+
+    <exercise xml:id="ex-symbols-2">
+
+      <statement>
+        <p>
+          Write five hundred and seven million,
+          forty thousand and nine
+          in symbols.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>507,040,009</m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsubsection>
+
+</subsection>
+<!-- READING AND WRITING NUMBERS IN WORDS -->
+
+<subsection xml:id="subsec-numbers-words">
+
+  <title>Reading and Writing Numbers in Words</title>
+
+  <introduction>
+    <p>
+      Large numbers are used in everyday life
+      to represent quantities such as population,
+      money, school enrolment and distances.
+
+      In this subsection, you will explore
+      how to read and write whole numbers
+      up to hundreds of millions in words.
+    </p>
+  </introduction>
+
+
+  <!-- LEARNER-CENTRED ACTIVITY -->
+
+  <!-- UNDERSTANDING NUMBER PERIODS -->
+
+  <subsubsection xml:id="subsubsec-reading-periods">
+
+    <title>Understanding Number Periods</title>
+
+    <activity xml:id="act-numbers-words">
+
+    <title>Activity 1: Numbers Around Us</title>
+
+    <statement>
+
+      <p>
+        Work in groups of four learners.
+      </p>
+
+      <p>
+        Materials required:
+      </p>
+
+      <p><ul>
+        <li>Old newspapers or magazines</li>
+        <li>Cardboard or manila paper</li>
+        <li>Exercise books</li>
+        <li>Pencils or marker pens</li>
+      </ul>
+
+      </p><p>
+        Follow these instructions:
+      </p>
+
+      <p><ol>
+
+        <li>
+          Find five large numbers from
+          newspapers, advertisements
+          or other available materials.
+        </li>
+
+        <li>
+          Write each number on a
+          separate piece of cardboard.
+        </li>
+
+        <li>
+          Read each number aloud
+          to your group members.
+        </li>
+
+        <li>
+          Write the numbers in words
+          in your exercise book.
+        </li>
+
+        <li>
+          Exchange your work with
+          another group for checking.
+        </li>
+
+        <li>
+          Discuss any differences
+          in how the numbers were written.
+        </li>
+
+      </ol>
+
+      </p><p>
+        If newspapers are unavailable,
+        use these numbers:
+        <m>245678</m>,
+        <m>3040506</m>,
+        <m>72015040</m> and
+        <m>508006120</m>.
+      </p>
+
+    </statement>
+
+  </activity>
+
+
+  <p>
+      To read large numbers correctly,
+      we divide them into groups
+      of three digits, starting
+      from the right.
+    </p>
+
+    <p>
+      Consider the number
+      <m>425,316,208</m>.
+    </p>
+
+    <table xml:id="table-reading-periods">
+
+      <title>Number Periods</title>
+
+      <tabular>
+
+        <row header="yes">
+          <cell>Millions</cell>
+          <cell>Thousands</cell>
+          <cell>Ones</cell>
+        </row>
+
+        <row>
+          <cell>425</cell>
+          <cell>316</cell>
+          <cell>208</cell>
+        </row>
+
+      </tabular>
+
+    </table>
+
+    <p>
+      The number is read as:
+    </p>
+
+    <p>
+      <em>
+        Four hundred and twenty-five million,
+        three hundred and sixteen thousand,
+        two hundred and eight.
+      </em>
+    </p>
+
+    <p>
+      Notice that each group is read
+      separately before combining
+      the groups into one number.
+    </p>
+
+  </subsubsection>
+
+
+  <!-- WORKED EXAMPLES -->
+
+  <subsubsection xml:id="subsubsec-words-examples">
+
+    <title>Worked Examples</title>
+
+    <example xml:id="example-words-1">
+
+      <statement>
+        <p>
+          Write <m>63,405,218</m>
+          in words.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Separate the number into periods:
+        </p>
+
+        <p><ul>
+          <li>Millions: 63</li>
+          <li>Thousands: 405</li>
+          <li>Ones: 218</li>
+        </ul>
+
+        </p><p>
+          Therefore, the number is:
+        </p>
+
+        <p>
+          <em>
+            Sixty-three million,
+            four hundred and five thousand,
+            two hundred and eighteen.
+          </em>
+        </p>
+
+      </solution>
+
+    </example>
+
+
+    <example xml:id="example-words-2">
+
+      <statement>
+        <p>
+          Write <m>507,040,009</m>
+          in words.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Separate the number into periods:
+        </p>
+
+        <p><ul>
+          <li>Millions: 507</li>
+          <li>Thousands: 040</li>
+          <li>Ones: 009</li>
+        </ul>
+
+        </p><p>
+          Therefore, the number is:
+        </p>
+
+        <p>
+          <em>
+            Five hundred and seven million,
+            forty thousand and nine.
+          </em>
+        </p>
+
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- PRACTICE EXERCISES -->
+
+  <subsubsection xml:id="subsubsec-words-practice">
+
+    <title>Practice Exercises</title>
+
+    <exercise xml:id="ex-words-1">
+
+      <statement>
+        <p>
+          Write <m>84,306,215</m>
+          in words.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Eighty-four million,
+          three hundred and six thousand,
+          two hundred and fifteen.
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="ex-words-2">
+
+      <statement>
+        <p>
+          Write <m>609,020,104</m>
+          in words.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Six hundred and nine million,
+          twenty thousand,
+          one hundred and four.
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="ex-words-3">
+
+      <statement>
+        <p>
+          A fictional county development
+          project has a budget of
+          KSh 325,450,000.
+
+          Write this amount in words.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Three hundred and twenty-five
+          million, four hundred and
+          fifty thousand Kenya shillings.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsubsection>
+
+</subsection>
+<!-- ROUNDING OFF WHOLE NUMBERS -->
+
+<subsection xml:id="subsec-rounding-whole-numbers">
+
+  <title>Rounding Off Whole Numbers</title>
+
+  <introduction>
+    <p>
+      In everyday life, we sometimes use
+      approximate numbers instead of exact
+      numbers.
+
+      Rounding off helps us estimate quantities,
+      communicate large numbers and make
+      reasonable decisions.
+    </p>
+  </introduction>
+
+
+  <!-- LEARNER-CENTRED ACTIVITY -->
+
+  <!-- DISCOVERING ROUNDING RULES -->
+
+  <subsubsection xml:id="subsubsec-rounding-rules">
+
+    <title>Understanding Rounding Rules</title>
+
+    <activity xml:id="act-rounding-number-line">
+
+    <title>Activity 1: Discovering Rounding Using a Number Line</title>
+
+    <statement>
+
+      <p>
+        Work in groups of four learners.
+      </p>
+
+      <p>Materials required:</p>
+
+      <p><ul>
+        <li>Cardboard or manila paper</li>
+        <li>A ruler or straight stick</li>
+        <li>Pencils or marker pens</li>
+        <li>Small number cards</li>
+      </ul>
+
+      </p><p>Follow these instructions:</p>
+
+      <p><ol>
+        <li>
+          Draw a number line from 0 to 100.
+        </li>
+
+        <li>
+          Mark the numbers 0, 10, 20, 30,
+          40, 50, 60, 70, 80, 90 and 100
+          at equal intervals.
+        </li>
+
+        <li>
+          Prepare number cards showing
+          23, 36, 45, 62, 78 and 94.
+        </li>
+
+        <li>
+          Place each card at its approximate
+          position on the number line.
+        </li>
+
+        <li>
+          Identify the nearest multiple
+          of ten for each number.
+        </li>
+
+        <li>
+          Discuss what happens when a number
+          lies exactly halfway between
+          two multiples of ten.
+        </li>
+      </ol>
+
+      </p><p>
+        Record your findings and present
+        them to the class.
+      </p>
+
+    </statement>
+
+  </activity>
+
+
+  <p>
+      To round a whole number to a specified
+      place value, examine the digit immediately
+      to the right of that place.
+    </p>
+
+    <p><ol>
+      <li>
+        If the digit is less than 5,
+        retain the digit in the rounding
+        position.
+      </li>
+
+      <li>
+        If the digit is 5 or greater,
+        increase the digit in the rounding
+        position by one.
+      </li>
+
+      <li>
+        Replace all digits to the right
+        with zeros.
+      </li>
+    </ol>
+
+    </p><example xml:id="example-rounding-thousands">
+
+      <statement>
+        <p>
+          Round <m>47,638</m> to the
+          nearest thousand.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The thousands digit is 7.
+          The hundreds digit is 6.
+        </p>
+
+        <p>
+          Since 6 is greater than 5,
+          increase 7 to 8.
+        </p>
+
+        <p><md>
+          47,638 \approx 48,000
+        </md></p></solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- ROUNDING LARGE NUMBERS -->
+
+  <subsubsection xml:id="subsubsec-rounding-millions">
+
+    <title>Rounding Numbers up to Hundreds of Millions</title>
+
+    <p>
+      The same rounding rules apply
+      to large whole numbers.
+    </p>
+
+    <example xml:id="example-rounding-millions">
+
+      <statement>
+        <p>
+          Round <m>364,782,519</m>
+          to the nearest hundred million.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          The hundreds of millions digit is 3.
+        </p>
+
+        <p>
+          The tens of millions digit is 6.
+        </p>
+
+        <p>
+          Since 6 is greater than 5,
+          increase 3 to 4.
+        </p>
+
+        <p><md>
+          364,782,519 \approx 400,000,000
+        </md></p></solution>
+
+    </example>
+
+
+    <example xml:id="example-rounding-ten-millions">
+
+      <statement>
+        <p>
+          Round <m>728,456,210</m>
+          to the nearest ten million.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          The tens of millions digit is 2.
+          The millions digit is 8.
+        </p>
+
+        <p>
+          Since 8 is greater than 5,
+          increase 2 to 3.
+        </p>
+
+        <p><md>
+          728,456,210 \approx 730,000,000
+        </md></p></solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- REAL-LIFE APPLICATION -->
+
+  <subsubsection xml:id="subsubsec-rounding-applications">
+
+    <title>Applying Rounding in Real Life</title>
+
+    <activity xml:id="act-rounding-budget">
+
+      <title>Activity 2: Estimating a Development Budget</title>
+
+      <statement>
+
+        <p>
+          A fictional county has allocated
+          the following amounts to
+          development projects.
+        </p>
+
+        <table xml:id="table-rounding-budget">
+
+          <title>Development Budget</title>
+
+          <tabular>
+
+            <row header="yes">
+              <cell>Project</cell>
+              <cell>Budget (KSh)</cell>
+            </row>
+
+            <row>
+              <cell>Road Construction</cell>
+              <cell>245,678,900</cell>
+            </row>
+
+            <row>
+              <cell>School Infrastructure</cell>
+              <cell>178,450,000</cell>
+            </row>
+
+            <row>
+              <cell>Water Supply</cell>
+              <cell>326,780,500</cell>
+            </row>
+
+          </tabular>
+
+        </table>
+
+        <p>
+          Working in groups:
+        </p>
+
+        <p><ol>
+          <li>
+            Round each budget to the
+            nearest million.
+          </li>
+
+          <li>
+            Round each budget to the
+            nearest ten million.
+          </li>
+
+          <li>
+            Estimate the total budget
+            using your rounded figures.
+          </li>
+
+          <li>
+            Explain why rounded figures
+            may be useful when presenting
+            financial information.
+          </li>
+
+          <li>
+            Discuss why exact figures
+            are still necessary when
+            making payments.
+          </li>
+        </ol>
+
+      </p></statement>
+
+    </activity>
+
+  </subsubsection>
+
+
+  <!-- PRACTICE EXERCISES -->
+
+  <subsubsection xml:id="subsubsec-rounding-practice">
+
+    <title>Practice Exercises</title>
+
+    <exercise xml:id="ex-rounding-1">
+
+      <statement>
+        <p>
+          Round <m>86,749</m>
+          to the nearest thousand.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>87,000</m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="ex-rounding-2">
+
+      <statement>
+        <p>
+          Round <m>456,782,319</m>
+          to the nearest ten million.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>460,000,000</m>
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="ex-rounding-3">
+
+      <statement>
+        <p>
+          Round <m>749,562,180</m>
+          to the nearest hundred million.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>700,000,000</m>
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsubsection>
+
+</subsection>
+<!-- NATURAL NUMBERS -->
+
+<subsection xml:id="subsec-natural-numbers">
+
+  <title>Natural Numbers</title>
+
+  <introduction>
+    <p>
+      Natural numbers are the numbers we use
+      when counting objects.
+
+      They include
+      <m>1,2,3,4,5,\ldots</m>.
+
+      In this subsection, you will investigate
+      even numbers, odd numbers and prime numbers.
+    </p>
+  </introduction>
+
+
+  <!-- EVEN NUMBERS -->
+
+  <subsubsection xml:id="subsubsec-even-numbers">
+
+    <title>Even Numbers</title>
+
+    <activity xml:id="act-even-numbers">
+
+      <title>Activity 1: Discovering Even Numbers</title>
+
+      <statement>
+
+        <p>
+          Work in groups of four learners.
+        </p>
+
+        <p>
+          Materials required:
+        </p>
+
+        <p><ul>
+          <li>20 bottle tops or beans</li>
+          <li>Cardboard</li>
+          <li>Pencil and exercise book</li>
+        </ul>
+
+        </p><p>
+          Follow these instructions:
+        </p>
+
+        <p><ol>
+          <li>
+            Collect 20 bottle tops.
+          </li>
+
+          <li>
+            Arrange 2 bottle tops into pairs.
+          </li>
+
+          <li>
+            Repeat the activity using
+            4, 6, 8, 10 and 12 bottle tops.
+          </li>
+
+          <li>
+            Observe whether any bottle top
+            remains without a partner.
+          </li>
+
+          <li>
+            Record your observations.
+          </li>
+        </ol>
+
+        </p><p>
+          Discuss:
+        </p>
+
+        <p><ol>
+          <li>
+            What do you notice about
+            the numbers 2, 4, 6, 8, 10 and 12?
+          </li>
+
+          <li>
+            Can each number be divided
+            into two equal groups?
+          </li>
+
+          <li>
+            What other numbers have
+            the same property?
+          </li>
+        </ol>
+
+      </p></statement>
+
+    </activity>
+
+    <p>
+      An even number is a whole number
+      that is divisible by 2 without
+      leaving a remainder.
+    </p>
+
+    <p>
+      Examples include
+      <m>0,2,4,6,8,10,12,\ldots</m>.
+    </p>
+
+    <example xml:id="example-even-number">
+
+      <statement>
+        <p>
+          Determine whether 348 is
+          an even number.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The last digit of 348 is 8.
+
+          Since 8 is even,
+          348 is an even number.
+        </p>
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- ODD NUMBERS -->
+
+  <subsubsection xml:id="subsubsec-odd-numbers">
+
+    <title>Odd Numbers</title>
+
+    <activity xml:id="act-odd-numbers">
+
+      <title>Activity 2: Discovering Odd Numbers</title>
+
+      <statement>
+
+        <p>
+          Work in pairs.
+        </p>
+
+        <p>
+          Materials required:
+        </p>
+
+        <p><ul>
+          <li>15 stones or bottle tops</li>
+          <li>Exercise book</li>
+          <li>Pencil</li>
+        </ul>
+
+        </p><p>
+          Follow these instructions:
+        </p>
+
+        <p><ol>
+          <li>
+            Arrange 3 stones into pairs.
+          </li>
+
+          <li>
+            Repeat using 5, 7, 9,
+            11 and 13 stones.
+          </li>
+
+          <li>
+            Count the stones that remain
+            without a partner.
+          </li>
+
+          <li>
+            Record your observations.
+          </li>
+        </ol>
+
+        </p><p>
+          Discuss why one stone remains
+          unpaired in each arrangement.
+        </p>
+
+      </statement>
+
+    </activity>
+
+    <p>
+      An odd number is a whole number
+      that is not divisible by 2
+      without leaving a remainder.
+    </p>
+
+    <p>
+      Examples include
+      <m>1,3,5,7,9,11,13,\ldots</m>.
+    </p>
+
+    <example xml:id="example-odd-number">
+
+      <statement>
+        <p>
+          Determine whether 457
+          is an odd number.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The last digit is 7.
+
+          Since 7 is odd,
+          457 is an odd number.
+        </p>
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- PRIME NUMBERS -->
+
+  <subsubsection xml:id="subsubsec-prime-numbers">
+
+    <title>Prime Numbers</title>
+
+    <activity xml:id="act-prime-numbers">
+
+      <title>Activity 3: Discovering Prime Numbers</title>
+
+      <statement>
+
+        <p>
+          Work in groups of four learners.
+        </p>
+
+        <p>
+          Materials required:
+        </p>
+
+        <p><ul>
+          <li>Cardboard or manila paper</li>
+          <li>Pencils or marker pens</li>
+          <li>Beans or bottle tops</li>
+        </ul>
+
+        </p><p>
+          Follow these instructions:
+        </p>
+
+        <p><ol>
+          <li>
+            Draw a number chart
+            from 1 to 50.
+          </li>
+
+          <li>
+            Cross out the number 1.
+          </li>
+
+          <li>
+            Circle 2 and cross out
+            its multiples greater than 2.
+          </li>
+
+          <li>
+            Circle 3 and cross out
+            its multiples greater than 3.
+          </li>
+
+          <li>
+            Repeat the process for
+            5 and 7.
+          </li>
+
+          <li>
+            Identify the numbers
+            that remain uncrossed.
+          </li>
+        </ol>
+
+        </p><p>
+          Discuss:
+        </p>
+
+        <p><ol>
+          <li>
+            What do you notice about
+            the remaining numbers?
+          </li>
+
+          <li>
+            How many factors does
+            each remaining number have?
+          </li>
+
+          <li>
+            Why is 1 not a prime number?
+          </li>
+
+          <li>
+            Why is 2 the only
+            even prime number?
+          </li>
+        </ol>
+
+      </p></statement>
+
+    </activity>
+
+    <p>
+      A prime number is a natural number
+      greater than 1 that has exactly
+      two positive factors:
+      1 and itself.
+    </p>
+
+    <p>
+      Examples of prime numbers include
+      <m>2,3,5,7,11,13,17,19,\ldots</m>.
+    </p>
+
+    <example xml:id="example-prime-number">
+
+      <statement>
+        <p>
+          Determine whether 29
+          is a prime number.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The only positive factors
+          of 29 are 1 and 29.
+        </p>
+
+        <p>
+          Therefore, 29 is a prime number.
+        </p>
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- PRACTICE EXERCISES -->
+
+  <subsubsection xml:id="subsubsec-natural-practice">
+
+    <title>Practice Exercises</title>
+
+    <exercise xml:id="ex-natural-1">
+
+      <statement>
+        <p>
+          List all even numbers
+          between 20 and 40.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>22,24,26,28,30,32,34,36,38</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+    <exercise xml:id="ex-natural-2">
+
+      <statement>
+        <p>
+          List all odd numbers
+          between 15 and 30.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>17,19,21,23,25,27,29</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+    <exercise xml:id="ex-natural-3">
+
+      <statement>
+        <p>
+          Identify all prime numbers
+          between 10 and 30.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>11,13,17,19,23,29</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+    <exercise xml:id="ex-natural-4">
+
+      <statement>
+        <p>
+          Explain why 1 is not
+          a prime number.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The number 1 has only one
+          positive factor.
+
+          A prime number must have
+          exactly two positive factors.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsubsection>
+
+</subsection>
+<!-- OPERATIONS ON WHOLE NUMBERS -->
+
+<subsection xml:id="subsec-whole-operations">
+
+  <title>Operations on Whole Numbers</title>
+
+  <introduction>
+    <p>
+      Whole numbers can be added, subtracted,
+      multiplied and divided to solve
+      problems in everyday life.
+    </p>
+
+    <p>
+      In this subsection, you will explore
+      these operations through practical
+      activities and mathematical investigations.
+    </p>
+  </introduction>
+
+
+  <!-- ADDITION -->
+
+  <subsubsection xml:id="subsubsec-whole-addition">
+
+    <title>Addition of Whole Numbers</title>
+
+    <p>
+      Addition involves combining two or
+      more quantities to obtain a total.
+    </p>
+
+    <activity xml:id="act-whole-addition">
+
+      <title>Activity 1: Investigating School Supplies</title>
+
+      <statement>
+
+        <p>
+          Work in groups of four learners.
+        </p>
+
+        <p>
+          Materials required:
+        </p>
+
+        <p><ul>
+          <li>Exercise books</li>
+          <li>Cardboard or manila paper</li>
+          <li>Pencils</li>
+          <li>Locally prepared number cards</li>
+        </ul>
+
+        </p><p>
+          A school receives the following
+          exercise books:
+        </p>
+
+        <table xml:id="table-addition-supplies">
+
+          <title>Exercise Books Received</title>
+
+          <tabular>
+
+            <row header="yes">
+              <cell>Delivery</cell>
+              <cell>Number of Books</cell>
+            </row>
+
+            <row>
+              <cell>Monday</cell>
+              <cell>1,245</cell>
+            </row>
+
+            <row>
+              <cell>Tuesday</cell>
+              <cell>2,368</cell>
+            </row>
+
+            <row>
+              <cell>Wednesday</cell>
+              <cell>1,587</cell>
+            </row>
+
+          </tabular>
+
+        </table>
+
+        <p>
+          Using the information above:
+        </p>
+
+        <p><ol>
+          <li>
+            Estimate the total number
+            of exercise books received.
+          </li>
+
+          <li>
+            Calculate the exact total.
+          </li>
+
+          <li>
+            Compare your answer
+            with your estimate.
+          </li>
+
+          <li>
+            Explain the method
+            your group used.
+          </li>
+
+          <li>
+            Discuss why accurate addition
+            is important when managing
+            school resources.
+          </li>
+        </ol>
+
+      </p></statement>
+
+    </activity>
+
+
+    <example xml:id="example-whole-addition">
+
+      <statement>
+        <p>
+          Calculate the total number
+          of exercise books received
+          during the three days.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          Add the three quantities:
+        </p>
+
+        <p><md>
+          1245 + 2368 + 1587 = 5200
+        </md></p><p>
+          Therefore, the school received
+          5,200 exercise books.
+        </p>
+
+      </solution>
+
+    </example>
+
+
+    <exercise xml:id="ex-whole-addition-1">
+
+      <statement>
+        <p>
+          A farmer harvested 2,475 kg
+          of maize in one season and
+          3,685 kg in another season.
+
+          Calculate the total mass
+          of maize harvested.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          <m>2475 + 3685 = 6160</m>
+        </p>
+
+        <p>
+          Total mass = 6,160 kg.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsubsection>
+<!-- SUBTRACTION OF WHOLE NUMBERS -->
+
+<subsubsection xml:id="subsubsec-whole-subtraction">
+
+  <title>Subtraction of Whole Numbers</title>
+
+  <p>
+    Subtraction involves finding the difference
+    between two quantities or determining
+    how much remains after taking away
+    a given quantity.
+  </p>
+
+  <!-- LEARNER-CENTRED ACTIVITY -->
+
+  <activity xml:id="act-whole-subtraction">
+
+    <title>Activity 2: Managing School Resources</title>
+
+    <statement>
+
+      <p>
+        Work in groups of four learners.
+      </p>
+
+      <p>Materials required:</p>
+
+      <p><ul>
+        <li>Exercise books</li>
+        <li>Cardboard or manila paper</li>
+        <li>Pencils</li>
+        <li>Locally prepared number cards</li>
+      </ul>
+
+      </p><p>
+        A school received 5,200 exercise books
+        at the beginning of the term.
+      </p>
+
+      <p>
+        The books were distributed as follows:
+      </p>
+
+      <table xml:id="table-subtraction-supplies">
+
+        <title>Distribution of Exercise Books</title>
+
+        <tabular>
+
+          <row header="yes">
+            <cell>Grade</cell>
+            <cell>Books Distributed</cell>
+          </row>
+
+          <row>
+            <cell>Grade 7</cell>
+            <cell>1,245</cell>
+          </row>
+
+          <row>
+            <cell>Grade 8</cell>
+            <cell>1,368</cell>
+          </row>
+
+          <row>
+            <cell>Grade 9</cell>
+            <cell>1,587</cell>
+          </row>
+
+        </tabular>
+
+      </table>
+
+      <p>
+        Discuss and complete the following tasks:
+      </p>
+
+      <p><ol>
+
+        <li>
+          Estimate the total number
+          of exercise books distributed.
+        </li>
+
+        <li>
+          Calculate the exact number
+          of books distributed.
+        </li>
+
+        <li>
+          Determine how many books remain
+          in the school store.
+        </li>
+
+        <li>
+          Use a different method to
+          verify your answer.
+        </li>
+
+        <li>
+          Explain why accurate stock
+          records are important
+          in school management.
+        </li>
+
+      </ol>
+
+    </p></statement>
+
+  </activity>
+
+
+  <!-- MATHEMATICAL EXPLANATION -->
+
+  <p>
+    When subtracting whole numbers,
+    digits should be arranged according
+    to their place values.
+  </p>
+
+  <p>
+    We begin subtracting from the ones
+    column and proceed towards the left.
+  </p>
+
+  <p>
+    Where necessary, we regroup
+    from the next higher place value.
+  </p>
+
+
+  <!-- WORKED EXAMPLE -->
+
+  <example xml:id="example-whole-subtraction">
+
+    <statement>
+
+      <p>
+        A school received 5,200 exercise books.
+
+        If 4,200 books were distributed,
+        calculate the number remaining.
+      </p>
+
+    </statement>
+
+    <solution>
+
+      <p>
+        Number of books received = 5,200.
+      </p>
+
+      <p>
+        Number of books distributed = 4,200.
+      </p>
+
+      <p>
+        Number remaining:
+      </p>
+
+      <p><md>
+        5200 - 4200 = 1000
+      </md></p><p>
+        Therefore, 1,000 exercise books remain.
+      </p>
+
+    </solution>
+
+  </example>
+
+
+  <!-- SUBTRACTION WITH REGROUPING -->
+
+  <example xml:id="example-subtraction-regrouping">
+
+    <statement>
+
+      <p>
+        Calculate <m>7032 - 4587</m>.
+      </p>
+
+    </statement>
+
+    <solution>
+
+      <p>
+        Arrange the digits according
+        to their place values.
+      </p>
+
+      <p>
+        Regroup where necessary,
+        beginning from the ones column.
+      </p>
+
+      <p><md>
+        7032 - 4587 = 2445
+      </md></p><p>
+        Check the answer using addition:
+      </p>
+
+      <p><md>
+        2445 + 4587 = 7032
+      </md></p><p>
+        Therefore, the answer is
+        <m>2445</m>.
+      </p>
+
+    </solution>
+
+  </example>
+
+
+  <!-- PRACTICE EXERCISES -->
+
+  <exercise xml:id="ex-whole-subtraction-1">
+
+    <statement>
+
+      <p>
+        A farmer harvested 8,750 kg
+        of maize and sold 5,685 kg.
+
+        Calculate the mass of maize remaining.
+      </p>
+
+    </statement>
+
+    <answer>
+
+      <p><md>
+        8750 - 5685 = 3065
+      </md></p><p>
+        The farmer has 3,065 kg
+        of maize remaining.
+      </p>
+
+    </answer>
+
+  </exercise>
+
+
+  <exercise xml:id="ex-whole-subtraction-2">
+
+    <statement>
+
+      <p>
+        A trader had KSh 45,000.
+
+        After purchasing goods worth
+        KSh 28,750, how much money remained?
+      </p>
+
+    </statement>
+
+    <answer>
+
+      <p><md>
+        45000 - 28750 = 16250
+      </md></p><p>
+        The trader remained with
+        KSh 16,250.
+      </p>
+
+    </answer>
+
+  </exercise>
+
+
+  <!-- CHALLENGE QUESTION -->
+
+  <exercise xml:id="ex-whole-subtraction-challenge">
+
+    <title>Challenge: School Library</title>
+
+    <statement>
+
+      <p>
+        A school library had 12,500 books.
+
+        During the year, 3,475 books
+        were borrowed and 1,250 books
+        were returned.
+
+        Assuming no other changes
+        occurred, calculate the number
+        of books currently in the library.
+      </p>
+
+    </statement>
+
+    <answer>
+
+      <p>
+        Books remaining after borrowing:
+      </p>
+
+      <p><md>
+        12500 - 3475 = 9025
+      </md></p><p>
+        Add the returned books:
+      </p>
+
+      <p><md>
+        9025 + 1250 = 10275
+      </md></p><p>
+        Therefore, 10,275 books
+        are currently in the library.
+      </p>
+
+    </answer>
+
+  </exercise>
+
+</subsubsection>
+<!-- MULTIPLICATION OF WHOLE NUMBERS -->
+
+<subsubsection xml:id="subsubsec-whole-multiplication">
+
+  <title>Multiplication of Whole Numbers</title>
+
+  <p>
+    Multiplication is a mathematical operation
+    used to find the total of equal groups.
+
+    It can be represented using repeated
+    addition, arrays and mathematical symbols.
+  </p>
+
+  <!-- ACTIVITY 1 -->
+
+  <activity xml:id="act-multiplication-groups">
+
+    <title>Activity 1: Exploring Equal Groups</title>
+
+    <statement>
+
+      <p>
+        Work in groups of four learners.
+      </p>
+
+      <p>Materials required:</p>
+
+      <p><ul>
+        <li>30 beans, stones or bottle tops</li>
+        <li>Cardboard or manila paper</li>
+        <li>Exercise books</li>
+        <li>Pencils</li>
+      </ul>
+
+      </p><p>Follow these instructions:</p>
+
+      <p><ol>
+        <li>
+          Arrange 12 bottle tops into
+          3 equal groups.
+        </li>
+
+        <li>
+          Count the bottle tops in each group.
+        </li>
+
+        <li>
+          Write a repeated addition statement
+          representing the arrangement.
+        </li>
+
+        <li>
+          Express the repeated addition
+          as a multiplication statement.
+        </li>
+
+        <li>
+          Rearrange the same 12 bottle tops
+          into 4 equal groups.
+        </li>
+
+        <li>
+          Compare the two arrangements
+          and discuss your observations.
+        </li>
+      </ol>
+
+      </p><p>Discuss:</p>
+
+      <p><ol>
+        <li>
+          How many bottle tops are in
+          each group in the first arrangement?
+        </li>
+
+        <li>
+          How can repeated addition
+          represent multiplication?
+        </li>
+
+        <li>
+          Does changing the arrangement
+          change the total number
+          of bottle tops?
+        </li>
+
+        <li>
+          What relationship can you identify
+          between 3 times 4 and 4 times 3?
+        </li>
+      </ol>
+
+    </p></statement>
+
+  </activity>
+
+
+  <!-- MATHEMATICAL DISCOVERY -->
+
+  <p>
+    Consider 3 groups containing
+    4 objects each.
+  </p>
+
+  <p><md>
+    4 + 4 + 4 = 12
+  </md></p><p>
+    Using multiplication:
+  </p>
+
+  <p><md>
+    3 \times 4 = 12
+  </md></p><p>
+    Similarly:
+  </p>
+
+  <p><md>
+    4 \times 3 = 12
+  </md></p><p>
+    This illustrates the commutative
+    property of multiplication.
+  </p>
+
+
+  <!-- ACTIVITY 2 -->
+
+  <activity xml:id="act-multiplication-farming">
+
+    <title>Activity 2: Planning a Vegetable Garden</title>
+
+    <statement>
+
+      <p>
+        A school agriculture club plans
+        to establish a vegetable garden.
+      </p>
+
+      <p>
+        The learners intend to plant
+        18 rows of vegetables,
+        with 24 seedlings in each row.
+      </p>
+
+      <p>
+        Work in groups using squared paper
+        or a grid drawn on cardboard.
+      </p>
+
+      <p><ol>
+        <li>
+          Draw a smaller model showing
+          3 rows of 4 seedlings.
+        </li>
+
+        <li>
+          Explain how multiplication
+          helps determine the total
+          number of seedlings.
+        </li>
+
+        <li>
+          Calculate the number of seedlings
+          required for 18 rows.
+        </li>
+
+        <li>
+          If each seedling costs KSh 5,
+          calculate the total cost.
+        </li>
+
+        <li>
+          Suggest how the school
+          could reduce the cost
+          of establishing the garden.
+        </li>
+      </ol>
+
+    </p></statement>
+
+  </activity>
+
+
+  <!-- WORKED EXAMPLE 1 -->
+
+  <example xml:id="example-multiplication-garden">
+
+    <statement>
+      <p>
+        A school plants 18 rows of vegetables
+        with 24 seedlings in each row.
+
+        Calculate the total number
+        of seedlings planted.
+      </p>
+    </statement>
+
+    <solution>
+
+      <p>
+        Number of rows = 18.
+      </p>
+
+      <p>
+        Seedlings per row = 24.
+      </p>
+
+      <p><md>
+        18 \times 24 = 432
+      </md></p><p>
+        Therefore, 432 seedlings
+        are required.
+      </p>
+
+    </solution>
+
+  </example>
+
+
+  <!-- MULTIPLICATION OF LARGE NUMBERS -->
+
+  <example xml:id="example-large-multiplication">
+
+    <statement>
+      <p>
+        Calculate <m>2456 \times 32</m>.
+      </p>
+    </statement>
+
+    <solution>
+
+      <p>
+        Express 32 as the sum of
+        30 and 2.
+      </p>
+
+      <p><md>
+        2456 \times 32
+        = 2456 \times (30+2)
+      </md></p><p>
+        Apply the distributive property.
+      </p>
+
+      <p><md>
+        = (2456 \times 30)
+        + (2456 \times 2)
+      </md></p><p><md>
+        = 73680 + 4912
+      </md></p><p><md>
+        = 78592
+      </md></p><p>
+        Therefore, the answer is
+        <m>78592</m>.
+      </p>
+
+    </solution>
+
+  </example>
+
+
+  <!-- PRACTICE EXERCISES -->
+
+  <exercise xml:id="ex-whole-multiplication-1">
+
+    <statement>
+      <p>
+        A farmer plants 35 rows of maize,
+        with 28 plants in each row.
+
+        Calculate the total number
+        of maize plants.
+      </p>
+    </statement>
+
+    <answer>
+      <p><md>
+        35 \times 28 = 980
+      </md></p><p>
+        Total = 980 maize plants.
+      </p>
+    </answer>
+
+  </exercise>
+
+
+  <exercise xml:id="ex-whole-multiplication-2">
+
+    <statement>
+      <p>
+        A school purchases 48 boxes
+        of exercise books.
+
+        Each box contains 36 books.
+
+        Calculate the total number
+        of exercise books purchased.
+      </p>
+    </statement>
+
+    <answer>
+      <p><md>
+        48 \times 36 = 1728
+      </md></p></answer>
+
+  </exercise>
+
+
+  <!-- CHALLENGE QUESTION -->
+
+  <exercise xml:id="ex-multiplication-challenge">
+
+    <title>Challenge: School Tree Planting Project</title>
+
+    <statement>
+
+      <p>
+        A school environmental club
+        plans to plant 125 trees.
+
+        Each tree requires 4 litres
+        of water every day.
+      </p>
+
+      <p><ol>
+        <li>
+          Calculate the total amount
+          of water required daily.
+        </li>
+
+        <li>
+          Determine the amount of water
+          required for 30 days.
+        </li>
+
+        <li>
+          If water is stored in
+          250-litre tanks, determine
+          the number of full tanks
+          required for the 30 days.
+        </li>
+      </ol>
+
+    </p></statement>
+
+    <answer>
+
+      <p>
+        Daily water requirement:
+      </p>
+
+      <p><md>
+        125 \times 4 = 500
+      </md></p><p>
+        Water required for 30 days:
+      </p>
+
+      <p><md>
+        500 \times 30 = 15000
+      </md></p><p>
+        Number of tanks:
+      </p>
+
+      <p><md>
+        15000 \div 250 = 60
+      </md></p><p>
+        Therefore, 60 full tanks
+        are required.
+      </p>
+
+    </answer>
+
+  </exercise>
+
+</subsubsection>
+<!-- DIVISION OF WHOLE NUMBERS -->
+
+<subsubsection xml:id="subsubsec-whole-division">
+
+  <title>Division of Whole Numbers</title>
+
+  <p>
+    Division involves sharing a quantity
+    equally or determining how many equal
+    groups can be formed from a quantity.
+  </p>
+
+  <!-- ACTIVITY 1: EQUAL SHARING -->
+
+  <activity xml:id="act-division-sharing">
+
+    <title>Activity 1: Sharing Equally</title>
+
+    <statement>
+
+      <p>
+        Work in groups of four learners.
+      </p>
+
+      <p>Materials required:</p>
+
+      <p><ul>
+        <li>24 beans, stones or bottle tops</li>
+        <li>Four small containers</li>
+        <li>Exercise books and pencils</li>
+      </ul>
+
+      </p><p>Follow these instructions:</p>
+
+      <p><ol>
+        <li>
+          Collect 24 bottle tops.
+        </li>
+
+        <li>
+          Share them equally among
+          four containers.
+        </li>
+
+        <li>
+          Count the bottle tops
+          in each container.
+        </li>
+
+        <li>
+          Write a division statement
+          representing your arrangement.
+        </li>
+
+        <li>
+          Rearrange the 24 bottle tops
+          into six equal groups.
+        </li>
+
+        <li>
+          Compare your two arrangements.
+        </li>
+      </ol>
+
+      </p><p>Discuss:</p>
+
+      <p><ol>
+        <li>
+          How many bottle tops are
+          in each of the four containers?
+        </li>
+
+        <li>
+          How many are in each group
+          when six groups are formed?
+        </li>
+
+        <li>
+          How is division related
+          to multiplication?
+        </li>
+      </ol>
+
+    </p></statement>
+
+  </activity>
+
+  <p>
+    When 24 objects are shared equally
+    among four groups:
+  </p>
+
+  <p><md>
+    24 \div 4 = 6
+  </md></p><p>
+    We can check using multiplication:
+  </p>
+
+  <p><md>
+    6 \times 4 = 24
+  </md></p><!-- ACTIVITY 2: REMAINDERS -->
+
+  <activity xml:id="act-division-remainders">
+
+    <title>Activity 2: Investigating Remainders</title>
+
+    <statement>
+
+      <p>
+        Work in pairs using 23 bottle tops.
+      </p>
+
+      <p><ol>
+        <li>
+          Share the bottle tops equally
+          among four groups.
+        </li>
+
+        <li>
+          Count the bottle tops
+          in each group.
+        </li>
+
+        <li>
+          Identify how many remain
+          unshared.
+        </li>
+
+        <li>
+          Repeat using five groups.
+        </li>
+
+        <li>
+          Explain what you notice
+          about the remainders.
+        </li>
+      </ol>
+
+    </p></statement>
+
+  </activity>
+
+  <p>
+    When 23 is divided by 4,
+    the quotient is 5 and
+    the remainder is 3.
+  </p>
+
+  <p><md>
+    23 = 4 \times 5 + 3
+  </md></p><p>
+    A remainder must always be
+    smaller than the divisor.
+  </p>
+
+
+  <!-- LONG DIVISION -->
+
+  <example xml:id="example-whole-long-division">
+
+    <title>Long Division</title>
+
+    <statement>
+      <p>
+        Calculate <m>864 \div 12</m>.
+      </p>
+    </statement>
+
+    <solution>
+
+      <p>
+        Divide 86 by 12.
+        The largest multiple of 12
+        not exceeding 86 is 84.
+      </p>
+
+      <p><md>
+        12 \times 7 = 84
+      </md></p><p>
+        Subtract 84 from 86,
+        leaving 2.
+      </p>
+
+      <p>
+        Bring down the final digit 4,
+        forming 24.
+      </p>
+
+      <p><md>
+        24 \div 12 = 2
+      </md></p><p>
+        Therefore:
+      </p>
+
+      <p><md>
+        864 \div 12 = 72
+      </md></p><p>
+        Check:
+      </p>
+
+      <p><md>
+        72 \times 12 = 864
+      </md></p></solution>
+
+  </example>
+
+
+  <!-- DIVISION OF LARGE NUMBERS -->
+
+  <example xml:id="example-large-division">
+
+    <statement>
+      <p>
+        A cooperative society harvested
+        48,600 kg of maize.
+
+        The maize was packed equally
+        into bags containing 90 kg each.
+
+        Calculate the number of bags.
+      </p>
+    </statement>
+
+    <solution>
+
+      <p>
+        Divide the total mass by
+        the mass per bag.
+      </p>
+
+      <p><md>
+        48600 \div 90 = 540
+      </md></p><p>
+        Therefore, 540 bags are required.
+      </p>
+
+    </solution>
+
+  </example>
+
+
+  <!-- REAL-LIFE APPLICATION -->
+
+  <activity xml:id="act-division-school">
+
+    <title>Activity 3: Distributing Learning Materials</title>
+
+    <statement>
+
+      <p>
+        A school receives 1,248 exercise books
+        to distribute equally among
+        12 classes.
+      </p>
+
+      <p>
+        Work in groups and complete
+        the following tasks.
+      </p>
+
+      <p><ol>
+        <li>
+          Estimate the number of books
+          each class should receive.
+        </li>
+
+        <li>
+          Calculate the exact number
+          using long division.
+        </li>
+
+        <li>
+          Check your answer using
+          multiplication.
+        </li>
+
+        <li>
+          Explain how equal distribution
+          promotes fairness.
+        </li>
+      </ol>
+
+    </p></statement>
+
+  </activity>
+
+
+  <!-- PRACTICE EXERCISES -->
+
+  <exercise xml:id="ex-whole-division-1">
+
+    <statement>
+      <p>
+        Calculate <m>9756 \div 12</m>.
+      </p>
+    </statement>
+
+    <answer>
+      <p><md>
+        9756 \div 12 = 813
+      </md></p></answer>
+
+  </exercise>
+
+
+  <exercise xml:id="ex-whole-division-2">
+
+    <statement>
+      <p>
+        A farmer harvested 7,850 oranges
+        and packed them into boxes
+        containing 24 oranges each.
+
+        Determine the number of full
+        boxes and the oranges remaining.
+      </p>
+    </statement>
+
+    <answer>
+
+      <p><md>
+        7850 = 24 \times 327 + 2
+      </md></p><p>
+        There are 327 full boxes,
+        with 2 oranges remaining.
+      </p>
+
+    </answer>
+
+  </exercise>
+
+
+  <!-- CHALLENGE QUESTION -->
+
+  <exercise xml:id="ex-division-challenge">
+
+    <title>Challenge: School Feeding Programme</title>
+
+    <statement>
+
+      <p>
+        A school has 3,750 kg of maize
+        for its feeding programme.
+
+        Each week, the school uses
+        125 kg of maize.
+      </p>
+
+      <p><ol>
+        <li>
+          Determine how many weeks
+          the maize will last.
+        </li>
+
+        <li>
+          If the school uses 150 kg
+          per week instead, determine
+          how many weeks it will last.
+        </li>
+
+        <li>
+          Explain how changes in
+          weekly consumption affect
+          food planning.
+        </li>
+      </ol>
+
+    </p></statement>
+
+    <answer>
+
+      <p>
+        At 125 kg per week:
+      </p>
+
+      <p><md>
+        3750 \div 125 = 30
+      </md></p><p>
+        At 150 kg per week:
+      </p>
+
+      <p><md>
+        3750 \div 150 = 25
+      </md></p><p>
+        Increasing weekly consumption
+        reduces the number of weeks
+        the maize will last.
+      </p>
+
+    </answer>
+
+  </exercise>
+
+</subsubsection>
+<!-- COMBINED OPERATIONS ON WHOLE NUMBERS -->
+
+<subsubsection xml:id="subsubsec-combined-operations">
+
+  <title>Combined Operations on Whole Numbers</title>
+
+  <p>
+    Combined operations involve using two
+    or more mathematical operations
+    in the same calculation.
+  </p>
+
+  <p>
+    To obtain the correct answer,
+    we follow an agreed order
+    of operations called BODMAS.
+  </p>
+
+
+  <!-- ACTIVITY 1 -->
+
+  <activity xml:id="act-discover-bodmas">
+
+    <title>Activity 1: Investigating the Order of Operations</title>
+
+    <statement>
+
+      <p>
+        Work in groups of four learners.
+      </p>
+
+      <p>Materials required:</p>
+
+      <p><ul>
+        <li>Cardboard or manila paper</li>
+        <li>Locally prepared number cards</li>
+        <li>Pencils and exercise books</li>
+      </ul>
+
+      </p><p>
+        Consider the expression:
+      </p>
+
+      <p><md>
+        12 + 6 \times 3
+      </md></p><p><ol>
+        <li>
+          Calculate the expression
+          by performing addition first.
+        </li>
+
+        <li>
+          Calculate the same expression
+          by performing multiplication first.
+        </li>
+
+        <li>
+          Compare the two answers.
+        </li>
+
+        <li>
+          Discuss why different
+          answers were obtained.
+        </li>
+
+        <li>
+          Suggest a rule that everyone
+          could follow to obtain
+          the same answer.
+        </li>
+      </ol>
+
+    </p></statement>
+
+  </activity>
+
+
+  <!-- BODMAS EXPLANATION -->
+
+  <p>
+    BODMAS helps us determine
+    the correct order of operations.
+  </p>
+
+  <table xml:id="table-bodmas">
+
+    <title>Order of Operations</title>
+
+    <tabular>
+
+      <row header="yes">
+        <cell>Letter</cell>
+        <cell>Meaning</cell>
+      </row>
+
+      <row>
+        <cell>B</cell>
+        <cell>Brackets</cell>
+      </row>
+
+      <row>
+        <cell>O</cell>
+        <cell>Orders (Powers and Roots)</cell>
+      </row>
+
+      <row>
+        <cell>D</cell>
+        <cell>Division</cell>
+      </row>
+
+      <row>
+        <cell>M</cell>
+        <cell>Multiplication</cell>
+      </row>
+
+      <row>
+        <cell>A</cell>
+        <cell>Addition</cell>
+      </row>
+
+      <row>
+        <cell>S</cell>
+        <cell>Subtraction</cell>
+      </row>
+
+    </tabular>
+
+  </table>
+
+  <p>
+    Remember:
+  </p>
+
+  <p><ul>
+    <li>
+      Perform operations inside
+      brackets first.
+    </li>
+
+    <li>
+      Evaluate powers and roots next.
+    </li>
+
+    <li>
+      Perform division and multiplication
+      from left to right.
+    </li>
+
+    <li>
+      Perform addition and subtraction
+      from left to right.
+    </li>
+  </ul>
+
+
+  </p><!-- WORKED EXAMPLE 1 -->
+
+  <example xml:id="example-bodmas-1">
+
+    <statement>
+      <p>
+        Evaluate <m>12 + 6 \times 3</m>.
+      </p>
+    </statement>
+
+    <solution>
+
+      <p>
+        Perform multiplication first.
+      </p>
+
+      <p><md>
+        12 + 6 \times 3
+        = 12 + 18
+      </md></p><p><md>
+        = 30
+      </md></p></solution>
+
+  </example>
+
+
+  <!-- WORKED EXAMPLE 2 -->
+
+  <example xml:id="example-bodmas-2">
+
+    <statement>
+      <p>
+        Evaluate
+        <m>(24 - 8) \div 4 + 6</m>.
+      </p>
+    </statement>
+
+    <solution>
+
+      <p>
+        Begin with the brackets.
+      </p>
+
+      <p><md>
+        (24 - 8) \div 4 + 6
+        = 16 \div 4 + 6
+      </md></p><p>
+        Perform division.
+      </p>
+
+      <p><md>
+        = 4 + 6
+      </md></p><p><md>
+        = 10
+      </md></p></solution>
+
+  </example>
+
+
+  <!-- ACTIVITY 2 -->
+
+<activity xml:id="act-bodmas-market">
+
+  <title>Activity 2: Shopping at the Local Market</title>
+
+  <statement>
+
+    <p>
+      Work in groups of four learners.
+    </p>
+
+    <p>
+      A learner purchases:
+    </p>
+
+    <p><ul>
+      <li>3 exercise books at KSh 80 each</li>
+      <li>2 pens at KSh 25 each</li>
+      <li>1 ruler at KSh 30</li>
+    </ul>
+
+    </p><p>
+      The learner pays KSh 500.
+    </p>
+
+    <p><ol>
+      <li>Calculate the total cost.</li>
+      <li>Determine the change received.</li>
+      <li>
+        Write a single mathematical expression
+        representing the transaction.
+      </li>
+      <li>
+        Explain how BODMAS helps
+        evaluate the expression.
+      </li>
+    </ol>
+
+  </p></statement>
+
+</activity>
+
+<example xml:id="example-bodmas-market">
+
+  <statement>
+    <p>
+      Calculate the change received.
+    </p>
+  </statement>
+
+  <solution>
+
+    <p><md>
+      500 - (3 \times 80 + 2 \times 25 + 30)
+    </md></p><p><md>
+      = 500 - (240 + 50 + 30)
+    </md></p><p><md>
+      = 500 - 320
+    </md></p><p><md>
+      = 180
+    </md></p><p>
+      Therefore, the change is KSh 180.
+    </p>
+
+  </solution>
+
+</example>
+
+</subsubsection>
+
+</subsection>
+
+<!-- NUMBER SEQUENCES -->
+
+<subsection xml:id="subsec-number-sequences">
+
+  <title>Number Sequences</title>
+
+  <introduction>
+    <p>
+      A number sequence is an ordered list
+      of numbers arranged according to
+      a particular rule or pattern.
+    </p>
+
+    <p>
+      In this subsection, you will investigate
+      number patterns, identify missing terms
+      and discover rules governing sequences.
+    </p>
+  </introduction>
+
+
+  <!-- ACTIVITY 1 -->
+
+  <subsubsection xml:id="subsubsec-increasing-sequences">
+
+    <title>Increasing Number Sequences</title>
+
+    <activity xml:id="act-increasing-sequences">
+
+      <title>Activity 1: Discovering Number Patterns</title>
+
+      <statement>
+
+        <p>
+          Work in groups of four learners.
+        </p>
+
+        <p>Materials required:</p>
+
+        <p><ul>
+          <li>30 bottle tops or beans</li>
+          <li>Cardboard or manila paper</li>
+          <li>Exercise books</li>
+          <li>Pencils</li>
+        </ul>
+
+        </p><p>
+          Follow these instructions:
+        </p>
+
+        <p><ol>
+          <li>
+            Arrange 2 bottle tops
+            in the first group.
+          </li>
+
+          <li>
+            Arrange 4 bottle tops
+            in the second group.
+          </li>
+
+          <li>
+            Arrange 6 bottle tops
+            in the third group.
+          </li>
+
+          <li>
+            Arrange 8 bottle tops
+            in the fourth group.
+          </li>
+
+          <li>
+            Predict the number of bottle tops
+            needed for the fifth group.
+          </li>
+
+          <li>
+            Write the sequence formed
+            by the groups.
+          </li>
+        </ol>
+
+        </p><p>Discuss:</p>
+
+        <p><ol>
+          <li>
+            How does the number of
+            bottle tops change?
+          </li>
+
+          <li>
+            What number is added
+            each time?
+          </li>
+
+          <li>
+            Predict the next three
+            numbers in the sequence.
+          </li>
+        </ol>
+
+      </p></statement>
+
+    </activity>
+
+    <p>
+      Consider the sequence:
+    </p>
+
+    <p><md>
+      2,4,6,8,10,12,\ldots
+    </md></p><p>
+      Each term is obtained by
+      adding 2 to the previous term.
+    </p>
+
+    <p>
+      Such a sequence is called
+      an increasing sequence.
+    </p>
+
+    <example xml:id="example-increasing-sequence">
+
+      <statement>
+        <p>
+          Find the next three terms:
+        </p>
+
+        <p><md>
+          5,10,15,20,\ldots
+        </md></p></statement>
+
+      <solution>
+        <p>
+          The rule is to add 5.
+        </p>
+
+        <p><md>
+          20+5=25
+        </md></p><p><md>
+          25+5=30
+        </md></p><p><md>
+          30+5=35
+        </md></p><p>
+          The next three terms are
+          <m>25,30,35</m>.
+        </p>
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- DECREASING SEQUENCES -->
+
+  <subsubsection xml:id="subsubsec-decreasing-sequences">
+
+    <title>Decreasing Number Sequences</title>
+
+    <activity xml:id="act-decreasing-sequences">
+
+      <title>Activity 2: Investigating Decreasing Patterns</title>
+
+      <statement>
+
+        <p>
+          Work in pairs.
+        </p>
+
+        <p>
+          Collect 20 bottle tops.
+        </p>
+
+        <p><ol>
+          <li>
+            Arrange all 20 bottle tops
+            on your desk.
+          </li>
+
+          <li>
+            Remove 3 bottle tops.
+          </li>
+
+          <li>
+            Record the number remaining.
+          </li>
+
+          <li>
+            Continue removing 3 bottle tops
+            until fewer than 3 remain.
+          </li>
+
+          <li>
+            Write the sequence formed.
+          </li>
+
+          <li>
+            Explain the rule governing
+            the sequence.
+          </li>
+        </ol>
+
+      </p></statement>
+
+    </activity>
+
+    <p>
+      Consider the sequence:
+    </p>
+
+    <p><md>
+      20,17,14,11,8,5,2
+    </md></p><p>
+      Each term is obtained by
+      subtracting 3 from the
+      previous term.
+    </p>
+
+    <example xml:id="example-decreasing-sequence">
+
+      <statement>
+        <p>
+          Find the next three terms:
+        </p>
+
+        <p><md>
+          100,90,80,70,\ldots
+        </md></p></statement>
+
+      <solution>
+        <p>
+          The rule is to subtract 10.
+        </p>
+
+        <p>
+          The next three terms are
+          <m>60,50,40</m>.
+        </p>
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- MISSING TERMS -->
+
+  <subsubsection xml:id="subsubsec-missing-terms">
+
+    <title>Finding Missing Terms</title>
+
+    <p>
+      Sometimes a number sequence
+      contains missing terms.
+
+      We can identify these terms
+      by determining the rule
+      governing the sequence.
+    </p>
+
+    <example xml:id="example-missing-terms">
+
+      <statement>
+        <p>
+          Find the missing numbers:
+        </p>
+
+        <p><md>
+          7,14,\square,28,\square,42
+        </md></p></statement>
+
+      <solution>
+
+        <p>
+          The sequence increases by 7.
+        </p>
+
+        <p><md>
+          14+7=21
+        </md></p><p><md>
+          28+7=35
+        </md></p><p>
+          The missing numbers
+          are 21 and 35.
+        </p>
+
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- REAL-LIFE APPLICATION -->
+
+  <subsubsection xml:id="subsubsec-sequence-applications">
+
+    <title>Number Sequences in Real Life</title>
+
+    <activity xml:id="act-sequence-savings">
+
+      <title>Activity 3: Planning a Savings Programme</title>
+
+      <statement>
+
+        <p>
+          A learner decides to save
+          KSh 50 during the first week.
+        </p>
+
+        <p>
+          The learner increases the
+          weekly savings by KSh 20
+          every subsequent week.
+        </p>
+
+        <p>
+          Working in groups:
+        </p>
+
+        <p><ol>
+          <li>
+            Determine the amount saved
+            during the second week.
+          </li>
+
+          <li>
+            Write the weekly savings
+            for the first six weeks.
+          </li>
+
+          <li>
+            Identify the rule governing
+            the sequence.
+          </li>
+
+          <li>
+            Calculate the total savings
+            during the six weeks.
+          </li>
+
+          <li>
+            Discuss how regular savings
+            can help learners achieve
+            financial goals.
+          </li>
+        </ol>
+
+      </p></statement>
+
+    </activity>
+
+    <example xml:id="example-sequence-savings">
+
+      <statement>
+        <p>
+          Determine the weekly savings
+          for the first six weeks
+          and calculate their total.
+        </p>
+      </statement>
+
+      <solution>
+
+        <p>
+          The weekly savings form
+          the sequence:
+        </p>
+
+        <p><md>
+          50,70,90,110,130,150
+        </md></p><p>
+          Total savings:
+        </p>
+
+        <p><md>
+          50+70+90+110+130+150=600
+        </md></p><p>
+          Therefore, the learner saves
+          KSh 600 in six weeks.
+        </p>
+
+      </solution>
+
+    </example>
+
+  </subsubsection>
+
+
+  <!-- PRACTICE EXERCISES -->
+
+  <subsubsection xml:id="subsubsec-sequence-practice">
+
+    <title>Practice Exercises</title>
+
+    <exercise xml:id="ex-sequence-1">
+
+      <statement>
+        <p>
+          Find the next three terms:
+        </p>
+
+        <p><md>
+          4,8,12,16,\ldots
+        </md></p></statement>
+
+      <answer>
+        <p>
+          <m>20,24,28</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="ex-sequence-2">
+
+      <statement>
+        <p>
+          Find the missing terms:
+        </p>
+
+        <p><md>
+          120,110,\square,90,\square,70
+        </md></p></statement>
+
+      <answer>
+        <p>
+          <m>100,80</m>.
+        </p>
+      </answer>
+
+    </exercise>
+
+
+    <exercise xml:id="ex-sequence-3">
+
+      <statement>
+        <p>
+          A farmer plants 15 trees
+          during the first week
+          and increases the number
+          planted by 5 each week.
+
+          Determine the number of trees
+          planted during the fifth week.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          The sequence is
+          <m>15,20,25,30,35</m>.
+        </p>
+
+        <p>
+          The farmer plants 35 trees
+          during the fifth week.
+        </p>
+      </answer>
+
+    </exercise>
+
+  </subsubsection>
+
+</subsection>
+</section>

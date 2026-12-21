@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-multiplication-decimals">
+
+  <title>Multiplication of Decimals</title>
+
+  <objectives>
+    <title>Learning Outcomes</title>
+
+    <ul>
+      <li>
+        <p>Multiply decimal numbers by whole numbers.</p>
+      </li>
+
+      <li>
+        <p>Multiply decimal numbers by other decimals.</p>
+      </li>
+
+      <li>
+        <p>Determine the correct position of the decimal point in a product.</p>
+      </li>
+
+      <li>
+        <p>Solve real-life problems involving multiplication of decimals.</p>
+      </li>
+    </ul>
+  </objectives>
+
+
+  <!-- MULTIPLICATION BY WHOLE NUMBERS -->
+
+  <subsection xml:id="multiplication-decimals-whole">
+
+    <title>Multiplying Decimals by Whole Numbers</title>
+
+    <p>
+      Multiplication of a decimal by a whole number
+      can be understood as repeated addition.
+    </p>
+
+    <p>
+      For example, multiplying 2.4 by 3 means
+      adding 2.4 three times.
+    </p>
+
+    <p>
+      <m>2.4+2.4+2.4=7.2</m>
+    </p>
+
+    <remark>
+      <title>Key Point: Multiplication by Whole Numbers</title>
+
+      <p>
+        Step 1: Multiply the numbers as if
+        there were no decimal point.
+      </p>
+
+      <p>
+        Step 2: Count the decimal places
+        in the decimal factor.
+      </p>
+
+      <p>
+        Step 3: Place the decimal point
+        in the product so that it has
+        the same number of decimal places.
+      </p>
+    </remark>
+
+
+    <example>
+      <title>Worked Example 1</title>
+
+      <statement>
+        <p>
+          Evaluate <m>4.25\times6</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Step 1: Ignore the decimal point temporarily.
+        </p>
+
+        <p>
+          <m>425\times6=2550</m>
+        </p>
+
+        <p>
+          Step 2: Count the decimal places.
+        </p>
+
+        <p>
+          The number 4.25 has two decimal places.
+        </p>
+
+        <p>
+          Step 3: Insert the decimal point.
+        </p>
+
+        <p>
+          <m>4.25\times6=25.50=25.5</m>
+        </p>
+
+        <p>
+          Therefore, the answer is <m>25.5</m>.
+        </p>
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-multiplication-whole">
+
+      <title>Checkpoint 1</title>
+
+      <statement>
+        <p>
+          Evaluate <m>3.75\times8</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Multiply without the decimal point.
+        </p>
+
+        <p>
+          <m>375\times8=3000</m>
+        </p>
+
+        <p>
+          Insert the decimal point two places
+          from the right.
+        </p>
+
+        <p>
+          <m>3.75\times8=30.00=30</m>
+        </p>
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- MULTIPLICATION BY DECIMALS -->
+
+  <subsection xml:id="multiplication-decimals-decimals">
+
+    <title>Multiplying Decimals by Decimals</title>
+
+    <p>
+      When multiplying two decimal numbers,
+      the decimal places in both factors
+      determine the number of decimal places
+      in the product before simplification.
+    </p>
+
+    <remark>
+      <title>Key Point: Multiplication of Two Decimals</title>
+
+      <p>
+        Step 1: Multiply the numbers
+        without considering their decimal points.
+      </p>
+
+      <p>
+        Step 2: Count the total number
+        of decimal places in both factors.
+      </p>
+
+      <p>
+        Step 3: Insert the decimal point
+        in the product accordingly.
+      </p>
+
+      <p>
+        Step 4: Remove unnecessary trailing zeros
+        where appropriate.
+      </p>
+    </remark>
+
+
+    <example>
+      <title>Worked Example 2</title>
+
+      <statement>
+        <p>
+          Evaluate <m>2.4\times1.35</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Step 1: Multiply without decimal points.
+        </p>
+
+        <p>
+          <m>24\times135=3240</m>
+        </p>
+
+        <p>
+          Step 2: Count the decimal places.
+        </p>
+
+        <p>
+          The first factor has one decimal place.
+          The second factor has two decimal places.
+        </p>
+
+        <p>
+          Total decimal places:
+          <m>1+2=3</m>.
+        </p>
+
+        <p>
+          Step 3: Insert the decimal point.
+        </p>
+
+        <p>
+          <m>2.4\times1.35=3.240=3.24</m>
+        </p>
+
+        <p>
+          Therefore, the answer is <m>3.24</m>.
+        </p>
+      </solution>
+    </example>
+
+
+    <exercise xml:id="checkpoint-multiplication-decimals">
+
+      <title>Checkpoint 2</title>
+
+      <statement>
+        <p>
+          Evaluate <m>0.45\times1.2</m>.
+        </p>
+      </statement>
+
+      <answer>
+        <p>
+          Multiply without decimal points.
+        </p>
+
+        <p>
+          <m>45\times12=540</m>
+        </p>
+
+        <p>
+          There are three decimal places altogether.
+        </p>
+
+        <p>
+          <m>0.45\times1.2=0.540=0.54</m>
+        </p>
+      </answer>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- PRACTICAL APPLICATION -->
+
+  <subsection xml:id="decimal-multiplication-application">
+
+    <title>Real-Life Application: Buying Maize Flour</title>
+
+    <activity xml:id="activity-decimal-shopping">
+
+      <title>Activity: Calculating Shopping Costs</title>
+
+      <introduction>
+        <p>
+          A shop sells maize flour at
+          KSh 85.50 per kilogram.
+        </p>
+
+        <p>
+          A customer buys 2.5 kg of maize flour.
+        </p>
+      </introduction>
+
+      <task>
+        <statement>
+          <p>
+            Calculate the total cost of the maize flour.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>85.50\times2.5=213.75</m>
+          </p>
+
+          <p>
+            The total cost is KSh 213.75.
+          </p>
+        </answer>
+      </task>
+
+      <task>
+        <statement>
+          <p>
+            If the customer pays KSh 250,
+            calculate the change received.
+          </p>
+        </statement>
+
+        <answer>
+          <p>
+            <m>250-213.75=36.25</m>
+          </p>
+
+          <p>
+            The change is KSh 36.25.
+          </p>
+        </answer>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- INTERACTIVE PRACTICE -->
+
+  <subsection xml:id="interactive-multiplication-decimals">
+
+    <title>Interactive Practice: Multiplication of Decimals</title>
+
+    <p>
+      Attempt each question and enter your answer.
+      Select Check to receive feedback.
+    </p>
+
+
+    <exercise xml:id="decimal-multiplication-interactive-1">
+
+      <title>Question 1: Multiplication by a Whole Number</title>
+
+      <statement>
+        <p>
+          Evaluate <m>2.75\times4</m>.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number" width="8" answer="11"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Excellent! The answer is 11.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Step 1: Multiply without the decimal point.
+              </p>
+
+              <p>
+                <m>275\times4=1100</m>
+              </p>
+
+              <p>
+                Step 2: Insert the decimal point
+                two places from the right.
+              </p>
+
+              <p>
+                <m>2.75\times4=11.00=11</m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="decimal-multiplication-interactive-2">
+
+      <title>Question 2: Multiplication by a Decimal</title>
+
+      <statement>
+        <p>
+          Evaluate <m>1.25\times0.8</m>.
+        </p>
+
+        <p>
+          Enter your answer:
+          <fillin mode="number" width="8" answer="1"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Correct! The answer is 1.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Step 1: Multiply without decimal points.
+              </p>
+
+              <p>
+                <m>125\times8=1000</m>
+              </p>
+
+              <p>
+                Step 2: Count the decimal places.
+              </p>
+
+              <p>
+                There are three decimal places altogether.
+              </p>
+
+              <p>
+                <m>1.25\times0.8=1.000=1</m>
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+
+    <exercise xml:id="decimal-multiplication-interactive-3">
+
+      <title>Question 3: Real-Life Application</title>
+
+      <statement>
+        <p>
+          A shop sells maize flour at
+          KSh 85.50 per kilogram.
+        </p>
+
+        <p>
+          Calculate the cost of 2.5 kg.
+        </p>
+
+        <p>
+          Enter your answer in shillings:
+          <fillin mode="number" width="10" answer="213.75"/>
+        </p>
+      </statement>
+
+      <evaluation>
+        <evaluate>
+
+          <test correct="yes">
+            <numcmp use-answer="yes"/>
+
+            <feedback>
+              <p>
+                Well done! The total cost
+                is KSh 213.75.
+              </p>
+            </feedback>
+          </test>
+
+          <test>
+            <jscmp>true</jscmp>
+
+            <feedback>
+              <p>
+                Step 1: Multiply the price
+                by the quantity.
+              </p>
+
+              <p>
+                <m>85.50\times2.5</m>
+              </p>
+
+              <p>
+                Step 2: Multiply without decimal points.
+              </p>
+
+              <p>
+                <m>8550\times25=213750</m>
+              </p>
+
+              <p>
+                Step 3: Insert three decimal places.
+              </p>
+
+              <p>
+                <m>213750\div1000=213.75</m>
+              </p>
+
+              <p>
+                Therefore, the total cost
+                is KSh 213.75.
+              </p>
+            </feedback>
+          </test>
+
+        </evaluate>
+      </evaluation>
+
+    </exercise>
+
+  </subsection>
+
+</section>
