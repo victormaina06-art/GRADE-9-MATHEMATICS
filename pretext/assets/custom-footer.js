@@ -31,3 +31,18 @@
     addCustomFooterLink();
   }
 })();
+(function () {
+  "use strict";
+
+  if (document.querySelector('script[data-indices-discovery]')) {
+    return;
+  }
+
+  const script = document.createElement("script");
+
+  script.src = "external/indices-interactive.js";
+  script.defer = true;
+  script.dataset.indicesDiscovery = "true";
+
+  document.head.appendChild(script);
+})();

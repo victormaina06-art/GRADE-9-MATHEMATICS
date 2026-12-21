@@ -158,12 +158,10 @@
 
       <!-- CHAPTER 9: INDICES AND LOGARITHMS -->
 
-      <!--
-      <chapter xml:id="ch-indices-logs">
-        <title>Indices and Logarithms</title>
-        <xi:include href="./sec_indices_logs.ptx"/>
-      </chapter>
-      -->
+<chapter xml:id="ch-indices-logs">
+  <title>Indices and Logarithms</title>
+  <xi:include href="./sec_indices_logs.ptx"/>
+</chapter>
 
 
       <!-- CHAPTER 10: COMPOUND PROPORTIONS -->

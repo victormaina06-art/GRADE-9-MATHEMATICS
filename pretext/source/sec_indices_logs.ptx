@@ -1,0 +1,248 @@
+<section xml:id="sec-multiplication-law-indices">
+
+  <title>Multiplication Law of Indices</title>
+
+  <objectives>
+    <ul>
+      <li>
+        <p>Express repeated multiplication using index notation.</p>
+      </li>
+      <li>
+        <p>Discover and explain the multiplication law of indices.</p>
+      </li>
+      <li>
+        <p>Apply the multiplication law to simplify numerical and algebraic expressions.</p>
+      </li>
+    </ul>
+  </objectives>
+
+  <subsection>
+    <title>Understanding Indices</title>
+
+    <p>
+      Consider the following multiplication:
+    </p>
+
+    <me>
+      2 \times 2 \times 2 \times 2 = 16
+    </me>
+
+    <p>
+      We can write this more simply as:
+    </p>
+
+    <me>
+      2^4 = 16
+    </me>
+
+    <p>
+      In this expression, 2 is called the base,
+      while 4 is called the index or exponent.
+    </p>
+
+    <example>
+      <title>Expressing Numbers in Index Form</title>
+
+      <p>Express the following in index form:</p>
+
+      <ol>
+        <li>
+          <p>
+            <m>3 \times 3 \times 3 \times 3</m>
+          </p>
+        </li>
+        <li>
+          <p>
+            <m>5 \times 5 \times 5</m>
+          </p>
+        </li>
+      </ol>
+
+      <solution>
+        <ol>
+          <li>
+            <p>
+              <m>3 \times 3 \times 3 \times 3 = 3^4</m>
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>5 \times 5 \times 5 = 5^3</m>
+            </p>
+          </li>
+        </ol>
+      </solution>
+    </example>
+
+  </subsection>
+
+  <subsection>
+    <title>Discovering the Multiplication Law</title>
+
+    <p>
+      Consider the expression:
+    </p>
+
+    <me>
+      2^3 \times 2^2
+    </me>
+
+    <p>
+      Expanding the powers gives:
+    </p>
+
+    <me>
+      (2 \times 2 \times 2)
+      \times
+      (2 \times 2)
+    </me>
+
+    <p>
+      Therefore:
+    </p>
+
+    <me>
+      2^3 \times 2^2 = 2^5
+    </me>
+
+    <p>
+      Notice that the indices have been added.
+    </p>
+<activity xml:id="indices-multiplication-discovery">
+
+  <title>Interactive Discovery: Multiplication Law of Indices</title>
+
+  <p>
+    Explore how indices behave when multiplying
+    powers with the same base.
+  </p>
+
+  <p>
+    Select different bases and indices,
+    observe the expanded multiplication,
+    and discover the rule.
+  </p>
+
+  <interactive
+  xml:id="indices-discovery-widget"
+  platform="javascript"
+  source="indices-interactive.js"
+  width="100%"
+  aspect="16:9"/>
+
+  <p>
+    After exploring several examples,
+    explain why indices are added when
+    multiplying powers with the same base.
+  </p>
+
+</activity>
+    <theorem>
+      <title>Multiplication Law of Indices</title>
+
+      <p>
+        When multiplying powers with the same base,
+        retain the base and add the indices.
+      </p>
+
+      <me>
+        a^m \times a^n = a^{m+n}
+      </me>
+    </theorem>
+
+    <example>
+      <title>Applying the Multiplication Law</title>
+
+      <p>Simplify:</p>
+
+      <me>
+        3^4 \times 3^2
+      </me>
+
+      <solution>
+        <p>
+          Since the bases are the same, add the indices.
+        </p>
+
+        <md>
+          <mrow>3^4 \times 3^2 &amp;= 3^{4+2}</mrow>
+          <mrow>&amp;= 3^6</mrow>
+          <mrow>&amp;= 729</mrow>
+        </md>
+      </solution>
+    </example>
+
+    <example>
+      <title>Multiplication of Algebraic Expressions</title>
+
+      <p>Simplify:</p>
+
+      <me>
+        x^5 \times x^3 \times x^2
+      </me>
+
+      <solution>
+        <md>
+          <mrow>x^5 \times x^3 \times x^2
+          &amp;= x^{5+3+2}</mrow>
+          <mrow>&amp;= x^{10}</mrow>
+        </md>
+      </solution>
+    </example>
+
+  </subsection>
+
+  <subsection>
+    <title>Practice Exercise</title>
+
+    <exercise>
+      <p>Simplify:</p>
+
+      <me>
+        2^4 \times 2^3
+      </me>
+
+      <answer>
+        <p><m>2^7 = 128</m></p>
+      </answer>
+    </exercise>
+
+    <exercise>
+      <p>Simplify:</p>
+
+      <me>
+        a^6 \times a^4
+      </me>
+
+      <answer>
+        <p><m>a^{10}</m></p>
+      </answer>
+    </exercise>
+
+    <exercise>
+      <p>Simplify:</p>
+
+      <me>
+        3x^2 \times 4x^5
+      </me>
+
+      <answer>
+        <p><m>12x^7</m></p>
+      </answer>
+    </exercise>
+
+    <exercise>
+      <p>Simplify:</p>
+
+      <me>
+        2a^3b^2 \times 5a^4b^3
+      </me>
+
+      <answer>
+        <p><m>10a^7b^5</m></p>
+      </answer>
+    </exercise>
+
+  </subsection>
+
+</section>
