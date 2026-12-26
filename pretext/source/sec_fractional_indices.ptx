@@ -1,0 +1,524 @@
+<section xml:id="sec-fractional-indices">
+
+  <title>Fractional Indices</title>
+
+  <objectives>
+    <ul>
+      <li>
+        <p>
+          Express numbers as powers of their prime factors.
+        </p>
+      </li>
+      <li>
+        <p>
+          Investigate fractional indices using
+          the laws of indices.
+        </p>
+      </li>
+      <li>
+        <p>
+          Evaluate expressions involving fractional indices.
+        </p>
+      </li>
+      <li>
+        <p>
+          Apply fractional indices to simplify
+          numerical and algebraic expressions.
+        </p>
+      </li>
+    </ul>
+  </objectives>
+
+
+  <!-- DISCOVERY ACTIVITY -->
+
+  <subsection>
+    <title>Discovering Fractional Indices</title>
+
+    <activity xml:id="fractional-indices-prime-activity">
+
+      <title>
+        Discovery Activity: Investigating Fractional Indices
+      </title>
+
+      <introduction>
+        <p>
+          Work in pairs. Use prime factorisation
+          and the laws of indices to investigate
+          expressions involving fractional indices.
+        </p>
+      </introduction>
+
+      <task>
+        <title>Expressing Numbers as Prime Powers</title>
+
+        <p>
+          Express each number as a power
+          of a prime number.
+        </p>
+
+        <ol>
+          <li><p><m>9</m></p></li>
+          <li><p><m>27</m></p></li>
+          <li><p><m>64</m></p></li>
+          <li><p><m>81</m></p></li>
+          <li><p><m>125</m></p></li>
+          <li><p><m>729</m></p></li>
+        </ol>
+
+        <p>
+          Compare your answers with another pair.
+        </p>
+      </task>
+
+      <task>
+        <title>Investigating an Index of One-Half</title>
+
+        <p>
+          Consider the expression:
+        </p>
+
+        <md>
+          9^{\frac12}
+        </md>
+
+        <p>
+          Express 9 as a power of 3.
+        </p>
+
+        <md>
+          9=3^2
+        </md>
+
+        <p>
+          Substitute into the original expression.
+        </p>
+
+        <md>
+          9^{\frac12}=(3^2)^{\frac12}
+        </md>
+
+        <p>
+          Apply the power of a power law.
+        </p>
+
+        <md>
+          (3^2)^{\frac12}
+          =
+          3^{2\times\frac12}
+        </md>
+
+        <p>
+          Discuss:
+        </p>
+
+        <ol>
+          <li>
+            <p>
+              What is the product of the indices?
+            </p>
+          </li>
+          <li>
+            <p>
+              What is the resulting power of 3?
+            </p>
+          </li>
+          <li>
+            <p>
+              What is the value of
+              <m>9^{\frac12}</m>?
+            </p>
+          </li>
+        </ol>
+      </task>
+
+      <task>
+        <title>Investigating Other Fractional Indices</title>
+
+        <p>
+          Use the same method to evaluate:
+        </p>
+
+        <ol>
+          <li><p><m>27^{\frac13}</m></p></li>
+          <li><p><m>64^{\frac32}</m></p></li>
+          <li><p><m>729^{\frac23}</m></p></li>
+        </ol>
+
+        <p>
+          Express each base as a prime power
+          before applying the laws of indices.
+        </p>
+
+        <p>
+          Compare your findings and formulate
+          a rule for evaluating fractional indices.
+        </p>
+      </task>
+
+    </activity>
+
+  </subsection>
+
+
+  <!-- EXPLANATION -->
+
+  <subsection>
+    <title>Evaluating Fractional Indices</title>
+
+    <p>
+      Fractional indices can be evaluated by
+      expressing the base as a power of a
+      prime number.
+    </p>
+
+    <p>
+      We then apply the power of a power law:
+    </p>
+
+    <md>
+      (a^m)^n=a^{mn}
+    </md>
+
+    <theorem xml:id="fractional-indices-law">
+
+      <title>Law of Fractional Indices</title>
+
+      <p>
+        For a positive base <m>a</m>
+        and positive integer <m>n</m>:
+      </p>
+
+      <md>
+        a^{\frac1n}=\sqrt[n]{a}
+      </md>
+
+      <p>
+        More generally:
+      </p>
+
+      <md>
+        a^{\frac mn}
+        =
+        \sqrt[n]{a^m}
+        =
+        (\sqrt[n]{a})^m
+      </md>
+
+    </theorem>
+
+  </subsection>
+
+
+  <!-- WORKED EXAMPLES -->
+
+  <subsection>
+    <title>Worked Examples</title>
+
+    <example>
+      <title>Evaluating a Fractional Index</title>
+
+      <p>
+        Evaluate <m>27^{\frac13}</m>.
+      </p>
+
+      <solution>
+
+        <p>
+          Express 27 as a power of 3.
+        </p>
+
+        <md>
+          27=3^3
+        </md>
+
+        <p>
+          Apply the power of a power law.
+        </p>
+
+        <md>
+          27^{\frac13}
+          =
+          (3^3)^{\frac13}
+        </md>
+
+        <md>
+          =
+          3^{3\times\frac13}
+        </md>
+
+        <md>
+          =3^1
+        </md>
+
+        <md>
+          =3
+        </md>
+
+      </solution>
+    </example>
+
+    <example>
+      <title>Evaluating a Fractional Power</title>
+
+      <p>
+        Evaluate <m>64^{\frac32}</m>.
+      </p>
+
+      <solution>
+
+        <p>
+          Express 64 as a power of 2.
+        </p>
+
+        <md>
+          64=2^6
+        </md>
+
+        <md>
+          64^{\frac32}
+          =
+          (2^6)^{\frac32}
+        </md>
+
+        <md>
+          =
+          2^{6\times\frac32}
+        </md>
+
+        <md>
+          =2^9
+        </md>
+
+        <md>
+          =512
+        </md>
+
+      </solution>
+    </example>
+
+    <example>
+      <title>Evaluating a Fractional Power</title>
+
+      <p>
+        Evaluate <m>729^{\frac23}</m>.
+      </p>
+
+      <solution>
+
+        <p>
+          Express 729 as a power of 3.
+        </p>
+
+        <md>
+          729=3^6
+        </md>
+
+        <md>
+          729^{\frac23}
+          =
+          (3^6)^{\frac23}
+        </md>
+
+        <md>
+          =
+          3^{6\times\frac23}
+        </md>
+
+        <md>
+          =3^4
+        </md>
+
+        <md>
+          =81
+        </md>
+
+      </solution>
+    </example>
+
+  </subsection>
+
+
+  <!-- CHECKPOINT -->
+
+  <subsection>
+    <title>Checkpoint</title>
+
+    <p>
+      Evaluate each expression using prime
+      factorisation and the laws of indices.
+    </p>
+
+    <exercise>
+      <p>Evaluate:</p>
+
+      <md>
+        16^{\frac12}
+      </md>
+
+      <answer>
+        <p><m>4</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          16^{\frac12}
+          =
+          (2^4)^{\frac12}
+        </md>
+
+        <md>
+          =
+          2^{4\times\frac12}
+        </md>
+
+        <md>
+          =2^2=4
+        </md>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <p>Evaluate:</p>
+
+      <md>
+        125^{\frac13}
+      </md>
+
+      <answer>
+        <p><m>5</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          125^{\frac13}
+          =
+          (5^3)^{\frac13}
+        </md>
+
+        <md>
+          =
+          5^{3\times\frac13}
+        </md>
+
+        <md>
+          =5
+        </md>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <p>Evaluate:</p>
+
+      <md>
+        81^{\frac34}
+      </md>
+
+      <answer>
+        <p><m>27</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          81^{\frac34}
+          =
+          (3^4)^{\frac34}
+        </md>
+
+        <md>
+          =
+          3^{4\times\frac34}
+        </md>
+
+        <md>
+          =3^3=27
+        </md>
+      </solution>
+    </exercise>
+
+  </subsection>
+
+
+  <!-- CHALLENGE QUESTIONS -->
+
+  <subsection>
+    <title>Challenge Questions</title>
+
+    <exercise>
+      <p>Evaluate:</p>
+
+      <md>
+        \frac{64^{\frac23}}{16^{\frac12}}
+      </md>
+
+      <answer>
+        <p><m>4</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          64^{\frac23}
+          =
+          (2^6)^{\frac23}
+          =
+          2^4
+          =
+          16
+        </md>
+
+        <md>
+          16^{\frac12}
+          =
+          (2^4)^{\frac12}
+          =
+          2^2
+          =
+          4
+        </md>
+
+        <md>
+          \frac{16}{4}=4
+        </md>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <p>
+        Explain why <m>36^{\frac12}</m>
+        is not equal to 18.
+      </p>
+
+      <answer>
+        <p><m>6</m></p>
+      </answer>
+
+      <solution>
+        <p>
+          The index one-half does not mean
+          multiplying the base by one-half.
+        </p>
+
+        <p>
+          Since <m>36=6^2</m>:
+        </p>
+
+        <md>
+          36^{\frac12}
+          =
+          (6^2)^{\frac12}
+        </md>
+
+        <md>
+          =
+          6^{2\times\frac12}
+        </md>
+
+        <md>
+          =6
+        </md>
+      </solution>
+    </exercise>
+
+  </subsection>
+
+</section>

@@ -1,0 +1,415 @@
+<section xml:id="sec-division-law-indices">
+
+  <title>Division Law of Indices</title>
+
+  <objectives>
+    <ul>
+      <li>
+        <p>
+          Investigate division of powers with the same base.
+        </p>
+      </li>
+      <li>
+        <p>
+          Discover the division law of indices
+          through cancellation of common factors.
+        </p>
+      </li>
+      <li>
+        <p>
+          Apply the division law to simplify
+          numerical and algebraic expressions.
+        </p>
+      </li>
+      <li>
+        <p>
+          Explain the meaning of zero and
+          negative indices arising from division.
+        </p>
+      </li>
+    </ul>
+  </objectives>
+
+  <subsection>
+    <title>Discovering the Division Law</title>
+
+    <p>
+      In this activity, you will investigate
+      what happens when powers with the same
+      base are divided.
+    </p>
+
+    <activity xml:id="division-indices-discovery">
+
+      <title>Discovery Activity: Dividing Powers</title>
+
+      <p>
+        Work in pairs. Consider the expression:
+      </p>
+
+      <md>
+        \frac{2^5}{2^3}
+      </md>
+
+      <p>
+        Expand the numerator and denominator
+        into repeated multiplication.
+      </p>
+
+      <md>
+        \frac{2\times2\times2\times2\times2}
+        {2\times2\times2}
+      </md>
+
+      <p>
+        Cancel the common factors in the
+        numerator and denominator.
+      </p>
+
+      <p>
+        Discuss the following questions:
+      </p>
+
+      <ol>
+        <li>
+          <p>
+            How many factors remain in the numerator?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            What is the resulting power of 2?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            How are the original indices related
+            to the resulting index?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            What rule can you formulate?
+          </p>
+        </li>
+      </ol>
+
+    </activity>
+
+    <p>
+      We will now use an interactive discovery
+      activity to investigate this pattern
+      using different bases and indices.
+    </p>
+<activity xml:id="division-law-interactive-activity">
+
+  <title>Interactive Discovery: Division Law of Indices</title>
+
+  <p>
+    Explore the division of powers with the same base.
+    Enter your own base and indices, observe the
+    cancellation of common factors, and discover
+    the division law.
+  </p>
+
+  <interactive
+    xml:id="division-indices-widget"
+    platform="javascript"
+    source="division-indices-interactive.js"
+    width="100%"
+    aspect="16:9"/>
+
+  <p>
+    After investigating several examples,
+    explain why we subtract indices when
+    dividing powers with the same non-zero base.
+  </p>
+
+</activity>
+
+  </subsection>
+
+  <subsection>
+    <title>The Division Law of Indices</title>
+
+    <theorem xml:id="theorem-division-indices">
+
+      <title>Division Law of Indices</title>
+
+      <p>
+        When dividing powers with the same
+        non-zero base, retain the base and
+        subtract the index of the denominator
+        from the index of the numerator.
+      </p>
+
+      <md>
+        \frac{a^m}{a^n}=a^{m-n}
+      </md>
+
+      <p>
+        This law applies when
+        <m>a\ne 0</m>.
+      </p>
+
+    </theorem>
+
+    <example>
+      <title>Dividing Numerical Powers</title>
+
+      <p>Simplify:</p>
+
+      <md>
+        \frac{3^7}{3^4}
+      </md>
+
+      <solution>
+
+        <p>
+          Step 1: Identify the common base.
+        </p>
+
+        <p>
+          The common base is 3.
+        </p>
+
+        <p>
+          Step 2: Subtract the indices.
+        </p>
+
+        <md>
+          \frac{3^7}{3^4}=3^{7-4}
+        </md>
+
+        <md>
+          =3^3
+        </md>
+
+        <p>
+          Step 3: Evaluate.
+        </p>
+
+        <md>
+          3^3=27
+        </md>
+
+      </solution>
+    </example>
+
+    <example>
+      <title>Dividing Algebraic Powers</title>
+
+      <p>Simplify:</p>
+
+      <md>
+        \frac{x^9}{x^4}
+      </md>
+
+      <solution>
+
+        <p>
+          Since the bases are the same,
+          subtract the indices.
+        </p>
+
+        <md>
+          \frac{x^9}{x^4}=x^{9-4}
+        </md>
+
+        <md>
+          =x^5
+        </md>
+
+        <p>
+          Therefore, the simplified
+          expression is <m>x^5</m>.
+        </p>
+
+      </solution>
+    </example>
+
+    <example>
+      <title>Dividing Expressions with Two Variables</title>
+
+      <p>Simplify:</p>
+
+      <md>
+        \frac{12a^7b^5}{3a^2b^3}
+      </md>
+
+      <solution>
+
+        <p>
+          Step 1: Divide the numerical coefficients.
+        </p>
+
+        <md>
+          12\div3=4
+        </md>
+
+        <p>
+          Step 2: Subtract the indices
+          of each variable separately.
+        </p>
+
+        <md>
+          \frac{12a^7b^5}{3a^2b^3}
+          =4a^{7-2}b^{5-3}
+        </md>
+
+        <md>
+          =4a^5b^2
+        </md>
+
+      </solution>
+    </example>
+
+  </subsection>
+
+  <subsection>
+    <title>Special Cases</title>
+
+    <example>
+      <title>Equal Indices</title>
+
+      <p>Simplify:</p>
+
+      <md>
+        \frac{5^4}{5^4}
+      </md>
+
+      <solution>
+
+        <md>
+          \frac{5^4}{5^4}=5^{4-4}
+        </md>
+
+        <md>
+          =5^0=1
+        </md>
+
+        <p>
+          This demonstrates why any non-zero
+          number raised to the power zero
+          equals one.
+        </p>
+
+      </solution>
+    </example>
+
+    <example>
+      <title>Negative Resulting Index</title>
+
+      <p>Simplify:</p>
+
+      <md>
+        \frac{2^3}{2^6}
+      </md>
+
+      <solution>
+
+        <md>
+          \frac{2^3}{2^6}=2^{3-6}
+        </md>
+
+        <md>
+          =2^{-3}
+        </md>
+
+        <md>
+          =\frac{1}{2^3}
+        </md>
+
+        <md>
+          =\frac{1}{8}
+        </md>
+
+        <p>
+          A negative index represents
+          a reciprocal.
+        </p>
+
+      </solution>
+    </example>
+
+  </subsection>
+
+  <subsection>
+    <title>Checkpoint</title>
+
+    <p>
+      Attempt the following questions
+      before checking the answers.
+    </p>
+
+    <exercise>
+
+      <p>Simplify:</p>
+
+      <md>
+        \frac{7^8}{7^3}
+      </md>
+
+      <answer>
+        <p><m>7^5</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          \frac{7^8}{7^3}=7^{8-3}=7^5
+        </md>
+      </solution>
+
+    </exercise>
+
+    <exercise>
+
+      <p>Simplify:</p>
+
+      <md>
+        \frac{x^{12}}{x^5}
+      </md>
+
+      <answer>
+        <p><m>x^7</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          \frac{x^{12}}{x^5}=x^{12-5}=x^7
+        </md>
+      </solution>
+
+    </exercise>
+
+    <exercise>
+
+      <p>Simplify:</p>
+
+      <md>
+        \frac{18a^8b^6}{6a^3b^2}
+      </md>
+
+      <answer>
+        <p><m>3a^5b^4</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          \frac{18a^8b^6}{6a^3b^2}
+          =3a^{8-3}b^{6-2}
+        </md>
+
+        <md>
+          =3a^5b^4
+        </md>
+      </solution>
+
+    </exercise>
+
+  </subsection>
+
+</section>

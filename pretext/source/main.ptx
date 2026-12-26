@@ -158,12 +158,30 @@
 
       <!-- CHAPTER 9: INDICES AND LOGARITHMS -->
 
-<chapter xml:id="ch-indices-logs">
+
+  <chapter xml:id="ch-indices-logs">
+
   <title>Indices and Logarithms</title>
+
+  <!-- Multiplication Law -->
   <xi:include href="./sec_indices_logs.ptx"/>
+
+  <!-- Division Law -->
+  <xi:include href="./sec_division_law_indices.ptx"/>
+
+  <!-- Indices with Brackets -->
+  <xi:include href="./sec_indices_brackets.ptx"/>
+
+  <!-- Zero Indices -->
+  <xi:include href="./sec_zero_indices.ptx"/>
+
+  <!-- Fractional Indices -->
+  <xi:include href="./sec_fractional_indices.ptx"/>
+  <!-- Applications of the Laws of Indices -->
+  <xi:include href="./sec_applications_indices.ptx"/>
+    <!-- Powers of 10 and Common Logarithms -->
+  <xi:include href="./sec_powers_of_10_logarithms.ptx"/>
 </chapter>
-
-
       <!-- CHAPTER 10: COMPOUND PROPORTIONS -->
 
       <!--

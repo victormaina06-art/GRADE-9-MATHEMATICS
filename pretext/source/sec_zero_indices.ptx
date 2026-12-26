@@ -1,0 +1,472 @@
+<section xml:id="sec-zero-indices">
+
+  <title>Zero Indices</title>
+
+  <objectives>
+    <ul>
+      <li>
+        <p>
+          Investigate patterns involving decreasing indices.
+        </p>
+      </li>
+      <li>
+        <p>
+          Discover the meaning of a zero index.
+        </p>
+      </li>
+      <li>
+        <p>
+          Explain why any non-zero number raised
+          to the power zero equals one.
+        </p>
+      </li>
+      <li>
+        <p>
+          Apply the zero-index law to simplify
+          numerical and algebraic expressions.
+        </p>
+      </li>
+    </ul>
+  </objectives>
+
+  <subsection>
+    <title>Discovering Zero Indices</title>
+
+    <p>
+      We have already learnt that indices represent
+      repeated multiplication.
+    </p>
+
+    <p>
+      For example:
+    </p>
+
+    <md>
+      2^4=16
+    </md>
+
+    <md>
+      2^3=8
+    </md>
+
+    <md>
+      2^2=4
+    </md>
+
+    <md>
+      2^1=2
+    </md>
+
+    <p>
+      Observe that whenever the index decreases
+      by one, the value is divided by 2.
+    </p>
+
+    <p>
+      Therefore, continuing the pattern:
+    </p>
+
+    <md>
+      2^0=\frac{2}{2}=1
+    </md>
+
+    <activity xml:id="zero-indices-discovery">
+
+      <title>Discovery Activity: Investigating Zero Indices</title>
+
+      <p>
+        Work in pairs to investigate the following
+        sequence of powers.
+      </p>
+
+      <md>
+        3^4,\quad 3^3,\quad 3^2,\quad 3^1,\quad 3^0
+      </md>
+
+      <p>
+        Complete the values of the powers
+        and discuss the pattern.
+      </p>
+
+      <ol>
+        <li>
+          <p>
+            What happens to the index
+            as you move from left to right?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            What happens to the value
+            of each successive power?
+          </p>
+        </li>
+
+        <li>
+          <p>
+            Predict the value of <m>3^0</m>.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            Repeat the investigation using
+            powers of 5.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            What conclusion can you make
+            about any non-zero number
+            raised to the power zero?
+          </p>
+        </li>
+      </ol>
+
+    </activity>
+
+  <p>
+  From the patterns investigated, we observe
+  that each time the index decreases by one,
+  the value is divided by the base.
+
+  This observation helps us understand
+  the Zero Index Law presented below.
+</p>
+
+  </subsection>
+
+  <subsection>
+    <title>The Zero Index Law</title>
+
+    <theorem xml:id="theorem-zero-index">
+
+      <title>Zero Index Law</title>
+
+      <p>
+        Any non-zero number raised to the
+        power zero is equal to one.
+      </p>
+
+      <md>
+        a^0=1,\qquad a\ne0
+      </md>
+
+    </theorem>
+
+    <p>
+      The zero-index law can also be explained
+      using the division law of indices.
+    </p>
+
+    <p>
+      Recall that:
+    </p>
+
+    <md>
+      \frac{a^m}{a^n}=a^{m-n}
+    </md>
+
+    <p>
+      When the indices are equal:
+    </p>
+
+    <md>
+      \frac{a^m}{a^m}=a^{m-m}=a^0
+    </md>
+
+    <p>
+      However, any non-zero quantity divided
+      by itself equals one.
+    </p>
+
+    <md>
+      \frac{a^m}{a^m}=1
+    </md>
+
+    <p>
+      Therefore:
+    </p>
+
+    <md>
+      a^0=1
+    </md>
+
+    <p>
+      This explains why the zero-index law
+      applies to every non-zero base.
+    </p>
+
+  </subsection>
+
+  <subsection>
+    <title>Worked Examples</title>
+
+    <example>
+      <title>Evaluating a Zero Index</title>
+
+      <p>Evaluate:</p>
+
+      <md>
+        7^0
+      </md>
+
+      <solution>
+        <p>
+          Since 7 is non-zero, apply
+          the zero-index law.
+        </p>
+
+        <md>
+          7^0=1
+        </md>
+      </solution>
+    </example>
+
+    <example>
+      <title>Zero Index in an Algebraic Expression</title>
+
+      <p>Simplify:</p>
+
+      <md>
+        5x^0
+      </md>
+
+      <solution>
+        <p>
+          Since <m>x^0=1</m> for
+          <m>x\ne0</m>, we obtain:
+        </p>
+
+        <md>
+          5x^0=5\times1
+        </md>
+
+        <md>
+          =5
+        </md>
+      </solution>
+    </example>
+
+    <example>
+      <title>Zero Index Applied to Brackets</title>
+
+      <p>Simplify:</p>
+
+      <md>
+        (3a^2b)^0
+      </md>
+
+      <solution>
+        <p>
+          The entire expression inside the
+          brackets is raised to the power zero.
+        </p>
+
+        <p>
+          Provided <m>3a^2b\ne0</m>:
+        </p>
+
+        <md>
+          (3a^2b)^0=1
+        </md>
+      </solution>
+    </example>
+
+    <example>
+      <title>Combining the Zero and Multiplication Laws</title>
+
+      <p>Simplify:</p>
+
+      <md>
+        x^5\times x^0
+      </md>
+
+      <solution>
+        <p>
+          Apply the multiplication law.
+        </p>
+
+        <md>
+          x^5\times x^0=x^{5+0}
+        </md>
+
+        <md>
+          =x^5
+        </md>
+
+        <p>
+          This is consistent with
+          <m>x^0=1</m>, for <m>x\ne0</m>.
+        </p>
+      </solution>
+    </example>
+
+  </subsection>
+
+  <subsection>
+    <title>Checkpoint</title>
+
+    <p>
+      Attempt each question before checking
+      the answer and worked solution.
+    </p>
+
+    <exercise>
+      <p>Evaluate:</p>
+
+      <md>
+        12^0
+      </md>
+
+      <answer>
+        <p><m>1</m></p>
+      </answer>
+
+      <solution>
+        <p>
+          Since 12 is non-zero:
+        </p>
+
+        <md>
+          12^0=1
+        </md>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <p>Simplify, given <m>a\ne0</m>:</p>
+
+      <md>
+        8a^0
+      </md>
+
+      <answer>
+        <p><m>8</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          8a^0=8\times1=8
+        </md>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <p>
+        Simplify, assuming all variables
+        are non-zero:
+      </p>
+
+      <md>
+        4x^0y^3
+      </md>
+
+      <answer>
+        <p><m>4y^3</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          4x^0y^3=4\times1\times y^3
+        </md>
+
+        <md>
+          =4y^3
+        </md>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <p>
+        Simplify, assuming <m>x\ne0</m>:
+      </p>
+
+      <md>
+        \frac{x^6}{x^6}
+      </md>
+
+      <answer>
+        <p><m>1</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          \frac{x^6}{x^6}=x^{6-6}
+        </md>
+
+        <md>
+          =x^0=1
+        </md>
+      </solution>
+    </exercise>
+
+  </subsection>
+
+  <subsection>
+    <title>Challenge Questions</title>
+
+    <exercise>
+      <p>
+        Simplify, assuming <m>a\ne0</m>:
+      </p>
+
+      <md>
+        \frac{(a^3)^2}{a^6}
+      </md>
+
+      <answer>
+        <p><m>1</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          \frac{(a^3)^2}{a^6}
+          =
+          \frac{a^6}{a^6}
+        </md>
+
+        <md>
+          =a^{6-6}=a^0=1
+        </md>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <p>
+        A learner claims that
+        <m>0^0=1</m> because any number
+        raised to the power zero equals one.
+      </p>
+
+      <p>
+        Explain why this reasoning is incorrect.
+      </p>
+
+      <answer>
+        <p>
+          The zero-index law applies only
+          when the base is non-zero.
+        </p>
+      </answer>
+
+      <solution>
+        <p>
+          The rule <m>a^0=1</m> requires
+          <m>a\ne0</m>.
+        </p>
+
+        <p>
+          Therefore, the rule cannot be used
+          to assign a value to <m>0^0</m>.
+          Its treatment depends on the
+          mathematical context.
+        </p>
+      </solution>
+    </exercise>
+
+  </subsection>
+
+</section>

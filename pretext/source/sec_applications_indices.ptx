@@ -1,0 +1,417 @@
+<section xml:id="sec-applications-indices">
+
+  <title>Applications of the Laws of Indices</title>
+
+  <introduction>
+    <p>
+      The laws of indices can be applied to solve
+      equations involving unknown indices.
+      In this section, we shall investigate
+      how to express numbers using the same base
+      and equate their indices.
+    </p>
+  </introduction>
+
+  <objectives>
+    <ul>
+      <li>
+        <p>
+          Express numbers as powers of the same base.
+        </p>
+      </li>
+      <li>
+        <p>
+          Apply the laws of indices to solve equations.
+        </p>
+      </li>
+      <li>
+        <p>
+          Determine unknown indices in exponential equations.
+        </p>
+      </li>
+      <li>
+        <p>
+          Verify solutions by substitution.
+        </p>
+      </li>
+    </ul>
+  </objectives>
+
+  <subsection>
+    <title>Discovering How to Solve Equations Involving Indices</title>
+
+    <activity xml:id="activity-solving-index-equations">
+      <title>Activity: Investigating Unknown Indices</title>
+
+      <introduction>
+        <p>
+          Work in pairs. Use your knowledge of the
+          laws of indices to investigate equations
+          involving unknown indices.
+        </p>
+      </introduction>
+
+      <task>
+        <title>Investigating Powers of the Same Base</title>
+
+        <p>
+          Consider the equation:
+          <m>3^x=81</m>.
+        </p>
+
+        <ol>
+          <li>
+            <p>
+              Express 81 as a power of 3.
+            </p>
+          </li>
+          <li>
+            <p>
+              Rewrite the equation using the same base.
+            </p>
+          </li>
+          <li>
+            <p>
+              Compare the indices on both sides.
+            </p>
+          </li>
+          <li>
+            <p>
+              Determine the value of <m>x</m>.
+            </p>
+          </li>
+        </ol>
+      </task>
+
+      <task>
+        <title>Investigating Equations with Multiplication</title>
+
+        <p>
+          Consider:
+          <m>5^{2x}\times 5^3=125</m>.
+        </p>
+
+        <ol>
+          <li>
+            <p>
+              Express 125 as a power of 5.
+            </p>
+          </li>
+          <li>
+            <p>
+              Apply the multiplication law of indices.
+            </p>
+          </li>
+          <li>
+            <p>
+              Equate the indices.
+            </p>
+          </li>
+          <li>
+            <p>
+              Solve for <m>x</m>.
+            </p>
+          </li>
+        </ol>
+
+        <p>
+          Compare your findings with another pair.
+        </p>
+      </task>
+    </activity>
+  </subsection>
+
+  <subsection>
+    <title>Solving Equations Involving Indices</title>
+
+    <remark>
+      <title>Important Rule</title>
+
+      <p>
+        If two powers have the same positive base,
+        other than 1, and are equal, their
+        indices are equal.
+      </p>
+
+      <md>
+        a^m=a^n\implies m=n
+      </md>
+
+      <p>
+        This applies when <m>a>0</m>
+        and <m>a\ne 1</m>.
+      </p>
+    </remark>
+
+    <p>
+      To solve equations involving indices:
+    </p>
+
+    <ol>
+      <li>
+        <p>
+          Express the numbers as powers of the same base.
+        </p>
+      </li>
+      <li>
+        <p>
+          Apply the appropriate laws of indices.
+        </p>
+      </li>
+      <li>
+        <p>
+          Equate the indices.
+        </p>
+      </li>
+      <li>
+        <p>
+          Solve the resulting equation.
+        </p>
+      </li>
+      <li>
+        <p>
+          Check your answer by substitution.
+        </p>
+      </li>
+    </ol>
+  </subsection>
+
+  <subsection>
+    <title>Worked Examples</title>
+
+    <example>
+      <title>Solving an Equation Using Multiplication</title>
+
+      <p>
+        Solve for <m>x</m>:
+      </p>
+
+      <md>
+        5^{2x}\times 5^3=125
+      </md>
+
+      <solution>
+        <p>
+          Express 125 as a power of 5.
+        </p>
+
+        <md>
+          5^{2x}\times 5^3=5^3
+        </md>
+
+        <p>
+          Apply the multiplication law.
+        </p>
+
+        <md>
+          5^{2x+3}=5^3
+        </md>
+
+        <p>
+          Equate the indices.
+        </p>
+
+        <md>
+          2x+3=3
+        </md>
+
+        <md>
+          2x=0
+        </md>
+
+        <md>
+          x=0
+        </md>
+      </solution>
+    </example>
+
+    <example>
+      <title>Solving an Equation Using Division</title>
+
+      <p>
+        Solve for <m>y</m>:
+      </p>
+
+      <md>
+        3^{2y}\div 3^y=81
+      </md>
+
+      <solution>
+        <p>
+          Express 81 as a power of 3.
+        </p>
+
+        <md>
+          3^{2y}\div 3^y=3^4
+        </md>
+
+        <p>
+          Apply the division law.
+        </p>
+
+        <md>
+          3^{2y-y}=3^4
+        </md>
+
+        <md>
+          3^y=3^4
+        </md>
+
+        <p>
+          Equate the indices.
+        </p>
+
+        <md>
+          y=4
+        </md>
+      </solution>
+    </example>
+
+    <example>
+      <title>Solving an Equation Involving Brackets</title>
+
+      <p>
+        Solve for <m>x</m>:
+      </p>
+
+      <md>
+        (5^x)^4=25
+      </md>
+
+      <solution>
+        <p>
+          Express 25 as a power of 5.
+        </p>
+
+        <md>
+          (5^x)^4=5^2
+        </md>
+
+        <p>
+          Apply the power of a power law.
+        </p>
+
+        <md>
+          5^{4x}=5^2
+        </md>
+
+        <p>
+          Equate the indices.
+        </p>
+
+        <md>
+          4x=2
+        </md>
+
+        <md>
+          x=\frac12
+        </md>
+      </solution>
+    </example>
+  </subsection>
+
+  <subsection>
+    <title>Checkpoint</title>
+
+    <exercise>
+      <p>
+        Solve for <m>x</m>:
+        <m>4^{x-1}=4</m>.
+      </p>
+
+      <answer>
+        <p><m>x=2</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          4^{x-1}=4^1
+        </md>
+        <md>
+          x-1=1
+        </md>
+        <md>
+          x=2
+        </md>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <p>
+        Solve for <m>x</m>:
+        <m>3^{x-2}=1</m>.
+      </p>
+
+      <answer>
+        <p><m>x=2</m></p>
+      </answer>
+
+      <solution>
+        <md>
+          3^{x-2}=3^0
+        </md>
+        <md>
+          x-2=0
+        </md>
+        <md>
+          x=2
+        </md>
+      </solution>
+    </exercise>
+  </subsection>
+
+  <subsection>
+    <title>Practice Exercise</title>
+
+    <p>
+      Solve for the unknown in each equation.
+      Show all working.
+    </p>
+
+    <exercise>
+      <p>
+        Solve <m>5^x\times 5^1=625</m>.
+      </p>
+
+      <answer>
+        <p><m>x=3</m></p>
+      </answer>
+    </exercise>
+
+    <exercise>
+      <p>
+        Solve <m>2^x\times 2^y=9</m>,
+        given <m>y=1</m>.
+      </p>
+
+      <answer>
+        <p>
+          <m>x=\log_2(9)-1</m>.
+        </p>
+      </answer>
+    </exercise>
+
+    <exercise>
+      <p>
+        Solve <m>8^x\div 8^2=8^y</m>,
+        given <m>y=1</m>.
+      </p>
+
+      <answer>
+        <p><m>x=3</m></p>
+      </answer>
+    </exercise>
+
+    <exercise>
+      <p>
+        Solve <m>3^{2x}\times 3^y=9</m>,
+        given <m>y=0</m>.
+      </p>
+
+      <answer>
+        <p><m>x=1</m></p>
+      </answer>
+    </exercise>
+  </subsection>
+
+</section>
